@@ -1,0 +1,1992 @@
+{
+  "year": 2026,
+  "edition": 3,
+  "status": "completed",
+  "title": {
+    "az": "International Agro Business Forum 2026",
+    "en": "International Agro Business Forum 2026",
+    "tr": "International Agro Business Forum 2026"
+  },
+  "editionLabel": {
+    "az": "III Beynəlxalq Aqrar Biznes Forumu",
+    "en": "3rd International Agro Business Forum",
+    "tr": "3. Uluslararası Agro İş Forumu"
+  },
+  "dates": {
+    "start": "2026-10-09",
+    "end": "2026-10-09",
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "display": {
+      "az": "9 oktyabr 2026",
+      "en": "9 October 2026",
+      "tr": "9 Ekim 2026"
+    }
+  },
+  "venue": {
+    "name": "Radisson Hotel Baku",
+    "city": {
+      "az": "Bakı",
+      "en": "Baku",
+      "tr": "Bakü"
+    },
+    "address": null
+  },
+  "summary": {
+    "az": "9 oktyabr 2026-cı ildə Bakıda ATİB, Biznes TV və Agriconnect-in təşkilatçılığı ilə keçirildi: 8 ölkədən 280 iştirakçı, 64 şirkət, rəsmi açılış və 3 panel müzakirəsi.",
+    "en": "Held in Baku on 9 October 2026, organised by ATİB, Biznes TV and Agriconnect: 280 participants from 8 countries, 64 companies, an official opening and three panel discussions.",
+    "tr": "9 Ekim 2026’da Bakü’de ATİB, Biznes TV ve Agriconnect tarafından düzenlendi: 8 ülkeden 280 katılımcı, 64 şirket, resmi açılış ve üç panel oturumu."
+  },
+  "overview": [
+    {
+      "az": "III Beynəlxalq Aqrar Biznes Forumu 9 oktyabr 2026-cı ildə Bakıda, Radisson Hotel Baku-da keçirildi. Forumu Azərbaycan–Türkiyə İş Adamları Birliyi (ATİB), Biznes TV və Agriconnect birgə təşkil etmişdi.",
+      "en": "The 3rd International Agro Business Forum took place on 9 October 2026 at the Radisson Hotel Baku. It was organised jointly by the Azerbaijan–Türkiye Business Association (ATİB), Biznes TV and Agriconnect.",
+      "tr": "3. Uluslararası Agro İş Forumu 9 Ekim 2026’da Bakü’deki Radisson Hotel Baku’da gerçekleştirildi. Forum, Azerbaycan-Türkiye İş Adamları Birliği (ATİB), Biznes TV ve Agriconnect tarafından ortaklaşa düzenlendi."
+    },
+    {
+      "az": "Forumun əsas məqsədi aqrar sektorda fəaliyyət göstərən şirkətlər arasında dayanıqlı B2B tərəfdaşlıqları qurmaq, innovasiyaların və müasir texnologiyaların kənd təsərrüfatına tətbiqini, eləcə də birbaşa investisiya imkanlarını müzakirəyə çıxarmaq idi.",
+      "en": "Its aim was to build lasting B2B partnerships between companies working in agriculture and to put the uptake of innovation and modern technology on farms, along with direct investment opportunities, on the agenda.",
+      "tr": "Forumun temel amacı, tarım sektöründe faaliyet gösteren şirketler arasında kalıcı B2B ortaklıkları kurmak; inovasyonun ve modern teknolojilerin tarıma uygulanmasını ve doğrudan yatırım imkânlarını gündeme taşımaktı."
+    },
+    {
+      "az": "Bir günlük proqrama rəsmi açılış mərasimi, üç panel müzakirəsi və B2B görüşləri daxil idi. Panellərdə aqrar sahədə dövlət dəstəyi və maliyyəyə çıxış, istehsal vasitələri ilə təminat, daxili və xarici bazarlara çıxış məsələləri müzakirə olundu.",
+      "en": "The one-day programme comprised an official opening ceremony, three panel discussions and B2B meetings. The panels covered state support and access to finance, the supply of agricultural inputs, and access to domestic and foreign markets.",
+      "tr": "Bir günlük programda resmi açılış töreni, üç panel oturumu ve B2B görüşmeler yer aldı. Panellerde tarımda devlet desteği ve finansmana erişim, üretim girdilerinin tedariki ile iç ve dış pazarlara erişim konuları ele alındı."
+    },
+    {
+      "az": "Foruma 8 ölkədən 280 iştirakçı qatıldı. Dövlət qurumları, beynəlxalq təşkilatlar və sahə assosiasiyaları ilə yanaşı 64 yerli və xarici şirkət təmsil olunurdu.",
+      "en": "The forum brought together 280 participants from 8 countries. Alongside government bodies, international organisations and industry associations, 64 local and international companies took part.",
+      "tr": "Foruma 8 ülkeden 280 katılımcı katıldı. Kamu kurumları, uluslararası kuruluşlar ve sektör derneklerinin yanı sıra 64 yerli ve yabancı şirket temsil edildi."
+    }
+  ],
+  "heroImage": {
+    "src": "/assets/img/2026/gallery/g25.jpg",
+    "width": 1600,
+    "height": 1067,
+    "alt": {
+      "az": "III Beynəlxalq Aqrar Biznes Forumunun səhnə fonu qarşısında iştirakçılar",
+      "en": "Participants in front of the 3rd International Agro Business Forum backdrop",
+      "tr": "3. Uluslararası Agro İş Forumu sahne fonu önünde katılımcılar"
+    }
+  },
+  "cardImage": {
+    "src": "/assets/img/2026/banner.jpg",
+    "width": 1700,
+    "height": 961,
+    "alt": {
+      "az": "III Beynəlxalq Aqrar Biznes Forumunun loqosu, kənd təsərrüfatı sahəsinin havadan görünüşü fonunda",
+      "en": "3rd International Agro Business Forum logo over an aerial view of farmland",
+      "tr": "Tarım arazisinin havadan görünümü üzerinde 3. Uluslararası Agro İş Forumu logosu"
+    }
+  },
+  "poster": {
+    "src": "/assets/img/panels/2026/poster.jpg",
+    "width": 800,
+    "height": 1000,
+    "alt": {
+      "az": "III Beynəlxalq Aqrar Biznes Forumunun posteri: 9 oktyabr 2026, Radisson Hotel Bakı",
+      "en": "3rd International Agro Business Forum poster: 9 October 2026, Radisson Hotel Baku",
+      "tr": "3. Uluslararası Agro İş Forumu afişi: 9 Ekim 2026, Radisson Hotel Bakü"
+    }
+  },
+  "stats": [
+    {
+      "value": "1",
+      "label": {
+        "az": "Forum günü",
+        "en": "Forum day",
+        "tr": "Forum günü"
+      },
+      "source": "abf-2027-az.pdf p6"
+    },
+    {
+      "value": "8",
+      "label": {
+        "az": "İştirakçı ölkə",
+        "en": "Countries represented",
+        "tr": "Katılımcı ülke"
+      },
+      "source": "abf-2027-az.pdf p6"
+    },
+    {
+      "value": "64",
+      "label": {
+        "az": "Yerli və xarici şirkət",
+        "en": "Local and international companies",
+        "tr": "Yerli ve yabancı şirket"
+      },
+      "source": "abf-2027-az.pdf p6"
+    },
+    {
+      "value": "280",
+      "label": {
+        "az": "İştirakçı",
+        "en": "Participants",
+        "tr": "Katılımcı"
+      },
+      "source": "abf-2027-az.pdf p6"
+    },
+    {
+      "value": "3",
+      "label": {
+        "az": "Panel müzakirəsi",
+        "en": "Panel discussions",
+        "tr": "Panel oturumu"
+      },
+      "source": "abf-2027-az.pdf p6; forum programme"
+    }
+  ],
+  "statsNote": {
+    "az": "Rəqəmlər təşkilatçıların məlumatlarına əsaslanır.",
+    "en": "Figures as reported by the organisers.",
+    "tr": "Rakamlar organizatörlerin verilerine dayanmaktadır."
+  },
+  "agenda": [
+    {
+      "time": "09:00–10:00",
+      "title": {
+        "az": "Qeydiyyat, qonaqların gəlişi, çay-qəhvə",
+        "en": "Registration, arrival of guests, coffee",
+        "tr": "Kayıt, konukların gelişi, çay-kahve ikramı"
+      },
+      "people": []
+    },
+    {
+      "time": "10:00–11:00",
+      "label": {
+        "az": "Açılış",
+        "en": "Opening",
+        "tr": "Açılış"
+      },
+      "title": {
+        "az": "Rəsmi açılış mərasimi",
+        "en": "Official opening ceremony",
+        "tr": "Resmi açılış töreni"
+      },
+      "people": [
+        {
+          "az": "Açılış nitqi: Nigar Ələsgərova — Layihə rəhbəri, Biznes TV-nin Baş direktoru",
+          "en": "Opening speech: Nigar Ələsgərova — Project lead; Chief Executive, Biznes TV",
+          "tr": "Açılış konuşması: Nigar Ələsgərova — Proje lideri, Biznes TV Genel Müdürü"
+        },
+        {
+          "az": "Mürsəl Rüstəmov — ATİB İdarə Heyətinin sədri",
+          "en": "Mürsəl Rüstəmov — Chairman of the Board, ATİB",
+          "tr": "Mürsəl Rüstəmov — ATİB Yönetim Kurulu Başkanı"
+        },
+        {
+          "az": "Prof. Dr. Birol Akgün — Türkiyənin Azərbaycanda Fövqəladə və Səlahiyyətli səfiri",
+          "en": "Prof. Dr. Birol Akgün — Ambassador Extraordinary and Plenipotentiary of Türkiye to Azerbaijan",
+          "tr": "Prof. Dr. Birol Akgün — Türkiye Cumhuriyeti Bakü Büyükelçisi"
+        },
+        {
+          "az": "Yalçın Camalov — Aqrar Kredit və İnkişaf Agentliyinin sədri",
+          "en": "Yalçın Camalov — Chairman, Agrarian Credit and Development Agency",
+          "tr": "Yalçın Camalov — Tarımsal Kredi ve Kalkınma Ajansı Başkanı"
+        },
+        {
+          "az": "Anar Cəfərov — Aqrar İnnovasiya Mərkəzinin rəhbəri",
+          "en": "Anar Cəfərov — Head of the Agrarian Innovation Centre",
+          "tr": "Anar Cəfərov — Tarımsal İnovasyon Merkezi Başkanı"
+        },
+        {
+          "az": "Doğan Başaran — Türk Dünyası Tarım Birliyinin sədri",
+          "en": "Doğan Başaran — Chairman, Turkic World Agricultural Union",
+          "tr": "Doğan Başaran — Türk Dünyası Tarım Birliği Başkanı"
+        },
+        {
+          "az": "Dr. Selçuk Demir — “Ziraat Bank Azərbaycan” ASC İdarə Heyətinin sədri",
+          "en": "Dr. Selçuk Demir — Chairman of the Management Board, Ziraat Bank Azerbaijan OJSC",
+          "tr": "Dr. Selçuk Demir — Ziraat Bank Azerbaycan ASC Yönetim Kurulu Başkanı"
+        },
+        {
+          "az": "Zaur Kərimov — AmCham Azerbaijan-ın İcraçı direktoru",
+          "en": "Zaur Kərimov — Executive Director, AmCham Azerbaijan",
+          "tr": "Zaur Kərimov — AmCham Azerbaycan İcra Direktörü"
+        }
+      ],
+      "note": {
+        "az": "Sponsor və tərəfdaşların mükafatlandırılması",
+        "en": "Awards for sponsors and partners",
+        "tr": "Sponsor ve ortaklara ödül takdimi"
+      }
+    },
+    {
+      "time": "11:00–12:00",
+      "label": {
+        "az": "1-ci panel",
+        "en": "Panel 1",
+        "tr": "1. Panel"
+      },
+      "title": {
+        "az": "Aqrar sahədə dövlət dəstəyi və maliyyə imkanlarına çıxış",
+        "en": "State support and access to finance in agriculture",
+        "tr": "Tarımda devlet desteği ve finansmana erişim"
+      },
+      "people": [
+        {
+          "az": "Moderator: Hikmət Məmmədov — Biznes TV İdarə Heyətinin sədri",
+          "en": "Moderator: Hikmət Məmmədov — Chairman of the Board, Biznes TV",
+          "tr": "Moderatör: Hikmət Məmmədov — Biznes TV Yönetim Kurulu Başkanı"
+        },
+        {
+          "az": "Anar Cəfərov — Aqrar İnnovasiya Mərkəzinin rəhbəri",
+          "en": "Anar Cəfərov — Head of the Agrarian Innovation Centre",
+          "tr": "Anar Cəfərov — Tarımsal İnovasyon Merkezi Başkanı"
+        },
+        {
+          "az": "Murad Abdullayev — Azərbaycan Biznesinin İnkişafı Fondunun İdarə Heyəti sədrinin müavini",
+          "en": "Murad Abdullayev — Deputy Chairman of the Management Board, Azerbaijan Business Development Fund",
+          "tr": "Murad Abdullayev — Azerbaycan İş Geliştirme Fonu Yönetim Kurulu Başkan Yardımcısı"
+        },
+        {
+          "az": "Elnur Musayev — Aqrar Kredit və İnkişaf Agentliyinin sədr müavini",
+          "en": "Elnur Musayev — Deputy Chairman, Agrarian Credit and Development Agency",
+          "tr": "Elnur Musayev — Tarımsal Kredi ve Kalkınma Ajansı Başkan Yardımcısı"
+        },
+        {
+          "az": "Elxan Mikayılov — AmCham Azerbaijan Qida və Kənd Təsərrüfatı İşçi Qrupunun sədri",
+          "en": "Elxan Mikayılov — Chair of the Food and Agriculture Working Group, AmCham Azerbaijan",
+          "tr": "Elxan Mikayılov — AmCham Azerbaycan Gıda ve Tarım Çalışma Grubu Başkanı"
+        }
+      ]
+    },
+    {
+      "time": "12:00–13:00",
+      "label": {
+        "az": "2-ci panel",
+        "en": "Panel 2",
+        "tr": "2. Panel"
+      },
+      "title": {
+        "az": "Aqrar istehsal vasitələri ilə təminat",
+        "en": "Supply of agricultural inputs",
+        "tr": "Tarımsal üretim girdilerinin tedariki"
+      },
+      "subtitle": {
+        "az": "Toxum, su, gübrə, yem, baytarlıq, pestisid, aqrar texnika",
+        "en": "Seed, water, fertiliser, feed, veterinary services, pesticides and farm machinery",
+        "tr": "Tohum, su, gübre, yem, veterinerlik, pestisit ve tarım makineleri"
+      },
+      "people": [
+        {
+          "az": "Moderator: Sakit Səmədov — Fayda İş Adamları Platformasının rəhbəri",
+          "en": "Moderator: Sakit Səmədov — Head of the Fayda Business Platform",
+          "tr": "Moderatör: Sakit Səmədov — Fayda İş Adamları Platformu Başkanı"
+        },
+        {
+          "az": "Hakan Özbek — “Elba Chem” QSC-nin direktoru",
+          "en": "Hakan Özbek — Director, Elba Chem CJSC",
+          "tr": "Hakan Özbek — Elba Chem QSC Direktörü"
+        },
+        {
+          "az": "Ramazan Karaşahin — “Aqromarket Servis”in rəhbəri",
+          "en": "Ramazan Karaşahin — Head of Aqromarket Servis",
+          "tr": "Ramazan Karaşahin — Aqromarket Servis Yöneticisi"
+        },
+        {
+          "az": "Ramil Məmmədov — Agro Dairy Qrupunda Bitkiçilik Bölməsi üzrə İdarəedici Direktor",
+          "en": "Ramil Məmmədov — Managing Director, Crop Production Division, Agro Dairy Group",
+          "tr": "Ramil Məmmədov — Agro Dairy Grubu Bitkisel Üretim Bölümü Genel Müdürü"
+        },
+        {
+          "az": "Mansur Məhsulov — “Zirvə Agro” MMC-nin direktoru",
+          "en": "Mansur Məhsulov — Director, Zirvə Agro LLC",
+          "tr": "Mansur Məhsulov — Zirvə Agro MMC Direktörü"
+        }
+      ],
+      "note": {
+        "az": "Dəstəkçilərin mükafatlandırılması",
+        "en": "Awards for supporters",
+        "tr": "Destekçilere ödül takdimi"
+      }
+    },
+    {
+      "time": "13:00–14:30",
+      "title": {
+        "az": "Nahar fasiləsi",
+        "en": "Lunch break",
+        "tr": "Öğle yemeği arası"
+      },
+      "people": []
+    },
+    {
+      "time": "14:30–15:30",
+      "label": {
+        "az": "3-cü panel",
+        "en": "Panel 3",
+        "tr": "3. Panel"
+      },
+      "title": {
+        "az": "Aqrar sahədə daxili və xarici bazarlara çıxışın asanlaşdırılması",
+        "en": "Easier access to domestic and foreign markets for agriculture",
+        "tr": "Tarımda iç ve dış pazarlara erişimin kolaylaştırılması"
+      },
+      "people": [
+        {
+          "az": "Moderator: Ziya Hacılı — Azərbaycan Sahibkarlar Konfederasiyasının (ASK) Baş katibi",
+          "en": "Moderator: Ziya Hacılı — Secretary General, Azerbaijan Confederation of Entrepreneurs (ASK)",
+          "tr": "Moderatör: Ziya Hacılı — Azerbaycan Girişimciler Konfederasyonu (ASK) Genel Sekreteri"
+        },
+        {
+          "az": "Vidadi Məmmədov — “Agro Union” MMC-nin direktoru",
+          "en": "Vidadi Məmmədov — Director, Agro Union LLC",
+          "tr": "Vidadi Məmmədov — Agro Union MMC Direktörü"
+        },
+        {
+          "az": "Kağan Hişim — Sezer Tarım ve Sağım Teknolojileri şirkətinin rəhbəri",
+          "en": "Kağan Hişim — Manager, Sezer Tarım ve Sağım Teknolojileri",
+          "tr": "Kağan Hişim — Sezer Tarım ve Sağım Teknolojileri Yöneticisi"
+        },
+        {
+          "az": "Younus Sandeela — Farmwell-in baş icraçı direktoru (CEO)",
+          "en": "Younus Sandeela — CEO, Farmwell",
+          "tr": "Younus Sandeela — Farmwell CEO'su"
+        },
+        {
+          "az": "Ülvi Ocaqlı — “Sara Logistics” şirkətinin rəhbəri",
+          "en": "Ülvi Ocaqlı — Head of Sara Logistics",
+          "tr": "Ülvi Ocaqlı — Sara Logistics Yöneticisi"
+        }
+      ]
+    },
+    {
+      "time": "15:30–17:00",
+      "title": {
+        "az": "Çay-qəhvə fasiləsi, B2B görüşlər",
+        "en": "Coffee break and B2B meetings",
+        "tr": "Çay-kahve arası, B2B görüşmeler"
+      },
+      "people": []
+    }
+  ],
+  "panels": [
+    {
+      "kind": "opening",
+      "no": {
+        "az": "Açılış",
+        "en": "Opening",
+        "tr": "Açılış"
+      },
+      "title": {
+        "az": "Rəsmi açılış mərasimi",
+        "en": "Official opening ceremony",
+        "tr": "Resmi açılış töreni"
+      },
+      "date": {
+        "az": "9 oktyabr 2026, 10:00–11:00",
+        "en": "9 October 2026, 10:00–11:00",
+        "tr": "9 Ekim 2026, 10:00–11:00"
+      },
+      "time": "10:00–11:00",
+      "moderator": null,
+      "speakers": [
+        {
+          "name": "Nigar Ələsgərova",
+          "role": {
+            "az": "Layihə rəhbəri, Biznes TV-nin Baş direktoru",
+            "en": "Project lead; Chief Executive, Biznes TV",
+            "tr": "Proje lideri, Biznes TV Genel Müdürü"
+          },
+          "note": {
+            "az": "Açılış nitqi",
+            "en": "Opening speech",
+            "tr": "Açılış konuşması"
+          }
+        },
+        {
+          "name": "Mürsəl Rüstəmov",
+          "role": {
+            "az": "ATİB İdarə Heyətinin sədri",
+            "en": "Chairman of the Board, ATİB",
+            "tr": "ATİB Yönetim Kurulu Başkanı"
+          }
+        },
+        {
+          "name": "Prof. Dr. Birol Akgün",
+          "role": {
+            "az": "Türkiyənin Azərbaycanda Fövqəladə və Səlahiyyətli səfiri",
+            "en": "Ambassador Extraordinary and Plenipotentiary of Türkiye to Azerbaijan",
+            "tr": "Türkiye Cumhuriyeti Bakü Büyükelçisi"
+          }
+        },
+        {
+          "name": "Yalçın Camalov",
+          "role": {
+            "az": "Aqrar Kredit və İnkişaf Agentliyinin sədri",
+            "en": "Chairman, Agrarian Credit and Development Agency",
+            "tr": "Tarımsal Kredi ve Kalkınma Ajansı Başkanı"
+          }
+        },
+        {
+          "name": "Anar Cəfərov",
+          "role": {
+            "az": "Aqrar İnnovasiya Mərkəzinin rəhbəri",
+            "en": "Head of the Agrarian Innovation Centre",
+            "tr": "Tarımsal İnovasyon Merkezi Başkanı"
+          }
+        },
+        {
+          "name": "Doğan Başaran",
+          "role": {
+            "az": "Türk Dünyası Tarım Birliyinin sədri",
+            "en": "Chairman, Turkic World Agricultural Union",
+            "tr": "Türk Dünyası Tarım Birliği Başkanı"
+          }
+        },
+        {
+          "name": "Dr. Selçuk Demir",
+          "role": {
+            "az": "“Ziraat Bank Azərbaycan” ASC İdarə Heyətinin sədri",
+            "en": "Chairman of the Management Board, Ziraat Bank Azerbaijan OJSC",
+            "tr": "Ziraat Bank Azerbaycan ASC Yönetim Kurulu Başkanı"
+          }
+        },
+        {
+          "name": "Zaur Kərimov",
+          "role": {
+            "az": "AmCham Azerbaijan-ın İcraçı direktoru",
+            "en": "Executive Director, AmCham Azerbaijan",
+            "tr": "AmCham Azerbaycan İcra Direktörü"
+          }
+        }
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2026/acilis.jpg",
+        "width": 800,
+        "height": 1000,
+        "alt": {
+          "az": "Rəsmi açılış mərasiminin posteri: səkkiz natiq",
+          "en": "Official opening ceremony poster with the eight speakers",
+          "tr": "Resmi açılış töreni afişi: sekiz konuşmacı"
+        }
+      }
+    },
+    {
+      "kind": "panel",
+      "no": {
+        "az": "1-ci panel",
+        "en": "Panel 1",
+        "tr": "1. Panel"
+      },
+      "title": {
+        "az": "Aqrar sahədə dövlət dəstəyi və maliyyə imkanlarına çıxış",
+        "en": "State support and access to finance in agriculture",
+        "tr": "Tarımda devlet desteği ve finansmana erişim"
+      },
+      "date": {
+        "az": "9 oktyabr 2026, 11:00–12:00",
+        "en": "9 October 2026, 11:00–12:00",
+        "tr": "9 Ekim 2026, 11:00–12:00"
+      },
+      "time": "11:00–12:00",
+      "moderator": {
+        "name": "Hikmət Məmmədov",
+        "role": {
+          "az": "Biznes TV İdarə Heyətinin sədri",
+          "en": "Chairman of the Board, Biznes TV",
+          "tr": "Biznes TV Yönetim Kurulu Başkanı"
+        }
+      },
+      "speakers": [
+        {
+          "name": "Anar Cəfərov",
+          "role": {
+            "az": "Aqrar İnnovasiya Mərkəzinin rəhbəri",
+            "en": "Head of the Agrarian Innovation Centre",
+            "tr": "Tarımsal İnovasyon Merkezi Başkanı"
+          }
+        },
+        {
+          "name": "Murad Abdullayev",
+          "role": {
+            "az": "Azərbaycan Biznesinin İnkişafı Fondunun İdarə Heyəti sədrinin müavini",
+            "en": "Deputy Chairman of the Management Board, Azerbaijan Business Development Fund",
+            "tr": "Azerbaycan İş Geliştirme Fonu Yönetim Kurulu Başkan Yardımcısı"
+          }
+        },
+        {
+          "name": "Elnur Musayev",
+          "role": {
+            "az": "Aqrar Kredit və İnkişaf Agentliyinin sədr müavini",
+            "en": "Deputy Chairman, Agrarian Credit and Development Agency",
+            "tr": "Tarımsal Kredi ve Kalkınma Ajansı Başkan Yardımcısı"
+          }
+        },
+        {
+          "name": "Elxan Mikayılov",
+          "role": {
+            "az": "AmCham Azerbaijan Qida və Kənd Təsərrüfatı İşçi Qrupunun sədri",
+            "en": "Chair of the Food and Agriculture Working Group, AmCham Azerbaijan",
+            "tr": "AmCham Azerbaycan Gıda ve Tarım Çalışma Grubu Başkanı"
+          }
+        }
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2026/panel1.jpg",
+        "width": 800,
+        "height": 1000,
+        "alt": {
+          "az": "1-ci panelin posteri: moderator və dörd spiker",
+          "en": "Panel 1 poster: moderator and four speakers",
+          "tr": "1. Panel afişi: moderatör ve dört konuşmacı"
+        }
+      }
+    },
+    {
+      "kind": "panel",
+      "no": {
+        "az": "2-ci panel",
+        "en": "Panel 2",
+        "tr": "2. Panel"
+      },
+      "title": {
+        "az": "Aqrar istehsal vasitələri ilə təminat",
+        "en": "Supply of agricultural inputs",
+        "tr": "Tarımsal üretim girdilerinin tedariki"
+      },
+      "subtitle": {
+        "az": "Toxum, su, gübrə, yem, baytarlıq, pestisid, aqrar texnika",
+        "en": "Seed, water, fertiliser, feed, veterinary services, pesticides and farm machinery",
+        "tr": "Tohum, su, gübre, yem, veterinerlik, pestisit ve tarım makineleri"
+      },
+      "date": {
+        "az": "9 oktyabr 2026, 12:00–13:00",
+        "en": "9 October 2026, 12:00–13:00",
+        "tr": "9 Ekim 2026, 12:00–13:00"
+      },
+      "time": "12:00–13:00",
+      "moderator": {
+        "name": "Sakit Səmədov",
+        "role": {
+          "az": "Fayda İş Adamları Platformasının rəhbəri",
+          "en": "Head of the Fayda Business Platform",
+          "tr": "Fayda İş Adamları Platformu Başkanı"
+        }
+      },
+      "speakers": [
+        {
+          "name": "Hakan Özbek",
+          "role": {
+            "az": "“Elba Chem” QSC-nin direktoru",
+            "en": "Director, Elba Chem CJSC",
+            "tr": "Elba Chem QSC Direktörü"
+          },
+          "topic": {
+            "az": "Rəqabət sahədən əvvəl başlayır: gübrə təchizatı və regionda istehsal imkanı",
+            "en": "Competition starts before the field: fertiliser supply and the case for production in the region",
+            "tr": "Rekabet tarladan önce başlar: gübre tedariki ve bölgede üretim imkânı"
+          }
+        },
+        {
+          "name": "Ramazan Karaşahin",
+          "role": {
+            "az": "“Aqromarket Servis”in rəhbəri",
+            "en": "Head of Aqromarket Servis",
+            "tr": "Aqromarket Servis Yöneticisi"
+          },
+          "topic": {
+            "az": "Azərbaycanda pivot suvarma sistemləri",
+            "en": "Centre-pivot irrigation systems in Azerbaijan",
+            "tr": "Azerbaycan'da pivot sulama sistemleri"
+          }
+        },
+        {
+          "name": "Ramil Məmmədov",
+          "role": {
+            "az": "Agro Dairy Qrupunda Bitkiçilik Bölməsi üzrə İdarəedici Direktor",
+            "en": "Managing Director, Crop Production Division, Agro Dairy Group",
+            "tr": "Agro Dairy Grubu Bitkisel Üretim Bölümü Genel Müdürü"
+          },
+          "topic": {
+            "az": "Dəqiq əkinçilik",
+            "en": "Precision farming",
+            "tr": "Hassas tarım"
+          }
+        },
+        {
+          "name": "Mansur Məhsulov",
+          "role": {
+            "az": "“Zirvə Agro” MMC-nin direktoru",
+            "en": "Director, Zirvə Agro LLC",
+            "tr": "Zirvə Agro MMC Direktörü"
+          },
+          "topic": {
+            "az": "Toxum, gübrə, pestisid",
+            "en": "Seed, fertiliser and pesticides",
+            "tr": "Tohum, gübre, pestisit"
+          }
+        }
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2026/panel2.jpg.jpeg",
+        "width": 1280,
+        "height": 1600,
+        "alt": {
+          "az": "2-ci panelin posteri: moderator və dörd spiker",
+          "en": "Panel 2 poster: moderator and four speakers",
+          "tr": "2. Panel afişi: moderatör ve dört konuşmacı"
+        }
+      }
+    },
+    {
+      "kind": "panel",
+      "no": {
+        "az": "3-cü panel",
+        "en": "Panel 3",
+        "tr": "3. Panel"
+      },
+      "title": {
+        "az": "Aqrar sahədə daxili və xarici bazarlara çıxışın asanlaşdırılması",
+        "en": "Easier access to domestic and foreign markets for agriculture",
+        "tr": "Tarımda iç ve dış pazarlara erişimin kolaylaştırılması"
+      },
+      "date": {
+        "az": "9 oktyabr 2026, 14:30–15:30",
+        "en": "9 October 2026, 14:30–15:30",
+        "tr": "9 Ekim 2026, 14:30–15:30"
+      },
+      "time": "14:30–15:30",
+      "moderator": {
+        "name": "Ziya Hacılı",
+        "role": {
+          "az": "Azərbaycan Sahibkarlar Konfederasiyasının (ASK) Baş katibi",
+          "en": "Secretary General, Azerbaijan Confederation of Entrepreneurs (ASK)",
+          "tr": "Azerbaycan Girişimciler Konfederasyonu (ASK) Genel Sekreteri"
+        }
+      },
+      "speakers": [
+        {
+          "name": "Vidadi Məmmədov",
+          "role": {
+            "az": "“Agro Union” MMC-nin direktoru",
+            "en": "Director, Agro Union LLC",
+            "tr": "Agro Union MMC Direktörü"
+          },
+          "topic": {
+            "az": "İstehsalçıdan istehlakçıya birbaşa çıxış mexanizmlərinin inkişafı",
+            "en": "Developing direct routes from producer to consumer",
+            "tr": "Üreticiden tüketiciye doğrudan erişim mekanizmalarının geliştirilmesi"
+          }
+        },
+        {
+          "name": "Kağan Hişim",
+          "role": {
+            "az": "Sezer Tarım ve Sağım Teknolojileri şirkətinin rəhbəri",
+            "en": "Manager, Sezer Tarım ve Sağım Teknolojileri",
+            "tr": "Sezer Tarım ve Sağım Teknolojileri Yöneticisi"
+          },
+          "topic": {
+            "az": "Azərbaycan–Türkiyə əməkdaşlığı ilə qida təhlükəsizliyi üçün birgə istehsal modeli",
+            "en": "A joint production model for food security built on Azerbaijan–Türkiye cooperation",
+            "tr": "Azerbaycan–Türkiye iş birliği ile gıda güvenliği için ortak üretim modeli"
+          }
+        },
+        {
+          "name": "Younus Sandeela",
+          "role": {
+            "az": "Farmwell-in baş icraçı direktoru (CEO)",
+            "en": "CEO, Farmwell",
+            "tr": "Farmwell CEO'su"
+          },
+          "topic": {
+            "az": "Fermer kooperativləri: fermerlərin bazara çıxışını gücləndirmə yolu",
+            "en": "Farmers’ cooperatives: a pathway to stronger market access for farmers",
+            "tr": "Çiftçi kooperatifleri: çiftçilerin pazara erişimini güçlendirmenin yolu"
+          }
+        },
+        {
+          "name": "Ülvi Ocaqlı",
+          "role": {
+            "az": "“Sara Logistics” şirkətinin rəhbəri",
+            "en": "Head of Sara Logistics",
+            "tr": "Sara Logistics Yöneticisi"
+          },
+          "topic": {
+            "az": "Aqrar sahədə bazarlara çıxış: müasir logistika və tədarük zənciri həlləri",
+            "en": "Market access in agriculture: modern logistics and supply-chain solutions",
+            "tr": "Tarımda pazarlara erişim: modern lojistik ve tedarik zinciri çözümleri"
+          }
+        }
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2026/panel3.jpg",
+        "width": 800,
+        "height": 1000,
+        "alt": {
+          "az": "3-cü panelin posteri: moderator və dörd spiker",
+          "en": "Panel 3 poster: moderator and four speakers",
+          "tr": "3. Panel afişi: moderatör ve dört konuşmacı"
+        }
+      }
+    }
+  ],
+  "speakers": [
+    {
+      "name": "Nigar Ələsgərova",
+      "role": {
+        "az": "Layihə rəhbəri, Biznes TV-nin Baş direktoru",
+        "en": "Project lead; Chief Executive, Biznes TV",
+        "tr": "Proje lideri, Biznes TV Genel Müdürü"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Mürsəl Rüstəmov",
+      "role": {
+        "az": "ATİB İdarə Heyətinin sədri",
+        "en": "Chairman of the Board, ATİB",
+        "tr": "ATİB Yönetim Kurulu Başkanı"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Prof. Dr. Birol Akgün",
+      "role": {
+        "az": "Türkiyənin Azərbaycanda Fövqəladə və Səlahiyyətli səfiri",
+        "en": "Ambassador Extraordinary and Plenipotentiary of Türkiye to Azerbaijan",
+        "tr": "Türkiye Cumhuriyeti Bakü Büyükelçisi"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Yalçın Camalov",
+      "role": {
+        "az": "Aqrar Kredit və İnkişaf Agentliyinin sədri",
+        "en": "Chairman, Agrarian Credit and Development Agency",
+        "tr": "Tarımsal Kredi ve Kalkınma Ajansı Başkanı"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Anar Cəfərov",
+      "role": {
+        "az": "Aqrar İnnovasiya Mərkəzinin rəhbəri",
+        "en": "Head of the Agrarian Innovation Centre",
+        "tr": "Tarımsal İnovasyon Merkezi Başkanı"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Doğan Başaran",
+      "role": {
+        "az": "Türk Dünyası Tarım Birliyinin sədri",
+        "en": "Chairman, Turkic World Agricultural Union",
+        "tr": "Türk Dünyası Tarım Birliği Başkanı"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Dr. Selçuk Demir",
+      "role": {
+        "az": "“Ziraat Bank Azərbaycan” ASC İdarə Heyətinin sədri",
+        "en": "Chairman of the Management Board, Ziraat Bank Azerbaijan OJSC",
+        "tr": "Ziraat Bank Azerbaycan ASC Yönetim Kurulu Başkanı"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Zaur Kərimov",
+      "role": {
+        "az": "AmCham Azerbaijan-ın İcraçı direktoru",
+        "en": "Executive Director, AmCham Azerbaijan",
+        "tr": "AmCham Azerbaycan İcra Direktörü"
+      },
+      "photo": null,
+      "group": "opening"
+    },
+    {
+      "name": "Hikmət Məmmədov",
+      "role": {
+        "az": "Biznes TV İdarə Heyətinin sədri",
+        "en": "Chairman of the Board, Biznes TV",
+        "tr": "Biznes TV Yönetim Kurulu Başkanı"
+      },
+      "photo": null,
+      "group": "moderator"
+    },
+    {
+      "name": "Sakit Səmədov",
+      "role": {
+        "az": "Fayda İş Adamları Platformasının rəhbəri",
+        "en": "Head of the Fayda Business Platform",
+        "tr": "Fayda İş Adamları Platformu Başkanı"
+      },
+      "photo": null,
+      "group": "moderator"
+    },
+    {
+      "name": "Ziya Hacılı",
+      "role": {
+        "az": "Azərbaycan Sahibkarlar Konfederasiyasının (ASK) Baş katibi",
+        "en": "Secretary General, Azerbaijan Confederation of Entrepreneurs (ASK)",
+        "tr": "Azerbaycan Girişimciler Konfederasyonu (ASK) Genel Sekreteri"
+      },
+      "photo": null,
+      "group": "moderator"
+    },
+    {
+      "name": "Murad Abdullayev",
+      "role": {
+        "az": "Azərbaycan Biznesinin İnkişafı Fondunun İdarə Heyəti sədrinin müavini",
+        "en": "Deputy Chairman of the Management Board, Azerbaijan Business Development Fund",
+        "tr": "Azerbaycan İş Geliştirme Fonu Yönetim Kurulu Başkan Yardımcısı"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Elnur Musayev",
+      "role": {
+        "az": "Aqrar Kredit və İnkişaf Agentliyinin sədr müavini",
+        "en": "Deputy Chairman, Agrarian Credit and Development Agency",
+        "tr": "Tarımsal Kredi ve Kalkınma Ajansı Başkan Yardımcısı"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Elxan Mikayılov",
+      "role": {
+        "az": "AmCham Azerbaijan Qida və Kənd Təsərrüfatı İşçi Qrupunun sədri",
+        "en": "Chair of the Food and Agriculture Working Group, AmCham Azerbaijan",
+        "tr": "AmCham Azerbaycan Gıda ve Tarım Çalışma Grubu Başkanı"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Hakan Özbek",
+      "role": {
+        "az": "“Elba Chem” QSC-nin direktoru",
+        "en": "Director, Elba Chem CJSC",
+        "tr": "Elba Chem QSC Direktörü"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Ramazan Karaşahin",
+      "role": {
+        "az": "“Aqromarket Servis”in rəhbəri",
+        "en": "Head of Aqromarket Servis",
+        "tr": "Aqromarket Servis Yöneticisi"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Ramil Məmmədov",
+      "role": {
+        "az": "Agro Dairy Qrupunda Bitkiçilik Bölməsi üzrə İdarəedici Direktor",
+        "en": "Managing Director, Crop Production Division, Agro Dairy Group",
+        "tr": "Agro Dairy Grubu Bitkisel Üretim Bölümü Genel Müdürü"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Mansur Məhsulov",
+      "role": {
+        "az": "“Zirvə Agro” MMC-nin direktoru",
+        "en": "Director, Zirvə Agro LLC",
+        "tr": "Zirvə Agro MMC Direktörü"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Vidadi Məmmədov",
+      "role": {
+        "az": "“Agro Union” MMC-nin direktoru",
+        "en": "Director, Agro Union LLC",
+        "tr": "Agro Union MMC Direktörü"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Kağan Hişim",
+      "role": {
+        "az": "Sezer Tarım ve Sağım Teknolojileri şirkətinin rəhbəri",
+        "en": "Manager, Sezer Tarım ve Sağım Teknolojileri",
+        "tr": "Sezer Tarım ve Sağım Teknolojileri Yöneticisi"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Younus Sandeela",
+      "role": {
+        "az": "Farmwell-in baş icraçı direktoru (CEO)",
+        "en": "CEO, Farmwell",
+        "tr": "Farmwell CEO'su"
+      },
+      "photo": null,
+      "group": "panel"
+    },
+    {
+      "name": "Ülvi Ocaqlı",
+      "role": {
+        "az": "“Sara Logistics” şirkətinin rəhbəri",
+        "en": "Head of Sara Logistics",
+        "tr": "Sara Logistics Yöneticisi"
+      },
+      "photo": null,
+      "group": "panel"
+    }
+  ],
+  "partners": [
+    {
+      "role": {
+        "az": "Təşkilatçılar",
+        "en": "Organisers",
+        "tr": "Düzenleyenler"
+      },
+      "items": [
+        {
+          "name": "ATİB",
+          "logo": {
+            "src": "/assets/img/sponsors/atib.png",
+            "width": 500,
+            "height": 242,
+            "alt": {
+              "az": "ATİB loqosu",
+              "en": "ATİB logo",
+              "tr": "ATİB logosu"
+            }
+          },
+          "url": "https://atib.az/",
+          "note": {
+            "az": "Azərbaycan–Türkiyə İş Adamları Birliyi",
+            "en": "Azerbaijan–Türkiye Business Association",
+            "tr": "Azerbaycan-Türkiye İş Adamları Birliği"
+          }
+        },
+        {
+          "name": "Biznes TV",
+          "logo": {
+            "src": "/assets/img/sponsors/biznes-tv.png",
+            "width": 460,
+            "height": 139,
+            "alt": {
+              "az": "Biznes TV loqosu",
+              "en": "Biznes TV logo",
+              "tr": "Biznes TV logosu"
+            }
+          },
+          "url": "https://biznestv.az/",
+          "note": null
+        },
+        {
+          "name": "Agriconnect",
+          "logo": {
+            "src": "/assets/img/sponsors/agriconnect.png",
+            "width": 500,
+            "height": 86,
+            "alt": {
+              "az": "Agriconnect loqosu",
+              "en": "Agriconnect logo",
+              "tr": "Agriconnect logosu"
+            }
+          },
+          "url": "https://www.agriconnect.com/",
+          "note": {
+            "az": "Aqrobiznes platforması",
+            "en": "Agribusiness platform",
+            "tr": "Tarım işletmeciliği platformu"
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Baş sponsor",
+        "en": "Main sponsor",
+        "tr": "Ana sponsor"
+      },
+      "items": [
+        {
+          "name": "Ziraat Bank",
+          "logo": {
+            "src": "/assets/img/sponsors/ziraat.png",
+            "width": 820,
+            "height": 237,
+            "alt": {
+              "az": "Ziraat Bank loqosu",
+              "en": "Ziraat Bank logo",
+              "tr": "Ziraat Bank logosu"
+            }
+          },
+          "url": "https://www.ziraatbank.az/",
+          "note": {
+            "az": "Ziraat Bank Azərbaycan ASC",
+            "en": "Ziraat Bank Azerbaijan OJSC",
+            "tr": "Ziraat Bank Azerbaycan ASC"
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Rəsmi tərəfdaş",
+        "en": "Official partner",
+        "tr": "Resmi ortak"
+      },
+      "items": [
+        {
+          "name": "Aqrar İnnovasiya Mərkəzi",
+          "logo": {
+            "src": "/assets/img/sponsors/agrar-innovasiya.png",
+            "width": 500,
+            "height": 183,
+            "alt": {
+              "az": "Aqrar İnnovasiya Mərkəzi loqosu",
+              "en": "Aqrar İnnovasiya Mərkəzi logo",
+              "tr": "Aqrar İnnovasiya Mərkəzi logosu"
+            }
+          },
+          "url": "http://aim.gov.az/az",
+          "note": {
+            "az": "Kənd Təsərrüfatı Nazirliyi",
+            "en": "Agrarian Innovation Centre, Ministry of Agriculture",
+            "tr": "Tarımsal İnovasyon Merkezi, Tarım Bakanlığı"
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Tərəfdaşlar",
+        "en": "Partners",
+        "tr": "Ortaklar"
+      },
+      "items": [
+        {
+          "name": "Aqrar Sığorta Fondu",
+          "logo": {
+            "src": "/assets/img/sponsors/aqrar-sigorta.png",
+            "width": 573,
+            "height": 215,
+            "alt": {
+              "az": "Aqrar Sığorta Fondu loqosu",
+              "en": "Aqrar Sığorta Fondu logo",
+              "tr": "Aqrar Sığorta Fondu logosu"
+            }
+          },
+          "url": "https://asf.gov.az/",
+          "note": {
+            "az": "Kənd təsərrüfatı sığortası",
+            "en": "Agrarian Insurance Fund",
+            "tr": "Tarım Sigortası Fonu"
+          }
+        },
+        {
+          "name": "ASK",
+          "logo": {
+            "src": "/assets/img/sponsors/ask.png",
+            "width": 200,
+            "height": 200,
+            "alt": {
+              "az": "ASK loqosu",
+              "en": "ASK logo",
+              "tr": "ASK logosu"
+            }
+          },
+          "url": "https://ask.org.az/",
+          "note": {
+            "az": "Azərbaycan Sahibkarlar Konfederasiyası",
+            "en": "Azerbaijan Confederation of Entrepreneurs",
+            "tr": "Azerbaycan Girişimciler Konfederasyonu"
+          }
+        },
+        {
+          "name": "AmCham Azerbaijan",
+          "logo": {
+            "src": "/assets/img/sponsors/amcham.png",
+            "width": 454,
+            "height": 240,
+            "alt": {
+              "az": "AmCham Azerbaijan loqosu",
+              "en": "AmCham Azerbaijan logo",
+              "tr": "AmCham Azerbaijan logosu"
+            }
+          },
+          "url": "https://amcham.az/",
+          "note": {
+            "az": "Azərbaycanda Amerika Ticarət Palatası",
+            "en": "American Chamber of Commerce in Azerbaijan",
+            "tr": "Azerbaycan Amerikan Ticaret Odası"
+          }
+        },
+        {
+          "name": "Türk Dünyası Tarım Birliği",
+          "logo": {
+            "src": "/assets/img/sponsors/turkdunya.png",
+            "width": 380,
+            "height": 380,
+            "alt": {
+              "az": "Türk Dünyası Tarım Birliği loqosu",
+              "en": "Türk Dünyası Tarım Birliği logo",
+              "tr": "Türk Dünyası Tarım Birliği logosu"
+            }
+          },
+          "url": "https://www.tdtb.com.tr/",
+          "note": {
+            "az": "Beynəlxalq aqrar birlik",
+            "en": "Turkic World Agricultural Union",
+            "tr": "Uluslararası tarım birliği"
+          }
+        },
+        {
+          "name": "Fayda",
+          "logo": {
+            "src": "/assets/img/sponsors/fayda.png",
+            "width": 461,
+            "height": 171,
+            "alt": {
+              "az": "Fayda loqosu",
+              "en": "Fayda logo",
+              "tr": "Fayda logosu"
+            }
+          },
+          "url": null,
+          "note": {
+            "az": "İş Adamları Platforması",
+            "en": "Business platform",
+            "tr": "İş Adamları Platformu"
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Sponsorlar",
+        "en": "Sponsors",
+        "tr": "Sponsorlar"
+      },
+      "items": [
+        {
+          "name": "ELBA",
+          "logo": {
+            "src": "/assets/img/sponsors/elba.png",
+            "width": 141,
+            "height": 240,
+            "alt": {
+              "az": "ELBA loqosu",
+              "en": "ELBA logo",
+              "tr": "ELBA logosu"
+            }
+          },
+          "url": null,
+          "note": {
+            "az": "Elba Chem QSC",
+            "en": "Elba Chem CJSC",
+            "tr": "Elba Chem QSC"
+          }
+        },
+        {
+          "name": "Agro Union",
+          "logo": {
+            "src": "/assets/img/sponsors/agro-union.png",
+            "width": 640,
+            "height": 174,
+            "alt": {
+              "az": "Agro Union loqosu",
+              "en": "Agro Union logo",
+              "tr": "Agro Union logosu"
+            }
+          },
+          "url": "https://agrounion.az/",
+          "note": {
+            "az": "Agro Union MMC",
+            "en": "Agro Union LLC",
+            "tr": "Agro Union MMC"
+          }
+        },
+        {
+          "name": "Aqromarket",
+          "logo": {
+            "src": "/assets/img/sponsors/aqromarket.png",
+            "width": 547,
+            "height": 240,
+            "alt": {
+              "az": "Aqromarket loqosu",
+              "en": "Aqromarket logo",
+              "tr": "Aqromarket logosu"
+            }
+          },
+          "url": "https://agromarket.az/",
+          "note": {
+            "az": "Aqromarket Servis MMC",
+            "en": "Aqromarket Servis LLC",
+            "tr": "Aqromarket Servis MMC"
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Dəstəkçilər",
+        "en": "Supporters",
+        "tr": "Destekçiler"
+      },
+      "items": [
+        {
+          "name": "Moon Group",
+          "logo": {
+            "src": "/assets/img/sponsors/moongroup.png",
+            "width": 507,
+            "height": 240,
+            "alt": {
+              "az": "Moon Group loqosu",
+              "en": "Moon Group logo",
+              "tr": "Moon Group logosu"
+            }
+          },
+          "url": "https://moongroup.az/",
+          "note": null
+        },
+        {
+          "name": "Agro Lid",
+          "logo": {
+            "src": "/assets/img/sponsors/agrolid.png",
+            "width": 395,
+            "height": 240,
+            "alt": {
+              "az": "Agro Lid loqosu",
+              "en": "Agro Lid logo",
+              "tr": "Agro Lid logosu"
+            }
+          },
+          "url": null,
+          "note": null
+        },
+        {
+          "name": "Zirvə Agro",
+          "logo": {
+            "src": "/assets/img/sponsors/zirva-agro.png",
+            "width": 240,
+            "height": 240,
+            "alt": {
+              "az": "Zirvə Agro loqosu",
+              "en": "Zirvə Agro logo",
+              "tr": "Zirvə Agro logosu"
+            }
+          },
+          "url": "https://www.zirveagro.az/",
+          "note": {
+            "az": "Zirvə Agro MMC",
+            "en": "Zirvə Agro LLC",
+            "tr": "Zirvə Agro MMC"
+          }
+        },
+        {
+          "name": "matrixpro",
+          "logo": {
+            "src": "/assets/img/sponsors/matrixpro.png",
+            "width": 344,
+            "height": 57,
+            "alt": {
+              "az": "matrixpro loqosu",
+              "en": "matrixpro logo",
+              "tr": "matrixpro logosu"
+            }
+          },
+          "url": "https://matrixpro.shop/",
+          "note": null
+        },
+        {
+          "name": "Farmwell",
+          "logo": {
+            "src": "/assets/img/sponsors/farmwell.png",
+            "width": 680,
+            "height": 80,
+            "alt": {
+              "az": "Farmwell loqosu",
+              "en": "Farmwell logo",
+              "tr": "Farmwell logosu"
+            }
+          },
+          "url": "https://farmwell-advisory.com/",
+          "note": {
+            "az": "Aqrar konsaltinq",
+            "en": "Agricultural consultancy",
+            "tr": "Tarım danışmanlığı"
+          }
+        },
+        {
+          "name": "Royaltech",
+          "logo": {
+            "src": "/assets/img/sponsors/royaltech.png",
+            "width": 680,
+            "height": 190,
+            "alt": {
+              "az": "Royaltech loqosu",
+              "en": "Royaltech logo",
+              "tr": "Royaltech logosu"
+            }
+          },
+          "url": "https://royaltech.net/",
+          "note": {
+            "az": "Kənd təsərrüfatı üçün texnologiyalar",
+            "en": "Technology for agriculture",
+            "tr": "Tarım için teknoloji"
+          }
+        },
+        {
+          "name": "AKY Technology",
+          "logo": {
+            "src": "/assets/img/sponsors/aky.png",
+            "width": 640,
+            "height": 206,
+            "alt": {
+              "az": "AKY Technology loqosu",
+              "en": "AKY Technology logo",
+              "tr": "AKY Technology logosu"
+            }
+          },
+          "url": "https://www.akytechnology.com/en/",
+          "note": null
+        },
+        {
+          "name": "Sezer",
+          "logo": {
+            "src": "/assets/img/sponsors/sezer.png",
+            "width": 640,
+            "height": 196,
+            "alt": {
+              "az": "Sezer loqosu",
+              "en": "Sezer logo",
+              "tr": "Sezer logosu"
+            }
+          },
+          "url": "https://www.sezermac.com/",
+          "note": {
+            "az": "Sezer Tarım ve Sağım Teknolojileri",
+            "en": "Sezer Tarım ve Sağım Teknolojileri",
+            "tr": "Sezer Tarım ve Sağım Teknolojileri"
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Bilet tərəfdaşı",
+        "en": "Ticketing partner",
+        "tr": "Bilet ortağı"
+      },
+      "items": [
+        {
+          "name": "BirBilet",
+          "logo": {
+            "src": "/assets/img/logo/birbilet-logo.png",
+            "width": 700,
+            "height": 259,
+            "alt": {
+              "az": "BirBilet loqosu",
+              "en": "BirBilet logo",
+              "tr": "BirBilet logosu"
+            }
+          },
+          "url": "https://birbilet.az/az/",
+          "note": {
+            "az": "Bilet satışı",
+            "en": "Ticket sales",
+            "tr": "Bilet satışı"
+          }
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Media tərəfdaşları",
+        "en": "Media partners",
+        "tr": "Medya ortakları"
+      },
+      "items": [
+        {
+          "name": "Biznes TV",
+          "logo": {
+            "src": "/assets/img/sponsors/biznes-tv.png",
+            "width": 460,
+            "height": 139,
+            "alt": {
+              "az": "Biznes TV loqosu",
+              "en": "Biznes TV logo",
+              "tr": "Biznes TV logosu"
+            }
+          },
+          "url": "https://biznestv.az/",
+          "note": null
+        },
+        {
+          "name": "arb24",
+          "logo": {
+            "src": "/assets/img/sponsors/arb24.png",
+            "width": 680,
+            "height": 236,
+            "alt": {
+              "az": "arb24 loqosu",
+              "en": "arb24 logo",
+              "tr": "arb24 logosu"
+            }
+          },
+          "url": "https://arb24.az/",
+          "note": null
+        },
+        {
+          "name": "Trend",
+          "logo": {
+            "src": "/assets/img/sponsors/trend.png",
+            "width": 541,
+            "height": 240,
+            "alt": {
+              "az": "Trend loqosu",
+              "en": "Trend logo",
+              "tr": "Trend logosu"
+            }
+          },
+          "url": "https://www.trend.az/",
+          "note": {
+            "az": "Trend informasiya agentliyi",
+            "en": "Trend News Agency",
+            "tr": "Trend Haber Ajansı"
+          }
+        },
+        {
+          "name": "SeraHaber",
+          "logo": {
+            "src": "/assets/img/sponsors/serahaber.png",
+            "width": 640,
+            "height": 66,
+            "alt": {
+              "az": "SeraHaber loqosu",
+              "en": "SeraHaber logo",
+              "tr": "SeraHaber logosu"
+            }
+          },
+          "url": null,
+          "note": null
+        },
+        {
+          "name": "KY Agro Media",
+          "logo": {
+            "src": "/assets/img/sponsors/ky.png",
+            "width": 614,
+            "height": 240,
+            "alt": {
+              "az": "KY Agro Media loqosu",
+              "en": "KY Agro Media logo",
+              "tr": "KY Agro Media logosu"
+            }
+          },
+          "url": null,
+          "note": null
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/img/2026/gallery/g25.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Forumun səhnə fonu qarşısında qrup şəkli",
+        "en": "Group photo in front of the forum stage backdrop",
+        "tr": "Forum sahne fonu önünde toplu fotoğraf"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g01.jpg",
+      "width": 1040,
+      "height": 847,
+      "alt": {
+        "az": "Uşaq xoru forumun səhnəsində; arxa ekranda tərəfdaşların loqoları",
+        "en": "Children’s choir on the forum stage, with partner logos on the screen behind",
+        "tr": "Forum sahnesinde çocuk korosu; arka ekranda ortak logoları"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g07.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Forumun keçirildiyi zal, ayaq üstə dayanan iştirakçılar",
+        "en": "The forum hall with participants on their feet",
+        "tr": "Forum salonu, ayakta duran katılımcılar"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g08.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Ön cərgədə əyləşən qonaqlar",
+        "en": "Guests seated in the front row",
+        "tr": "Ön sırada oturan konuklar"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g09.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Kürsüdə çıxış edən qadın natiq",
+        "en": "A speaker addressing the forum from the podium",
+        "tr": "Kürsüde konuşan kadın konuşmacı"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g10.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Rəsmi açılış: kürsüdən çıxış",
+        "en": "Official opening: address from the podium",
+        "tr": "Resmi açılış: kürsüden konuşma"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g11.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Rəsmi açılış mərasimində natiq",
+        "en": "Speaker at the official opening ceremony",
+        "tr": "Resmi açılış töreninde konuşmacı"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g12.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Açılış nitqi zamanı",
+        "en": "During the opening speeches",
+        "tr": "Açılış konuşmaları sırasında"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g13.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Açılış mərasimində qonağın çıxışı",
+        "en": "A guest speaking at the opening ceremony",
+        "tr": "Açılış töreninde bir konuğun konuşması"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g14.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Kürsüdə natiq, ekranda forumun loqosu",
+        "en": "Speaker at the podium with the forum logo on screen",
+        "tr": "Kürsüde konuşmacı, ekranda forum logosu"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g16.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Açılış hissəsindən an",
+        "en": "A moment from the opening session",
+        "tr": "Açılış bölümünden bir an"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g02.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "az": "Panel iştirakçısı səhnədə çıxış edir",
+        "en": "Panellist speaking on stage",
+        "tr": "Sahnede konuşan panelist"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g03.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": {
+        "az": "Panel müzakirəsində moderator",
+        "en": "Moderator during a panel discussion",
+        "tr": "Panel oturumunda moderatör"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g04.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": {
+        "az": "Panel iştirakçısı fikrini izah edir",
+        "en": "Panellist making a point",
+        "tr": "Görüşünü açıklayan panelist"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g05.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": {
+        "az": "İki panel iştirakçısı müzakirə zamanı",
+        "en": "Two panellists during the discussion",
+        "tr": "Tartışma sırasında iki panelist"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g06.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": {
+        "az": "Panel sessiyasında çıxış",
+        "en": "Contribution during a panel session",
+        "tr": "Panel oturumunda bir konuşma"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g17.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Panel iştirakçısı forumun səhnəsində",
+        "en": "Panellist on the forum stage",
+        "tr": "Forum sahnesinde panelist"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g18.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Zaldan panel səhnəsinin görünüşü",
+        "en": "The panel stage seen from the audience",
+        "tr": "Salondan panel sahnesinin görünümü"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g20.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Panel iştirakçısı çıxış zamanı",
+        "en": "Panellist during their contribution",
+        "tr": "Konuşması sırasında panelist"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g21.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "2-ci panel: «Aqrar istehsal vasitələri ilə təminat»",
+        "en": "Panel 2 in session: supply of agricultural inputs",
+        "tr": "2. Panel oturumu: tarımsal üretim girdilerinin tedariki"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g22.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Moderator panel müzakirəsini aparır",
+        "en": "Moderator leading a panel discussion",
+        "tr": "Panel oturumunu yöneten moderatör"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g23.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "III Beynəlxalq Aqrar Biznes Forumunda panel iştirakçısı",
+        "en": "Panellist at the 3rd International Agro Business Forum",
+        "tr": "3. Uluslararası Agro İş Forumu’nda panelist"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g24.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Panel müzakirəsindən an",
+        "en": "A moment from a panel discussion",
+        "tr": "Panel oturumundan bir an"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g26.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Panel iştirakçısı səhnədə",
+        "en": "Panellist on stage",
+        "tr": "Sahnedeki panelist"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g27.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "3-cü panelin spikerləri səhnədə",
+        "en": "Panel 3 speakers on stage",
+        "tr": "3. Panel konuşmacıları sahnede"
+      }
+    },
+    {
+      "src": "/assets/img/2026/gallery/g28.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "az": "Panel müzakirəsi zamanı çıxış",
+        "en": "Speaking during a panel discussion",
+        "tr": "Panel tartışması sırasında konuşma"
+      }
+    },
+    {
+      "src": "/assets/img/2026/teaser2.jpg",
+      "width": 1200,
+      "height": 656,
+      "alt": {
+        "az": "Forumun anons görüntüsü: loqo, ağ fon",
+        "en": "Forum announcement visual: logo on white",
+        "tr": "Forum duyuru görseli: beyaz zemin üzerinde logo"
+      }
+    },
+    {
+      "src": "/assets/img/2026/teaser3.jpg",
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "az": "Forumun anons görüntüsü: loqo, yaşıl fon",
+        "en": "Forum announcement visual: logo on green",
+        "tr": "Forum duyuru görseli: yeşil zemin üzerinde logo"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "src": "/assets/video/reels/reel-nigar-cagiris.mp4",
+      "poster": "/assets/video/reels/reel-nigar-cagiris.jpg",
+      "width": 540,
+      "height": 960,
+      "duration": 79,
+      "title": {
+        "az": "Nigar Ələsgərova, layihə rəhbəri: foruma dəvət",
+        "en": "Nigar Ələsgərova, project lead: invitation to the forum",
+        "tr": "Nigar Ələsgərova, proje lideri: foruma davet"
+      },
+      "note": {
+        "az": "Forumdan əvvəl yayımlanmış müraciət",
+        "en": "Recorded before the forum",
+        "tr": "Forumdan önce yayımlanan mesaj"
+      }
+    },
+    {
+      "src": "/assets/video/reels/reel-atib.mp4",
+      "poster": "/assets/video/reels/reel-atib.jpg",
+      "width": 540,
+      "height": 960,
+      "duration": 79,
+      "title": {
+        "az": "Mürsəl Rüstəmov, ATİB İdarə Heyətinin sədri",
+        "en": "Mürsəl Rüstəmov, Chairman of the Board, ATİB",
+        "tr": "Mürsəl Rüstəmov, ATİB Yönetim Kurulu Başkanı"
+      },
+      "note": {
+        "az": "Forumdan əvvəl yayımlanmış müraciət",
+        "en": "Recorded before the forum",
+        "tr": "Forumdan önce yayımlanan mesaj"
+      }
+    },
+    {
+      "src": "/assets/video/reels/reel-dogan.mp4",
+      "poster": "/assets/video/reels/reel-dogan.jpg",
+      "width": 540,
+      "height": 960,
+      "duration": 82,
+      "title": {
+        "az": "Doğan Başaran: forum haqqında",
+        "en": "Doğan Başaran on the forum",
+        "tr": "Doğan Başaran: forum hakkında"
+      },
+      "note": {
+        "az": "Forumdan əvvəl yayımlanmış müraciət",
+        "en": "Recorded before the forum",
+        "tr": "Forumdan önce yayımlanan mesaj"
+      }
+    },
+    {
+      "src": "/assets/video/reels/reel-nigar-1.mp4",
+      "poster": "/assets/video/reels/reel-nigar-1.jpg",
+      "width": 540,
+      "height": 960,
+      "duration": 55,
+      "title": {
+        "az": "Nigar Ələsgərova: forum haqqında (1)",
+        "en": "Nigar Ələsgərova on the forum (1)",
+        "tr": "Nigar Ələsgərova: forum hakkında (1)"
+      },
+      "note": {
+        "az": "Forumdan əvvəl yayımlanmış müraciət",
+        "en": "Recorded before the forum",
+        "tr": "Forumdan önce yayımlanan mesaj"
+      }
+    },
+    {
+      "src": "/assets/video/reels/reel-nigar-2.mp4",
+      "poster": "/assets/video/reels/reel-nigar-2.jpg",
+      "width": 540,
+      "height": 960,
+      "duration": 51,
+      "title": {
+        "az": "Nigar Ələsgərova: forum haqqında (2)",
+        "en": "Nigar Ələsgərova on the forum (2)",
+        "tr": "Nigar Ələsgərova: forum hakkında (2)"
+      },
+      "note": {
+        "az": "Forumdan əvvəl yayımlanmış müraciət",
+        "en": "Recorded before the forum",
+        "tr": "Forumdan önce yayımlanan mesaj"
+      }
+    },
+    {
+      "src": "/assets/video/reels/reel-hakan.mp4",
+      "poster": "/assets/video/reels/reel-hakan.jpg",
+      "width": 540,
+      "height": 960,
+      "duration": 38,
+      "title": {
+        "az": "Hakan Özbek, “Elba Chem” QSC-nin direktoru",
+        "en": "Hakan Özbek, Director, Elba Chem CJSC",
+        "tr": "Hakan Özbek, Elba Chem QSC Direktörü"
+      },
+      "note": {
+        "az": "Forumdan əvvəl yayımlanmış müraciət",
+        "en": "Recorded before the forum",
+        "tr": "Forumdan önce yayımlanan mesaj"
+      }
+    },
+    {
+      "src": "/assets/video/reels/reel-vidadi.mp4",
+      "poster": "/assets/video/reels/reel-vidadi.jpg",
+      "width": 540,
+      "height": 960,
+      "duration": 41,
+      "title": {
+        "az": "Vidadi Məmmədov, “Agro Union” MMC-nin direktoru",
+        "en": "Vidadi Məmmədov, Director, Agro Union LLC",
+        "tr": "Vidadi Məmmədov, Agro Union MMC Direktörü"
+      },
+      "note": {
+        "az": "Forumdan əvvəl yayımlanmış müraciət",
+        "en": "Recorded before the forum",
+        "tr": "Forumdan önce yayımlanan mesaj"
+      }
+    }
+  ],
+  "documents": [
+    {
+      "title": {
+        "az": "Forumun proqramı — Azərbaycan dilində (DOCX)",
+        "en": "Forum programme — in Azerbaijani (DOCX)",
+        "tr": "Forum programı — Azerbaycanca (DOCX)"
+      },
+      "href": "/assets/docs/agro-forum-3-program.docx",
+      "lang": "az",
+      "format": "docx"
+    },
+    {
+      "title": {
+        "az": "Forumun təqdimatı (forumdan əvvəl) — Azərbaycan dilində (PDF)",
+        "en": "Forum presentation (pre-event) — in Azerbaijani (PDF)",
+        "tr": "Forum sunumu (etkinlik öncesi) — Azerbaycanca (PDF)"
+      },
+      "href": "/assets/docs/iabf-2026-az.pdf",
+      "lang": "az",
+      "format": "pdf"
+    },
+    {
+      "title": {
+        "az": "Forumun təqdimatı (forumdan əvvəl) — ingilis dilində (PDF)",
+        "en": "Forum presentation (pre-event) — in English (PDF)",
+        "tr": "Forum sunumu (etkinlik öncesi) — İngilizce (PDF)"
+      },
+      "href": "/assets/docs/iabf-2026-en.pdf",
+      "lang": "en",
+      "format": "pdf"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-10-09",
+      "tag": {
+        "az": "Xəbər",
+        "en": "News",
+        "tr": "Haber"
+      },
+      "title": {
+        "az": "III Beynəlxalq Aqrar Biznes Forumu Bakıda keçirildi",
+        "en": "3rd International Agro Business Forum held in Baku",
+        "tr": "3. Uluslararası Agro İş Forumu Bakü’de gerçekleştirildi"
+      },
+      "text": {
+        "az": "8 ölkədən 280 iştirakçı və 64 şirkət; rəsmi açılış, üç panel müzakirəsi və B2B görüşləri.",
+        "en": "280 participants from 8 countries and 64 companies; an official opening, three panel discussions and B2B meetings.",
+        "tr": "8 ülkeden 280 katılımcı ve 64 şirket; resmi açılış, üç panel oturumu ve B2B görüşmeler."
+      },
+      "href": "/forums/2026/",
+      "image": {
+        "src": "/assets/img/2026/gallery/g01.jpg",
+        "width": 1040,
+        "height": 847,
+        "alt": {
+          "az": "Uşaq xoru forumun səhnəsində",
+          "en": "Children’s choir on the forum stage",
+          "tr": "Forum sahnesinde çocuk korosu"
+        }
+      }
+    }
+  ],
+  "registration": {
+    "status": "closed",
+    "provider": "BirBilet",
+    "url": null
+  },
+  "expected": null,
+  "seo": {
+    "title": {
+      "az": "III Beynəlxalq Aqrar Biznes Forumu 2026, Bakı",
+      "en": "3rd International Agro Business Forum 2026, Baku",
+      "tr": "3. Uluslararası Agro İş Forumu 2026, Bakü"
+    },
+    "description": {
+      "az": "9 oktyabr 2026, Radisson Hotel Baku: 8 ölkədən 280 iştirakçı, 64 şirkət. Proqram, panellər, spikerlər, tərəfdaşlar və fotolar.",
+      "en": "9 October 2026, Radisson Hotel Baku: 280 participants from 8 countries, 64 companies. Programme, panels, speakers, partners and photos.",
+      "tr": "9 Ekim 2026, Radisson Hotel Baku: 8 ülkeden 280 katılımcı, 64 şirket. Program, paneller, konuşmacılar, ortaklar ve fotoğraflar."
+    }
+  },
+  "sources": [
+    "Date 9 Oct 2026 (one day), 09:00–17:00: agro-forum-3-program.docx; #programModal in site/index.html; panels/2026/poster.jpg; abf-2027-az.pdf p3 and p6 ('1 gün'); iabf-2026-az/en.pdf. The old '8–9 Oktyabr' / '08.10.2026' / '2 Forum günü' on the single-page site was wrong (8 and 10 Oct were pre-event side events in the iabf-2026 deck).",
+    "Stats 8 countries / 64 companies / 3 panels / 280 participants / 1 day: abf-2027-az.pdf p6 (docs/audit/content-2027-stats.md).",
+    "Organisers ATİB, Biznes TV, Agriconnect: site/index.html f2026 text; iabf-2026-az.pdf; poster.jpg.",
+    "Agenda, panels, moderators, speakers and talk topics: agro-forum-3-program.docx and #programModal (identical); 'Fövqaladə' typo corrected to 'Fövqəladə'. Doğan Başaran role as in the programme (TDTB chair); his promo reel caption says 'founder of Agriconnect Türkiye'.",
+    "Panel 2 poster: panels/2026/panel2.jpg.jpeg (1280x1600, the real poster); panels/2026/panel2.jpg is a single-speaker card for Ramazan Karaşahin and is not used.",
+    "Partners by role: git 14ec959:site/index.html #partners (lines ~445–620); cross-checked with poster footers and the stage screen in gallery g01/g25. FAYTON (visible on the stage screen) not added: unconfirmed.",
+    "Goal paragraph: iabf-2026-az.pdf p2 ('Tədbirin məqsədi'). Deck prices and 'expected outcomes' (12 countries, 3 days, 250) are pre-event and not shown.",
+    "Videos: site/assets/video/reels/* — all seven are pre-forum promo/invitation clips for the 2026 forum (overlays: '3rd International Agro Business Forum · 9 oktyabr · Radisson Hotel Baku').",
+    "Gallery: site/assets/img/2026/gallery (26 photos; g15, g19 do not exist) + pre-event teasers teaser2/teaser3."
+  ]
+}

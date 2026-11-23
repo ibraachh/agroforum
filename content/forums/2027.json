@@ -1,0 +1,563 @@
+{
+  "year": 2027,
+  "edition": 4,
+  "status": "upcoming",
+  "title": {
+    "az": "International Agro Business Forum 2027",
+    "en": "International Agro Business Forum 2027",
+    "tr": "International Agro Business Forum 2027"
+  },
+  "editionLabel": {
+    "az": "IV Beynəlxalq Aqrar Biznes Forumu",
+    "en": "4th International Agro Business Forum",
+    "tr": "4. Uluslararası Agro İş Forumu"
+  },
+  "dates": {
+    "start": "2027-05-18",
+    "end": "2027-05-18",
+    "startTime": "09:00",
+    "endTime": null,
+    "timezone": "+04:00",
+    "startISO": "2027-05-18T09:00:00+04:00",
+    "display": {
+      "az": "18 may 2027",
+      "en": "18 May 2027",
+      "tr": "18 Mayıs 2027"
+    },
+    "weekday": {
+      "az": "çərşənbə axşamı",
+      "en": "Tuesday",
+      "tr": "Salı"
+    }
+  },
+  "venue": {
+    "name": "Radisson Hotel Baku",
+    "city": {
+      "az": "Bakı",
+      "en": "Baku",
+      "tr": "Bakü"
+    },
+    "country": {
+      "az": "Azərbaycan",
+      "en": "Azerbaijan",
+      "tr": "Azerbaycan"
+    },
+    "address": null
+  },
+  "summary": {
+    "az": "IV Beynəlxalq Aqrar Biznes Forumu 18 may 2027-ci ildə Bakıda, Radisson Hotel Baku-da keçiriləcək. Biletlər BirBilet-də satışdadır.",
+    "en": "The 4th International Agro Business Forum takes place on 18 May 2027 at Radisson Hotel Baku. Tickets are available on BirBilet.",
+    "tr": "4. Uluslararası Agro İş Forumu 18 Mayıs 2027'de Bakü'de, Radisson Hotel Baku'da düzenlenecek. Biletler BirBilet'te satışta."
+  },
+  "overview": [
+    {
+      "az": "IV Beynəlxalq Aqrar Biznes Forumu 18 may 2027-ci ildə, saat 09:00-da Bakıda, Radisson Hotel Baku-da başlayacaq. Forumun təşkilatçıları Biznes TV və Türk Dünyası Tarım Birliyidir.",
+      "en": "The 4th International Agro Business Forum opens at 09:00 on 18 May 2027 at Radisson Hotel Baku. It is organised by Biznes TV and the Turkic World Agricultural Union.",
+      "tr": "4. Uluslararası Agro İş Forumu 18 Mayıs 2027'de saat 09:00'da Bakü'deki Radisson Hotel Baku'da başlayacak. Forumun organizatörleri Biznes TV ve Türk Dünyası Tarım Birliği'dir."
+    },
+    {
+      "az": "Forumun əsas məqsədi aqrar sektorda fəaliyyət göstərən şirkətlər arasında dayanıqlı B2B tərəfdaşlıqları qurmaq və korporativ əməkdaşlıq üçün yeni mühit formalaşdırmaqdır.",
+      "en": "The forum's main aim is to build lasting B2B partnerships between companies working in agriculture and to create a new setting for corporate cooperation.",
+      "tr": "Forumun temel amacı, tarım sektöründe faaliyet gösteren şirketler arasında kalıcı B2B ortaklıkları kurmak ve kurumsal iş birliği için yeni bir ortam oluşturmaktır."
+    },
+    {
+      "az": "Forum müasir innovasiyaların və qabaqcıl texnologiyaların kənd təsərrüfatına tətbiqini önə çəkir. O, iştirakçılara qlobal rəqabət qabiliyyətini artırmaq və birbaşa investisiya imkanlarına çıxış əldə etmək üçün strateji platforma rolunu oynayır.",
+      "en": "The forum focuses on bringing modern innovation and advanced technology into agriculture, and serves as a strategic platform where participants can strengthen their global competitiveness and explore direct investment opportunities.",
+      "tr": "Forum, modern inovasyonların ve ileri teknolojilerin tarıma entegrasyonunu merkeze alıyor; katılımcılara küresel rekabet güçlerini artırmaları ve doğrudan yatırım fırsatlarına ulaşmaları için stratejik bir platform sunuyor."
+    },
+    {
+      "az": "Proqram, spikerlər və tərəfdaşlar haqqında məlumat yaxın zamanda açıqlanacaq.",
+      "en": "The programme, speakers and partners will be announced soon.",
+      "tr": "Program, konuşmacılar ve iş ortakları yakında açıklanacak."
+    }
+  ],
+  "heroImage": {
+    "src": "/assets/img/2027/forum-2027.jpg",
+    "width": 1600,
+    "height": 900,
+    "alt": {
+      "az": "IV Beynəlxalq Aqrar Biznes Forumu — 18 may 2027, Radisson Hotel Baku",
+      "en": "4th International Agro Business Forum — 18 May 2027, Radisson Hotel Baku",
+      "tr": "4. Uluslararası Agro İş Forumu — 18 Mayıs 2027, Radisson Hotel Baku"
+    }
+  },
+  "cardImage": {
+    "src": "/assets/img/2027/forum-2027.jpg",
+    "width": 1600,
+    "height": 900,
+    "alt": {
+      "az": "IV Beynəlxalq Aqrar Biznes Forumu — 18 may 2027, Radisson Hotel Baku",
+      "en": "4th International Agro Business Forum — 18 May 2027, Radisson Hotel Baku",
+      "tr": "4. Uluslararası Agro İş Forumu — 18 Mayıs 2027, Radisson Hotel Baku"
+    }
+  },
+  "squareImage": {
+    "src": "/assets/img/2027/forum-2027-square.jpg",
+    "width": 1080,
+    "height": 1080,
+    "alt": {
+      "az": "IV Beynəlxalq Aqrar Biznes Forumu — 18 may 2027, Bakı",
+      "en": "4th International Agro Business Forum — 18 May 2027, Baku",
+      "tr": "4. Uluslararası Agro İş Forumu — 18 Mayıs 2027, Bakü"
+    }
+  },
+  "stats": [],
+  "agenda": [],
+  "panels": [],
+  "speakers": [],
+  "partners": [
+    {
+      "role": {
+        "az": "Təşkilatçılar",
+        "en": "Organisers",
+        "tr": "Organizatörler"
+      },
+      "items": [
+        {
+          "name": "Biznes TV",
+          "logo": {
+            "src": "/assets/img/sponsors/biznes-tv.png",
+            "width": 460,
+            "height": 139,
+            "alt": {
+              "az": "Biznes TV",
+              "en": "Biznes TV",
+              "tr": "Biznes TV"
+            }
+          },
+          "url": "https://biznestv.az/",
+          "note": null
+        },
+        {
+          "name": "Türk Dünyası Tarım Birliyi",
+          "nameL": {
+            "az": "Türk Dünyası Tarım Birliyi",
+            "en": "Turkic World Agricultural Union",
+            "tr": "Türk Dünyası Tarım Birliği"
+          },
+          "logo": {
+            "src": "/assets/img/sponsors/turkdunya.png",
+            "width": 380,
+            "height": 380,
+            "alt": {
+              "az": "Türk Dünyası Tarım Birliyi",
+              "en": "Turkic World Agricultural Union",
+              "tr": "Türk Dünyası Tarım Birliği"
+            }
+          },
+          "url": "https://www.tdtb.com.tr/",
+          "note": null
+        }
+      ]
+    },
+    {
+      "role": {
+        "az": "Bilet tərəfdaşı",
+        "en": "Ticketing partner",
+        "tr": "Bilet ortağı"
+      },
+      "items": [
+        {
+          "name": "BirBilet",
+          "logo": {
+            "src": "/assets/img/logo/birbilet-logo.png",
+            "width": 700,
+            "height": 259,
+            "alt": {
+              "az": "BirBilet",
+              "en": "BirBilet",
+              "tr": "BirBilet"
+            }
+          },
+          "url": "https://birbilet.az/az/tedbir/iv-beynelxalq-aqrar-biznes-forum",
+          "urlL": {
+            "az": "https://birbilet.az/az/tedbir/iv-beynelxalq-aqrar-biznes-forum",
+            "en": "https://birbilet.az/en/tedbir/iv-beynelxalq-aqrar-biznes-forum",
+            "tr": "https://birbilet.az/az/tedbir/iv-beynelxalq-aqrar-biznes-forum"
+          },
+          "note": {
+            "az": "Bilet satışı",
+            "en": "Ticket sales",
+            "tr": "Bilet satışı"
+          }
+        }
+      ]
+    }
+  ],
+  "participation": {
+    "forms": [
+      {
+        "az": "İştirakçı",
+        "en": "Participant",
+        "tr": "Katılımcı"
+      },
+      {
+        "az": "Baş sponsor",
+        "en": "General sponsor",
+        "tr": "Ana sponsor"
+      },
+      {
+        "az": "Sponsor",
+        "en": "Sponsor",
+        "tr": "Sponsor"
+      },
+      {
+        "az": "Dəstəkçi",
+        "en": "Supporter",
+        "tr": "Destekçi"
+      },
+      {
+        "az": "Rəsmi tərəfdaş",
+        "en": "Official partner",
+        "tr": "Resmi ortak"
+      },
+      {
+        "az": "Tərəfdaş",
+        "en": "Partner",
+        "tr": "Ortak"
+      },
+      {
+        "az": "Media tərəfdaşı",
+        "en": "Media partner",
+        "tr": "Medya ortağı"
+      }
+    ],
+    "packages": [
+      {
+        "id": "participant",
+        "group": "participant",
+        "name": {
+          "az": "Forum iştirakçısı",
+          "en": "Forum participant",
+          "tr": "Forum katılımcısı"
+        },
+        "quota": null,
+        "includes": [
+          {
+            "az": "Forumda iştirak hüququ",
+            "en": "Admission to the forum",
+            "tr": "Foruma katılım hakkı"
+          },
+          {
+            "az": "2 çay/qəhvə fasiləsi və nahar",
+            "en": "Two tea/coffee breaks and lunch",
+            "tr": "İki çay-kahve arası ve öğle yemeği"
+          }
+        ]
+      },
+      {
+        "id": "premium",
+        "group": "participant",
+        "name": {
+          "az": "Premium iştirak paketi",
+          "en": "Premium participation package",
+          "tr": "Premium katılım paketi"
+        },
+        "quota": null,
+        "includes": [
+          {
+            "az": "Forumda iştirak hüququ",
+            "en": "Admission to the forum",
+            "tr": "Foruma katılım hakkı"
+          },
+          {
+            "az": "2 çay/qəhvə fasiləsi və nahar",
+            "en": "Two tea/coffee breaks and lunch",
+            "tr": "İki çay-kahve arası ve öğle yemeği"
+          },
+          {
+            "az": "Aqrar Jurnalda 2 səhifəlik xüsusi müsahibə",
+            "en": "Two-page exclusive interview in Aqrar Jurnal",
+            "tr": "Aqrar Jurnal'da 2 sayfalık özel röportaj"
+          }
+        ]
+      },
+      {
+        "id": "supporter",
+        "group": "sponsorship",
+        "name": {
+          "az": "Dəstəkçi paketi",
+          "en": "Supporter package",
+          "tr": "Destekçi paketi"
+        },
+        "quota": 3,
+        "quotaLabel": {
+          "az": "3 nəfərlik iştirak kvotası",
+          "en": "Participant quota: 3 people",
+          "tr": "3 kişilik katılımcı kotası"
+        },
+        "includes": [
+          {
+            "az": "Forumda iştirak",
+            "en": "Participation in the forum",
+            "tr": "Foruma katılım"
+          },
+          {
+            "az": "Sosial mediada şirkətin tanıtım videosu",
+            "en": "Company promotional video on social media",
+            "tr": "Sosyal medyada şirket tanıtım videosu"
+          },
+          {
+            "az": "Loqonun bütün çap məhsullarında, afişalarda və əsas ekranda yerləşdirilməsi",
+            "en": "Logo on all printed materials, posters and the main screen",
+            "tr": "Logonun tüm basılı materyallerde, afişlerde ve ana ekranda yer alması"
+          },
+          {
+            "az": "Aqrar Jurnalda bir səhifəlik reklam",
+            "en": "Single-page advertisement in Aqrar Jurnal",
+            "tr": "Aqrar Jurnal'da tek sayfalık reklam"
+          },
+          {
+            "az": "Paneldə natiq kimi çıxış",
+            "en": "A speaker slot on a panel",
+            "tr": "Panelde konuşmacı olarak yer alma"
+          }
+        ]
+      },
+      {
+        "id": "sponsor",
+        "group": "sponsorship",
+        "name": {
+          "az": "Sponsorluq paketi",
+          "en": "Sponsorship package",
+          "tr": "Sponsorluk paketi"
+        },
+        "quota": 5,
+        "quotaLabel": {
+          "az": "5 nəfərlik iştirak kvotası",
+          "en": "Participant quota: 5 people",
+          "tr": "5 kişilik katılımcı kotası"
+        },
+        "includes": [
+          {
+            "az": "Forumda iştirak",
+            "en": "Participation in the forum",
+            "tr": "Foruma katılım"
+          },
+          {
+            "az": "Sosial mediada şirkətin tanıtım videosu",
+            "en": "Company promotional video on social media",
+            "tr": "Sosyal medyada şirket tanıtım videosu"
+          },
+          {
+            "az": "Loqonun bütün çap məhsullarında, afişalarda və əsas ekranda yerləşdirilməsi",
+            "en": "Logo on all printed materials, posters and the main screen",
+            "tr": "Logonun tüm basılı materyallerde, afişlerde ve ana ekranda yer alması"
+          },
+          {
+            "az": "Şirkət videosunun əsas ekranda nümayişi",
+            "en": "Company video shown on the main screen",
+            "tr": "Şirket videosunun ana ekranda gösterimi"
+          },
+          {
+            "az": "Forum zamanı şirkət üçün xüsusi çəkilən reels videoları",
+            "en": "Exclusive reels filmed for the company during the forum",
+            "tr": "Forum süresince şirkete özel çekilen reels videoları"
+          },
+          {
+            "az": "Biznes TV-də verilişə qonaq kimi dəvət",
+            "en": "Guest appearance on a Biznes TV programme",
+            "tr": "Biznes TV'de bir programa konuk olma"
+          },
+          {
+            "az": "Aqrar Jurnalda bir səhifəlik reklam",
+            "en": "Single-page advertisement in Aqrar Jurnal",
+            "tr": "Aqrar Jurnal'da tek sayfalık reklam"
+          },
+          {
+            "az": "Paneldə natiq kimi çıxış",
+            "en": "A speaker slot on a panel",
+            "tr": "Panelde konuşmacı olarak yer alma"
+          },
+          {
+            "az": "Forumda şirkətin təqdimatı üçün masa",
+            "en": "Presentation table for the company at the forum",
+            "tr": "Forumda şirket tanıtımı için masa"
+          }
+        ]
+      },
+      {
+        "id": "general-sponsor",
+        "group": "sponsorship",
+        "name": {
+          "az": "Baş sponsorluq paketi",
+          "en": "General sponsorship package",
+          "tr": "Ana sponsorluk paketi"
+        },
+        "quota": 7,
+        "quotaLabel": {
+          "az": "7 nəfərlik iştirak kvotası",
+          "en": "Participant quota: 7 people",
+          "tr": "7 kişilik katılımcı kotası"
+        },
+        "includes": [
+          {
+            "az": "Forumda iştirak",
+            "en": "Participation in the forum",
+            "tr": "Foruma katılım"
+          },
+          {
+            "az": "Sosial mediada şirkətin tanıtım videosu",
+            "en": "Company promotional video on social media",
+            "tr": "Sosyal medyada şirket tanıtım videosu"
+          },
+          {
+            "az": "Loqonun bütün çap məhsullarında, afişalarda və əsas ekranda yerləşdirilməsi",
+            "en": "Logo on all printed materials, posters and the main screen",
+            "tr": "Logonun tüm basılı materyallerde, afişlerde ve ana ekranda yer alması"
+          },
+          {
+            "az": "Şirkət videosunun əsas ekranda nümayişi",
+            "en": "Company video shown on the main screen",
+            "tr": "Şirket videosunun ana ekranda gösterimi"
+          },
+          {
+            "az": "Forum zamanı şirkət üçün xüsusi çəkilən reels videoları",
+            "en": "Exclusive reels filmed for the company during the forum",
+            "tr": "Forum süresince şirkete özel çekilen reels videoları"
+          },
+          {
+            "az": "Biznes TV-də verilişə qonaq kimi dəvət",
+            "en": "Guest appearance on a Biznes TV programme",
+            "tr": "Biznes TV'de bir programa konuk olma"
+          },
+          {
+            "az": "Aqrar Jurnalda bir səhifəlik reklam",
+            "en": "Single-page advertisement in Aqrar Jurnal",
+            "tr": "Aqrar Jurnal'da tek sayfalık reklam"
+          },
+          {
+            "az": "Aqrar Jurnalda 2 səhifəlik xüsusi müsahibə",
+            "en": "Two-page exclusive interview in Aqrar Jurnal",
+            "tr": "Aqrar Jurnal'da 2 sayfalık özel röportaj"
+          },
+          {
+            "az": "Caspian Agro Week-də canlı müsahibə və müsahibədən 2 reels",
+            "en": "Live interview at Caspian Agro Week, plus two reels from the interview",
+            "tr": "Caspian Agro Week'te canlı röportaj ve röportajdan 2 reels"
+          },
+          {
+            "az": "Paneldə natiq kimi çıxış",
+            "en": "A speaker slot on a panel",
+            "tr": "Panelde konuşmacı olarak yer alma"
+          },
+          {
+            "az": "Açılış nitqi",
+            "en": "Opening speech",
+            "tr": "Açılış konuşması"
+          },
+          {
+            "az": "Forumda şirkətin təqdimatı üçün masa",
+            "en": "Presentation table for the company at the forum",
+            "tr": "Forumda şirket tanıtımı için masa"
+          }
+        ]
+      }
+    ],
+    "pricesNote": {
+      "az": "Paketlərin qiymətləri sorğu əsasında təqdim olunur. Ətraflı məlumat üçün təşkilatçılarla əlaqə saxlayın və ya təqdimatı yükləyin.",
+      "en": "Package prices are available on request. Contact the organisers for an offer or download the presentation.",
+      "tr": "Paket fiyatları talep üzerine paylaşılır. Teklif için organizatörlerle iletişime geçebilir veya sunumu indirebilirsiniz."
+    },
+    "source": "abf-2027-az.pdf / abf-2027-en.pdf p9 (forms), p10 (participant packages), p11 (sponsorship packages); prices deliberately omitted"
+  },
+  "gallery": [],
+  "videos": [],
+  "documents": [
+    {
+      "title": {
+        "az": "IV Beynəlxalq Aqrar Biznes Forumu — təqdimat (AZ, PDF)",
+        "en": "4th International Agro Business Forum — presentation (AZ, PDF)",
+        "tr": "4. Uluslararası Agro İş Forumu — sunum (AZ, PDF)"
+      },
+      "href": "/assets/docs/abf-2027-az.pdf",
+      "lang": "az"
+    },
+    {
+      "title": {
+        "az": "IV Beynəlxalq Aqrar Biznes Forumu — təqdimat (EN, PDF)",
+        "en": "4th International Agro Business Forum — presentation (EN, PDF)",
+        "tr": "4. Uluslararası Agro İş Forumu — sunum (EN, PDF)"
+      },
+      "href": "/assets/docs/abf-2027-en.pdf",
+      "lang": "en"
+    }
+  ],
+  "news": [
+    {
+      "tag": {
+        "az": "Biletlər",
+        "en": "Tickets",
+        "tr": "Biletler"
+      },
+      "title": {
+        "az": "IV forumun biletləri BirBilet-də satışdadır",
+        "en": "Tickets for the 4th forum are on sale on BirBilet",
+        "tr": "4. Forum'un biletleri BirBilet'te satışta"
+      },
+      "text": {
+        "az": "18 may 2027-ci ildə keçiriləcək IV Beynəlxalq Aqrar Biznes Forumunun biletlərini rəsmi bilet tərəfdaşı BirBilet üzərindən almaq olar.",
+        "en": "Tickets for the 4th International Agro Business Forum on 18 May 2027 are available from the official ticketing partner, BirBilet.",
+        "tr": "18 Mayıs 2027'deki 4. Uluslararası Agro İş Forumu'nun biletleri resmi bilet ortağı BirBilet üzerinden satın alınabilir."
+      },
+      "href": "/forums/2027/#tickets"
+    },
+    {
+      "tag": {
+        "az": "Anons",
+        "en": "Announcement",
+        "tr": "Duyuru"
+      },
+      "title": {
+        "az": "IV Beynəlxalq Aqrar Biznes Forumu 18 may 2027-ci ildə Bakıda keçiriləcək",
+        "en": "4th International Agro Business Forum set for 18 May 2027 in Baku",
+        "tr": "4. Uluslararası Agro İş Forumu 18 Mayıs 2027'de Bakü'de"
+      },
+      "text": {
+        "az": "Forum Radisson Hotel Baku-da Biznes TV və Türk Dünyası Tarım Birliyinin təşkilatçılığı ilə keçiriləcək. Proqram və spikerlər yaxın zamanda açıqlanacaq.",
+        "en": "The forum will be held at Radisson Hotel Baku, organised by Biznes TV and the Turkic World Agricultural Union. The programme and speakers will be announced soon.",
+        "tr": "Forum, Biznes TV ve Türk Dünyası Tarım Birliği'nin organizasyonuyla Radisson Hotel Baku'da yapılacak. Program ve konuşmacılar yakında açıklanacak."
+      },
+      "href": "/forums/2027/"
+    }
+  ],
+  "registration": {
+    "status": "open",
+    "provider": "BirBilet",
+    "url": {
+      "az": "https://birbilet.az/az/tedbir/iv-beynelxalq-aqrar-biznes-forum",
+      "en": "https://birbilet.az/en/tedbir/iv-beynelxalq-aqrar-biznes-forum",
+      "tr": "https://birbilet.az/az/tedbir/iv-beynelxalq-aqrar-biznes-forum"
+    }
+  },
+  "comingSoon": [
+    "programme",
+    "speakers",
+    "partners"
+  ],
+  "expected": null,
+  "seo": {
+    "title": {
+      "az": "IV Beynəlxalq Aqrar Biznes Forumu — 18 may 2027, Bakı",
+      "en": "4th International Agro Business Forum — 18 May 2027",
+      "tr": "4. Uluslararası Agro İş Forumu — 18 Mayıs 2027"
+    },
+    "description": {
+      "az": "IV Beynəlxalq Aqrar Biznes Forumu 18 may 2027-ci ildə Radisson Hotel Baku-da. Təşkilatçılar: Biznes TV və Türk Dünyası Tarım Birliyi.",
+      "en": "4th International Agro Business Forum, 18 May 2027, Radisson Hotel Baku. Organised by Biznes TV and the Turkic World Agricultural Union.",
+      "tr": "4. Uluslararası Agro İş Forumu 18 Mayıs 2027'de Radisson Hotel Baku'da. Organizatörler: Biznes TV ve Türk Dünyası Tarım Birliği. Biletler BirBilet'te."
+    }
+  },
+  "sources": [
+    "Name: abf-2027-az.pdf p1 ('IV Beynəlxalq Aqrar Biznes Forum'), abf-2027-en.pdf p1 + creative forum-2027.jpg ('4th International Agro Business Forum'); BirBilet title. On the site the AZ name is written 'IV Beynəlxalq Aqrar Biznes Forumu' (grammatical izafet form, same as I–III forums and the site name).",
+    "Date 18 May 2027 (Tuesday): abf-2027 p7, creative forum-2027.jpg, BirBilet JSON-LD startDate 2027-05-18T09:00:00",
+    "Start time 09:00 Baku time: BirBilet (fetched 2026-11-23); no end time published (BirBilet calendar 09:00–11:00 looks like a default, not used)",
+    "Venue Radisson Hotel Baku: abf-2027 p7, creative, BirBilet location.name; street address not published (BirBilet shows a Park Inn by Radisson address, ambiguous)",
+    "Organisers Biznes TV + Türk Dünyası Tarım Birliyi (EN 'Turkic World Agricultural Union'): abf-2027-az/en p8, creative",
+    "Ticketing partner BirBilet: creative ('Ticketing partner'); tickets on sale (BirBilet offer availability InStock, 2026-11-23); BirBilet has az/en/ru pages, no tr page, so tr links to az",
+    "Overview aim: abf-2027 p2 (that page wrongly says 'Forum 2026' — copy error in the deck; year not quoted)",
+    "Participation forms: abf-2027 p9; packages and what they include: p10–11; prices omitted per facts policy (AZ deck AZN vs EN deck USD conflict); 'participant data sharing' (General package, p11) omitted pending legal review",
+    "News items carry no date: no source documents when the organisers announced the 4th forum or when BirBilet sales opened (git commit dates only show when this site changed). Tickets on sale: BirBilet InStock check",
+    "Images: forum-2027.jpg 1600x900, forum-2027-square.jpg 1080x1080 (sips)"
+  ]
+}

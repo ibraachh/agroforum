@@ -16,10 +16,16 @@ TMP_JSON="$OUT.tmp"
 mkdir -p "$(dirname "$OUT")"
 trap 'rm -f "$TMP_XML" "$TMP_JSON"' EXIT
 
-# пустой канал отдаёт 404 — тогда пишем пустой список, сайт покажет локальные ролики
-if ! curl -fsSL --max-time 20 \
-     "https://www.youtube.com/feeds/videos.xml?channel_id=$CHANNEL_ID" -o "$TMP_XML"; then
+code=$(curl -sSL --max-time 20 -w '%{http_code}' -o "$TMP_XML" \
+       "https://www.youtube.com/feeds/videos.xml?channel_id=$CHANNEL_ID" || true)
+
+if [ "$code" = "404" ]; then
+  # канал без видео отдаёт 404 — пустой список, сайт покажет локальные ролики
   printf '{"channel":"%s","videos":[]}\n' "$CHANNEL_ID" > "$TMP_JSON"
+elif [ "$code" != "200" ]; then
+  # сетевой сбой / 5xx / rate limit — оставляем прежний youtube.json как есть
+  echo "youtube-feed: HTTP ${code:-none}, keeping the previous $OUT" >&2
+  exit 1
 else
   python3 - "$TMP_XML" "$TMP_JSON" "$CHANNEL_ID" <<'PY'
 import json, sys, xml.etree.ElementTree as ET

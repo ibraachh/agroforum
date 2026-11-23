@@ -1,0 +1,441 @@
+{
+  "year": 2023,
+  "edition": 1,
+  "status": "completed",
+  "title": {
+    "az": "International Agro Business Forum 2023",
+    "en": "International Agro Business Forum 2023",
+    "tr": "International Agro Business Forum 2023"
+  },
+  "editionLabel": {
+    "az": "I Beynəlxalq Aqrar Biznes Forumu",
+    "en": "1st International Agro Business Forum",
+    "tr": "1. Uluslararası Agro İş Forumu"
+  },
+  "dates": {
+    "start": "2023-02-28",
+    "end": "2023-03-01",
+    "startTime": null,
+    "display": {
+      "az": "28 fevral – 1 mart 2023",
+      "en": "28 February – 1 March 2023",
+      "tr": "28 Şubat – 1 Mart 2023"
+    }
+  },
+  "venue": {
+    "name": "Baku Marriott Boulevard",
+    "city": {"az": "Bakı", "en": "Baku", "tr": "Bakü"},
+    "address": null
+  },
+  "summary": {
+    "az": "Birinci forum iki gün davam etdi: 10 ölkədən 55 şirkət, 900 iştirakçı, beş seminar və strateji panel, sərgi və B2B görüşlər.",
+    "en": "The forum's first edition: two days, 55 companies from 10 countries, 900 participants, five seminars and a strategic panel, an exhibition and B2B meetings.",
+    "tr": "İlk forum iki gün sürdü: 10 ülkeden 55 şirket, 900 katılımcı, beş seminer ve bir stratejik panel, fuar alanı ve B2B görüşmeleri."
+  },
+  "overview": [
+    {
+      "az": "Beynəlxalq Aqrar Biznes Forumu ilk dəfə 28 fevral – 1 mart 2023-cü il tarixlərində Bakıda, Baku Marriott Boulevard otelində keçirildi. Forum Türkiyə Cümhuriyyəti Kənd Təsərrüfatı və Meşə Nazirliyinin tərəfdaşlığı ilə, KOBSKA və AGRO TV Azərbaycan tərəfindən təşkil olundu.",
+      "en": "The International Agro Business Forum was held for the first time on 28 February – 1 March 2023 at the Baku Marriott Boulevard hotel in Baku. It was organised by ASEC (KOBSKA) and AGRO TV Azerbaijan in partnership with the Ministry of Agriculture and Forestry of the Republic of Türkiye.",
+      "tr": "Uluslararası Agro İş Forumu ilk kez 28 Şubat – 1 Mart 2023 tarihlerinde Bakü'deki Baku Marriott Boulevard otelinde düzenlendi. Forum, T.C. Tarım ve Orman Bakanlığı ortaklığında KOBSKA ve AGRO TV Azerbaycan tarafından organize edildi."
+    },
+    {
+      "az": "Açılış mərasimində dövlət qurumlarının, beynəlxalq təşkilatların və diplomatik korpusun nümayəndələri çıxış etdi. İki gün ərzində Türkiyə ilə Azərbaycan arasında aqrar əməkdaşlıq, innovasiyalar, meyvəçilik, su və suvarma texnologiyaları, eləcə də kənd təsərrüfatı texnologiyalarının transferi mövzularında beş seminar və strateji panel keçirildi.",
+      "en": "Speakers at the opening ceremony represented government bodies, international organisations and the diplomatic corps. Over the two days, five seminars and a strategic panel covered Türkiye–Azerbaijan cooperation in agriculture, innovation, fruit growing, water and irrigation technology, and the transfer of agricultural technology.",
+      "tr": "Açılış töreninde devlet kurumlarının, uluslararası kuruluşların ve diplomatik misyonların temsilcileri konuştu. İki gün boyunca Türkiye–Azerbaycan tarım iş birliği, inovasyon, meyvecilik, su ve sulama teknolojileri ile tarım teknolojilerinin aktarımı konularında beş seminer ve bir stratejik panel yapıldı."
+    },
+    {
+      "az": "Sərgi zonasında Hekaro, Stoller, Hi-tech Water Systems, Rostselmash və digər şirkətlər aqrar dronlar, suvarma sistemləri və kənd təsərrüfatı texnikası nümayiş etdirdi. B2B görüşlər fermerləri xarici investorlar və texnologiya təchizatçıları ilə birbaşa bir araya gətirdi. İlk forumun əsas mövzuları kənd təsərrüfatının rəqəmsallaşdırılması və investisiya imkanları oldu.",
+      "en": "In the exhibition area, Hekaro, Stoller, Hi-tech Water Systems, Rostselmash and other companies showed agricultural drones, irrigation systems and farm machinery. B2B meetings put farmers in direct contact with international investors and technology suppliers. The main themes of the first edition were the digitalisation of agriculture and investment opportunities.",
+      "tr": "Fuar alanında Hekaro, Stoller, Hi-tech Water Systems, Rostselmash ve diğer şirketler tarım dronlarını, sulama sistemlerini ve tarım makinelerini sergiledi. B2B görüşmeleri çiftçileri uluslararası yatırımcılar ve teknoloji tedarikçileriyle doğrudan buluşturdu. İlk forumun ana gündemini tarımın dijitalleşmesi ve yatırım fırsatları oluşturdu."
+    }
+  ],
+  "heroImage": {
+    "src": "/assets/img/2023/img3.jpg",
+    "width": 1600,
+    "height": 1068,
+    "alt": {
+      "az": "Baku Marriott Boulevard-da forumun dolu zalı, tribunada çıxış",
+      "en": "A full hall at the Baku Marriott Boulevard during a speech from the podium",
+      "tr": "Baku Marriott Boulevard'da dolu salon ve kürsüde bir konuşma"
+    }
+  },
+  "cardImage": {
+    "src": "/assets/img/2023/img9.jpg",
+    "width": 1600,
+    "height": 1066,
+    "alt": {
+      "az": "2023-cü il forumunda səhnədə panel müzakirəsi",
+      "en": "A panel discussion on stage at the 2023 forum",
+      "tr": "2023 forumunda sahnede bir panel tartışması"
+    }
+  },
+  "stats": [
+    {
+      "value": "10",
+      "label": {"az": "ölkə", "en": "countries", "tr": "ülke"},
+      "source": "abf-2027-az.pdf p4; abf-2027-en.pdf p4; iabf-2026-az.pdf p4; site/index.html:895"
+    },
+    {
+      "value": "55",
+      "label": {"az": "şirkət", "en": "companies", "tr": "şirket"},
+      "source": "abf-2027-az.pdf p4; abf-2027-en.pdf p4; iabf-2026-az.pdf p4; site/index.html:896"
+    },
+    {
+      "value": "6",
+      "label": {"az": "seminar və panel", "en": "seminars and panels", "tr": "seminer ve panel"},
+      "source": "abf-2027-az.pdf p4 (\"6 Panel\"); site/index.html:897 (\"6 Seminar & panel\"); documented sessions: 5 seminars + 1 strategic panel"
+    },
+    {
+      "value": "900",
+      "label": {"az": "iştirakçı", "en": "participants", "tr": "katılımcı"},
+      "source": "abf-2027-az.pdf p4; abf-2027-en.pdf p4; iabf-2026-az.pdf p4"
+    },
+    {
+      "value": "2",
+      "label": {"az": "gün", "en": "days", "tr": "gün"},
+      "source": "abf-2027-az.pdf p4; abf-2027-en.pdf p4"
+    }
+  ],
+  "agenda": [],
+  "panels": [
+    {
+      "kind": "panel",
+      "no": {"az": "Strateji panel", "en": "Strategic panel", "tr": "Stratejik panel"},
+      "title": {
+        "az": "Türkiyə və Azərbaycanın aqrar baxışı və ortaq hədəflər",
+        "en": "Türkiye and Azerbaijan: agricultural vision and shared goals",
+        "tr": "Türkiye ve Azerbaycan'ın tarım vizyonu ve ortak hedefler"
+      },
+      "date": {"az": "28 fevral 2023", "en": "28 February 2023", "tr": "28 Şubat 2023"},
+      "moderator": null,
+      "speakers": [
+        {"name": "Hakan Kalender", "role": {"az": "Türkiyənin Azərbaycandakı kənd təsərrüfatı müşaviri", "en": "Agriculture Counsellor of Türkiye in Azerbaijan", "tr": "Türkiye'nin Azerbaycan Tarım Müşaviri"}},
+        {"name": "Anar Cəfərov", "role": {"az": "Aqrar İnnovasiya Mərkəzinin direktoru", "en": "Director, Agrarian Innovation Centre", "tr": "Tarımsal İnovasyon Merkezi Direktörü"}},
+        {"name": "Firdovsi Fikrətzadə", "role": {"az": "Aqrar Tədqiqatlar Mərkəzinin direktoru", "en": "Director, Agrarian Research Centre", "tr": "Tarımsal Araştırmalar Merkezi Direktörü"}},
+        {"name": "Mehman İsmayılov", "role": {"az": "AKİA-nın sədr müavini", "en": "Deputy Chair, ACDA (AKİA)", "tr": "AKİA Başkan Yardımcısı"}}
+      ],
+      "poster": null
+    },
+    {
+      "kind": "seminar",
+      "no": {"az": "Seminar 1", "en": "Seminar 1", "tr": "Seminer 1"},
+      "title": {
+        "az": "Kənd təsərrüfatında Türkiyə – Azərbaycan: vizyon və əlaqələr",
+        "en": "Türkiye and Azerbaijan in agriculture: vision and ties",
+        "tr": "Tarımda Türkiye – Azerbaycan: vizyon ve ilişkiler"
+      },
+      "date": {"az": "28 fevral 2023, 14:30–15:15", "en": "28 February 2023, 14:30–15:15", "tr": "28 Şubat 2023, 14:30–15:15"},
+      "moderator": {"name": "Nigar Ələsgərova", "role": {"az": "KOBSKA İdarə Heyətinin sədri", "en": "Chair of the Board, ASEC (KOBSKA)", "tr": "KOBSKA Yönetim Kurulu Başkanı"}},
+      "speakers": [
+        {"name": "Hakan Kalender", "role": {"az": "Türkiyənin Azərbaycandakı kənd təsərrüfatı müşaviri", "en": "Agriculture Counsellor of Türkiye in Azerbaijan", "tr": "Türkiye'nin Azerbaycan Tarım Müşaviri"}},
+        {"name": "Firdovsi Fikrətzadə", "role": {"az": "Aqrar Tədqiqatlar Mərkəzinin direktoru", "en": "Director, Agrarian Research Centre", "tr": "Tarımsal Araştırmalar Merkezi Direktörü"}},
+        {"name": "Mehman İsmayılov", "role": {"az": "AKİA-nın sədr müavini", "en": "Deputy Chair, ACDA (AKİA)", "tr": "AKİA Başkan Yardımcısı"}},
+        {"name": "Zamir Dibirov", "role": {"az": "İqtisadi Zonaların İnkişafı Agentliyinin İdarə Heyəti sədrinin müavini", "en": "Deputy Chair of the Management Board, Economic Zones Development Agency", "tr": "Ekonomik Bölgelerin Geliştirilmesi Ajansı Yönetim Kurulu Başkan Yardımcısı"}},
+        {"name": "Anar Cəfərov", "role": {"az": "Aqrar İnnovasiya Mərkəzinin direktoru", "en": "Director, Agrarian Innovation Centre", "tr": "Tarımsal İnovasyon Merkezi Direktörü"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2023/vizyon.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Seminar 1 posteri: «Kənd təsərrüfatında Türkiyə – Azərbaycan: vizyon və əlaqələr»",
+          "en": "Seminar 1 poster: Türkiye and Azerbaijan in agriculture: vision and ties",
+          "tr": "Seminer 1 afişi: Tarımda Türkiye – Azerbaycan: vizyon ve ilişkiler"
+        }
+      }
+    },
+    {
+      "kind": "seminar",
+      "no": {"az": "Seminar 2", "en": "Seminar 2", "tr": "Seminer 2"},
+      "title": {
+        "az": "Aqrar sahədə həyata keçirilən innovasiyalar",
+        "en": "Innovation in practice in the agricultural sector",
+        "tr": "Tarım alanında hayata geçirilen inovasyonlar"
+      },
+      "date": {"az": "28 fevral 2023, 15:45–16:45", "en": "28 February 2023, 15:45–16:45", "tr": "28 Şubat 2023, 15:45–16:45"},
+      "moderator": {"name": "Prof. Dr. Gökhan Özertan", "role": {"az": "Boğaziçi Universiteti, İqtisadiyyat fakültəsinin professoru", "en": "Professor of Economics, Boğaziçi University", "tr": "Boğaziçi Üniversitesi İktisat Bölümü öğretim üyesi"}},
+      "speakers": [
+        {"name": "Sencer Solakoğlu", "role": {"az": "«Ernak» İdarə Heyətinin sədri", "en": "Chairman of the Board, Ernak", "tr": "Ernak Yönetim Kurulu Başkanı"}},
+        {"name": "Reha Çaylı", "role": {"az": "«Agro Dairy» layihə rəhbəri", "en": "Project Manager, Agro Dairy", "tr": "Agro Dairy Proje Yöneticisi"}},
+        {"name": "Anar Əzimov", "role": {"az": "AXA-nın sədr müavini", "en": "Deputy Chair, AXA", "tr": "AXA Başkan Yardımcısı"}},
+        {"name": "Anton Malykhin", "role": {"az": "«Rostselmash» beynəlxalq satış direktoru", "en": "International Sales Director, Rostselmash", "tr": "Rostselmash Uluslararası Satış Direktörü"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2023/innovasiya.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Seminar 2 posteri: «Aqrar sahədə həyata keçirilən innovasiyalar»",
+          "en": "Seminar 2 poster: Innovation in practice in the agricultural sector",
+          "tr": "Seminer 2 afişi: Tarım alanında hayata geçirilen inovasyonlar"
+        }
+      }
+    },
+    {
+      "kind": "seminar",
+      "no": {"az": "Seminar 3", "en": "Seminar 3", "tr": "Seminer 3"},
+      "title": {
+        "az": "Meyvəçilik: hazırkı vəziyyət və gələcək perspektivlər",
+        "en": "Fruit growing: where the sector stands and where it is heading",
+        "tr": "Meyvecilik: mevcut durum ve gelecek perspektifleri"
+      },
+      "date": {"az": "1 mart 2023, 10:00–11:00", "en": "1 March 2023, 10:00–11:00", "tr": "1 Mart 2023, 10:00–11:00"},
+      "moderator": {"name": "Nilufər Mustafaqızı", "role": {"az": "Agro TV Azərbaycan, yayım direktoru", "en": "Broadcast Director, Agro TV Azerbaijan", "tr": "Agro TV Azerbaycan Yayın Direktörü"}},
+      "speakers": [
+        {"name": "Hamza Yıldız", "role": {"az": "«Mars Agro» şirkətinin rəhbəri", "en": "Head of Mars Agro", "tr": "Mars Agro Yöneticisi"}},
+        {"name": "Məcnun Məmmədov", "role": {"az": "«Agro Food Investments» sədri", "en": "Chairman, Agro Food Investments", "tr": "Agro Food Investments Başkanı"}},
+        {"name": "Serdar Ceylan", "role": {"az": "«Veysəloğlu», meyvə-tərəvəz satınalma departamentinin icraçı direktoru", "en": "Executive Director, Fruit and Vegetable Procurement, Veysəloğlu", "tr": "Veysəloğlu Meyve-Sebze Satın Alma Departmanı İcra Direktörü"}},
+        {"name": "Dr. Canan Yılmaz", "role": {"az": "«Stoller Türkiye» marketinq direktoru", "en": "Marketing Director, Stoller Türkiye", "tr": "Stoller Türkiye Pazarlama Direktörü"}},
+        {"name": "Gülpəri Bayramova", "role": {"az": "«AgroMix» şirkətinin direktoru", "en": "Director, AgroMix", "tr": "AgroMix Direktörü"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2023/meyvecilik.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Seminar 3 posteri: meyvəçilikdə hazırkı vəziyyət və gələcək perspektivlər",
+          "en": "Seminar 3 poster: fruit growing today and future prospects",
+          "tr": "Seminer 3 afişi: meyvecilikte mevcut durum ve gelecek perspektifleri"
+        }
+      }
+    },
+    {
+      "kind": "seminar",
+      "no": {"az": "Seminar 4", "en": "Seminar 4", "tr": "Seminer 4"},
+      "title": {
+        "az": "Kənd təsərrüfatında suyun əhəmiyyəti və suvarma texnologiyaları",
+        "en": "Water in agriculture and irrigation technology",
+        "tr": "Tarımda suyun önemi ve sulama teknolojileri"
+      },
+      "date": {"az": "1 mart 2023, 12:00–13:00", "en": "1 March 2023, 12:00–13:00", "tr": "1 Mart 2023, 12:00–13:00"},
+      "moderator": {"name": "Orxan Mikayıl", "role": {"az": "«Aqualink» MMC-nin baş icraçı direktoru (CEO)", "en": "CEO, Aqualink LLC", "tr": "Aqualink LLC CEO'su"}},
+      "speakers": [
+        {"name": "Emin Dostiyari", "role": {"az": "Azərbaycan Qida və İçki Sənayeçiləri Assosiasiyası", "en": "Azerbaijan Food and Beverage Industrialists Association", "tr": "Azerbaycan Gıda ve İçecek Sanayicileri Derneği"}},
+        {"name": "Mustafa Kutlu", "role": {"az": "«Kuzey Tohumculuk» ortağı, Agro TV-nin sədri", "en": "Partner, Kuzey Tohumculuk; Chairman, Agro TV", "tr": "Kuzey Tohumculuk ortağı, Agro TV Başkanı"}},
+        {"name": "Riad Axundzadə", "role": {"az": "«Azərbaycan Meliorasiya və Su Təsərrüfatı» ASC, Drenaj Şəbəkələrinin İstismarı və Kadastr Sektorunun müdiri", "en": "Head of the Drainage Network Operation and Cadastre Sector, Azerbaijan Melioration and Water Management OJSC", "tr": "Azerbaycan Meliorasyon ve Su İşletmesi AŞ, Drenaj Şebekeleri İşletimi ve Kadastro Sektörü Müdürü"}},
+        {"name": "Gökçe Bilyay", "role": {"az": "«Topraq Tarım Teknolojileri», qurucu ortaq və CEO", "en": "Co-founder and CEO, Topraq Tarım Teknolojileri", "tr": "Topraq Tarım Teknolojileri Kurucu Ortağı ve CEO'su"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2023/su.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Seminar 4 posteri: kənd təsərrüfatında suyun əhəmiyyəti və suvarma texnologiyaları",
+          "en": "Seminar 4 poster: water in agriculture and irrigation technology",
+          "tr": "Seminer 4 afişi: tarımda suyun önemi ve sulama teknolojileri"
+        }
+      }
+    },
+    {
+      "kind": "seminar",
+      "no": {"az": "Seminar 5", "en": "Seminar 5", "tr": "Seminer 5"},
+      "title": {
+        "az": "Türkiyədən Azərbaycana gətiriləcək kənd təsərrüfatı texnologiyaları",
+        "en": "Agricultural technology from Türkiye for Azerbaijan",
+        "tr": "Türkiye'den Azerbaycan'a getirilecek tarım teknolojileri"
+      },
+      "date": {"az": "1 mart 2023, 14:30–15:30", "en": "1 March 2023, 14:30–15:30", "tr": "1 Mart 2023, 14:30–15:30"},
+      "moderator": {"name": "Ömer Kuloğlu", "role": {"az": "«Traktormetre» aparıcısı, «Tractor of the Year» təmsilçisi", "en": "Presenter of Traktormetre; representative of Tractor of the Year", "tr": "Traktormetre sunucusu, Tractor of the Year temsilcisi"}},
+      "speakers": [
+        {"name": "Oğuzhan Arık", "role": {"az": "«AGV Technic» icraçı direktoru", "en": "Executive Director, AGV Technic", "tr": "AGV Technic İcra Direktörü"}},
+        {"name": "Mehmet Küçükköse", "role": {"az": "«Genç Güçsan» İdarə Heyətinin sədri", "en": "Chairman of the Board, Genç Güçsan", "tr": "Genç Güçsan Yönetim Kurulu Başkanı"}},
+        {"name": "Halit Ünlü", "role": {"az": "«Ünlü Ziraat Aletleri» İdarə Heyətinin sədri", "en": "Chairman of the Board, Ünlü Ziraat Aletleri", "tr": "Ünlü Ziraat Aletleri Yönetim Kurulu Başkanı"}},
+        {"name": "Ümit Dağlı", "role": {"az": "«Daze Tarım Teknolojileri» icraçı direktoru", "en": "Executive Director, Daze Tarım Teknolojileri", "tr": "Daze Tarım Teknolojileri İcra Direktörü"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2023/texnologiya.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Seminar 5 posteri: Türkiyədən Azərbaycana gətiriləcək kənd təsərrüfatı texnologiyaları",
+          "en": "Seminar 5 poster: agricultural technology from Türkiye for Azerbaijan",
+          "tr": "Seminer 5 afişi: Türkiye'den Azerbaycan'a getirilecek tarım teknolojileri"
+        }
+      }
+    }
+  ],
+  "speakers": [
+    {
+      "name": "Elçin Zeynalov",
+      "role": {"az": "Kənd təsərrüfatı nazirinin müavini", "en": "Deputy Minister of Agriculture of Azerbaijan", "tr": "Azerbaycan Tarım Bakan Yardımcısı"},
+      "photo": {"src": "/assets/img/speakers/2023/EZ.jpg", "width": 500, "height": 462, "alt": {"az": "Elçin Zeynalov", "en": "Elçin Zeynalov", "tr": "Elçin Zeynalov"}},
+      "group": "opening"
+    },
+    {
+      "name": "Cahit Bağcı",
+      "role": {"az": "Türkiyənin Azərbaycandakı səfiri", "en": "Ambassador of Türkiye to Azerbaijan", "tr": "Türkiye'nin Bakü Büyükelçisi"},
+      "photo": {"src": "/assets/img/speakers/2023/CB.jpg", "width": 500, "height": 462, "alt": {"az": "Cahit Bağcı", "en": "Cahit Bağcı", "tr": "Cahit Bağcı"}},
+      "group": "opening"
+    },
+    {
+      "name": "Emin Hacıyev",
+      "role": {"az": "Milli Məclisin Aqrar siyasət komitəsinin üzvü", "en": "Member of the Agrarian Policy Committee, National Assembly of Azerbaijan", "tr": "Azerbaycan Milli Meclisi Tarım Politikası Komitesi üyesi"},
+      "photo": {"src": "/assets/img/speakers/2023/EH.jpg", "width": 500, "height": 462, "alt": {"az": "Emin Hacıyev", "en": "Emin Hacıyev", "tr": "Emin Hacıyev"}},
+      "group": "opening"
+    },
+    {
+      "name": "Orxan Məmmədov",
+      "role": {"az": "KOBİA İdarə Heyətinin sədri", "en": "Chairman of the Management Board, SMBDA (KOBİA)", "tr": "KOBİA Yönetim Kurulu Başkanı"},
+      "photo": {"src": "/assets/img/speakers/2023/OM.jpg", "width": 500, "height": 462, "alt": {"az": "Orxan Məmmədov", "en": "Orxan Məmmədov", "tr": "Orxan Məmmədov"}},
+      "group": "opening"
+    },
+    {
+      "name": "Bariz Mehdiyev",
+      "role": {"az": "FAO-nun Azərbaycandakı nümayəndəsinin müavini", "en": "Deputy FAO Representative in Azerbaijan", "tr": "FAO Azerbaycan Temsilci Yardımcısı"},
+      "photo": {"src": "/assets/img/speakers/2023/BM.jpg", "width": 500, "height": 462, "alt": {"az": "Bariz Mehdiyev", "en": "Bariz Mehdiyev", "tr": "Bariz Mehdiyev"}},
+      "group": "opening"
+    },
+    {
+      "name": "Doğan Başaran",
+      "role": {"az": "Agro TV Türkiyə və Azərbaycan rəhbəri", "en": "Head of Agro TV Türkiye and Azerbaijan", "tr": "Agro TV Türkiye ve Azerbaycan Yöneticisi"},
+      "photo": {"src": "/assets/img/speakers/2023/DB.jpg", "width": 500, "height": 462, "alt": {"az": "Doğan Başaran", "en": "Doğan Başaran", "tr": "Doğan Başaran"}},
+      "group": "opening"
+    },
+    {
+      "name": "Nigar Ələsgərova",
+      "role": {"az": "KOBSKA İdarə Heyətinin sədri", "en": "Chair of the Board, ASEC (KOBSKA)", "tr": "KOBSKA Yönetim Kurulu Başkanı"},
+      "photo": {"src": "/assets/img/speakers/2023/NE.jpg", "width": 500, "height": 462, "alt": {"az": "Nigar Ələsgərova", "en": "Nigar Ələsgərova", "tr": "Nigar Ələsgərova"}},
+      "group": "opening"
+    }
+  ],
+  "partners": [
+    {
+      "role": {"az": "Tərəfdaş", "en": "Partner", "tr": "Ortak"},
+      "items": [
+        {
+          "name": "T.C. Tarım ve Orman Bakanlığı",
+          "logo": null,
+          "url": null,
+          "note": {"az": "Türkiyə Cümhuriyyəti Kənd Təsərrüfatı və Meşə Nazirliyi", "en": "Ministry of Agriculture and Forestry of the Republic of Türkiye", "tr": "Türkiye Cumhuriyeti Tarım ve Orman Bakanlığı"}
+        }
+      ]
+    },
+    {
+      "role": {"az": "Təşkilatçılar", "en": "Organisers", "tr": "Organizatörler"},
+      "items": [
+        {
+          "name": "KOBSKA",
+          "logo": null,
+          "url": null,
+          "note": {"az": "Kiçik və Orta Biznes Subyektləri və Klublarının Assosiasiyası", "en": "Association of Small and Medium Business Entities and Clubs (ASEC)", "tr": "Küçük ve Orta Ölçekli İşletmeler ve Kulüpler Derneği"}
+        },
+        {
+          "name": "AGRO TV Azərbaycan",
+          "logo": null,
+          "url": null,
+          "note": {"az": "Kənd təsərrüfatı televiziyası", "en": "Agricultural television channel", "tr": "Tarım televizyonu"}
+        }
+      ]
+    },
+    {
+      "role": {"az": "Sərgi iştirakçıları (seçmə)", "en": "Exhibitors (selection)", "tr": "Sergiye katılan firmalardan bazıları"},
+      "items": [
+        {"name": "Hekaro", "logo": null, "url": null, "note": null},
+        {"name": "Stoller", "logo": null, "url": null, "note": null},
+        {"name": "Hi-tech Water Systems", "logo": null, "url": null, "note": null},
+        {"name": "Rostselmash", "logo": null, "url": null, "note": null}
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/img/2023/img3.jpg", "width": 1600, "height": 1068,
+      "alt": {"az": "Forumun dolu zalı, tribunada çıxış", "en": "A full hall during a speech from the podium", "tr": "Dolu salon ve kürsüde bir konuşma"}
+    },
+    {
+      "src": "/assets/img/2023/img6.jpg", "width": 1600, "height": 1068,
+      "alt": {"az": "Açılış mərasimində ayaq üstə dayanan rəsmi qonaqlar və iştirakçılar", "en": "Official guests and participants standing at the opening ceremony", "tr": "Açılış töreninde ayakta duran resmi konuklar ve katılımcılar"}
+    },
+    {
+      "src": "/assets/img/2023/img1.jpg", "width": 1600, "height": 1066,
+      "alt": {"az": "KOBSKA İdarə Heyətinin sədri Nigar Ələsgərova tribunada çıxış edir", "en": "Nigar Ələsgərova, Chair of the ASEC Board, speaking at the podium", "tr": "KOBSKA Yönetim Kurulu Başkanı Nigar Ələsgərova kürsüde konuşuyor"}
+    },
+    {
+      "src": "/assets/img/2023/img4.jpg", "width": 1600, "height": 1066,
+      "alt": {"az": "KOBİA İdarə Heyətinin sədri Orxan Məmmədov tribunada çıxış edir", "en": "Orxan Məmmədov, Chairman of the SMBDA Board, speaking at the podium", "tr": "KOBİA Yönetim Kurulu Başkanı Orxan Məmmədov kürsüde konuşuyor"}
+    },
+    {
+      "src": "/assets/img/2023/img9.jpg", "width": 1600, "height": 1066,
+      "alt": {"az": "Səhnədə altı iştirakçılı panel müzakirəsi", "en": "A six-person panel discussion on stage", "tr": "Sahnede altı konuşmacılı bir panel tartışması"}
+    },
+    {
+      "src": "/assets/img/2023/img10.jpg", "width": 1600, "height": 1066,
+      "alt": {"az": "Panel sessiyası zamanı zalda iştirakçılar", "en": "The audience in the hall during a panel session", "tr": "Bir panel oturumu sırasında salondaki katılımcılar"}
+    },
+    {
+      "src": "/assets/img/2023/img7.jpg", "width": 1600, "height": 1068,
+      "alt": {"az": "Rəsmi qonaqlar sərgi zonasını gəzir", "en": "Official guests touring the exhibition area", "tr": "Resmi konuklar fuar alanını geziyor"}
+    },
+    {
+      "src": "/assets/img/2023/img2.jpg", "width": 1600, "height": 1066,
+      "alt": {"az": "Rəsmi qonaqlar sərgi stendində broşürlərlə tanış olur", "en": "Official guests looking through brochures at an exhibition stand", "tr": "Resmi konuklar bir fuar standında broşürleri inceliyor"}
+    },
+    {
+      "src": "/assets/img/2023/img8.jpg", "width": 1600, "height": 1066,
+      "alt": {"az": "Zalın ön cərgəsində rəsmi qonaqlar", "en": "Official guests in the front row of the hall", "tr": "Salonun ön sırasındaki resmi konuklar"}
+    }
+  ],
+  "videos": [],
+  "documents": [],
+  "news": [
+    {
+      "date": "2023-03-01",
+      "tag": {"az": "Sərgi və B2B", "en": "Exhibition and B2B", "tr": "Fuar ve B2B"},
+      "title": {"az": "Sərgi zonası və B2B görüşlər", "en": "Exhibition area and B2B meetings", "tr": "Fuar alanı ve B2B görüşmeleri"},
+      "text": {
+        "az": "Hekaro, Stoller, Hi-tech Water Systems, Rostselmash və digər şirkətlər aqrar dronlar, suvarma sistemləri və texnika nümayiş etdirdi. B2B görüşlərdə fermerlər xarici investorlar və texnologiya təchizatçıları ilə birbaşa danışıqlar apardı.",
+        "en": "Hekaro, Stoller, Hi-tech Water Systems, Rostselmash and other companies showed agricultural drones, irrigation systems and machinery. At the B2B meetings, farmers held direct talks with international investors and technology suppliers.",
+        "tr": "Hekaro, Stoller, Hi-tech Water Systems, Rostselmash ve diğer şirketler tarım dronları, sulama sistemleri ve makineler sergiledi. B2B görüşmelerinde çiftçiler uluslararası yatırımcılar ve teknoloji tedarikçileriyle doğrudan görüştü."
+      },
+      "href": "/forums/2023/"
+    },
+    {
+      "date": "2023-02-28",
+      "tag": {"az": "Panel", "en": "Panel", "tr": "Panel"},
+      "title": {"az": "Türkiyə və Azərbaycanın aqrar baxışı və ortaq hədəflər", "en": "Türkiye and Azerbaijan: agricultural vision and shared goals", "tr": "Türkiye ve Azerbaycan'ın tarım vizyonu ve ortak hedefler"},
+      "text": {
+        "az": "Strateji paneldə iki ölkə arasında aqrar tərəfdaşlıq, innovasiyaların transferi və ortaq hədəflər müzakirə olundu. Çıxış edənlər: Hakan Kalender, Anar Cəfərov, Firdovsi Fikrətzadə, Mehman İsmayılov.",
+        "en": "The strategic panel discussed the agricultural partnership between the two countries, the transfer of innovation and shared goals. Speakers: Hakan Kalender, Anar Cəfərov, Firdovsi Fikrətzadə and Mehman İsmayılov.",
+        "tr": "Stratejik panelde iki ülke arasındaki tarım ortaklığı, inovasyon aktarımı ve ortak hedefler ele alındı. Konuşmacılar: Hakan Kalender, Anar Cəfərov, Firdovsi Fikrətzadə ve Mehman İsmayılov."
+      },
+      "href": "/forums/2023/"
+    },
+    {
+      "date": "2023-02-28",
+      "tag": {"az": "Açılış", "en": "Opening", "tr": "Açılış"},
+      "title": {"az": "Rəsmi açılış mərasimi və fəxri qonaqlar", "en": "Official opening ceremony and guests of honour", "tr": "Resmi açılış töreni ve onur konukları"},
+      "text": {
+        "az": "Forumun açılışında Elçin Zeynalov (Kənd təsərrüfatı nazirinin müavini), Cahit Bağcı (Türkiyənin Azərbaycandakı səfiri), Emin Hacıyev (Milli Məclis), Orxan Məmmədov (KOBİA), Bariz Mehdiyev (FAO), Doğan Başaran (Agro TV) və Nigar Ələsgərova (KOBSKA) çıxış etdi.",
+        "en": "Speakers at the opening included Elçin Zeynalov (Deputy Minister of Agriculture), Cahit Bağcı (Ambassador of Türkiye to Azerbaijan), Emin Hacıyev (National Assembly), Orxan Məmmədov (SMBDA), Bariz Mehdiyev (FAO), Doğan Başaran (Agro TV) and Nigar Ələsgərova (ASEC).",
+        "tr": "Forumun açılışında Elçin Zeynalov (Azerbaycan Tarım Bakan Yardımcısı), Cahit Bağcı (Türkiye'nin Bakü Büyükelçisi), Emin Hacıyev (Milli Meclis), Orxan Məmmədov (KOBİA), Bariz Mehdiyev (FAO), Doğan Başaran (Agro TV) ve Nigar Ələsgərova (KOBSKA) konuştu."
+      },
+      "href": "/forums/2023/"
+    }
+  ],
+  "registration": {"status": "closed", "provider": null, "url": null},
+  "comingSoon": [],
+  "expected": null,
+  "seo": {
+    "title": {
+      "az": "Beynəlxalq Aqrar Biznes Forumu 2023 — Bakı",
+      "en": "International Agro Business Forum 2023 — Baku",
+      "tr": "Uluslararası Agro İş Forumu 2023 — Bakü"
+    },
+    "description": {
+      "az": "İlk forum: 28 fevral – 1 mart 2023, Baku Marriott Boulevard. 10 ölkə, 55 şirkət, 900 iştirakçı; seminarlar, spikerlər, tərəfdaşlar və fotolar.",
+      "en": "The first forum: 28 Feb – 1 Mar 2023, Baku Marriott Boulevard. 10 countries, 55 companies, 900 participants; seminars, speakers, partners, photos.",
+      "tr": "İlk forum: 28 Şubat – 1 Mart 2023, Baku Marriott Boulevard. 10 ülke, 55 şirket, 900 katılımcı; seminerler, konuşmacılar, ortaklar ve fotoğraflar."
+    }
+  },
+  "sources": [
+    "Dates, venue: site/index.html:196-197, :880, :890; abf-2027-az/en.pdf p4; iabf-2026-az/en.pdf p4 (\"28 fevral - 1 mart 2023 · Baku Marriott Boulevard Hotel\").",
+    "Stats 10 countries / 55 companies / 6 panels / 900 participants / 2 days: abf-2027-az.pdf p4 and abf-2027-en.pdf p4 (iabf-2026 p4 gives the same without days). Site ribbon index:895-898 shows 900+ 'professional visitors'; the PDF wording (participants, 900) is used.",
+    "6 sessions = 5 seminars (posters site/assets/img/panels/2023/*.jpg, index:954-1039) + strategic panel (docrow index:918-923). The strategic panel's speakers are a subset of Seminar 1 and it may be the same session under another title; moderator not documented.",
+    "Session times from the posters (vizyon 14:30-15:15, innovasiya 15:45-16:45 on 28 Feb; meyvecilik 10:00-11:00, su 12:00-13:00, texnologiya 14:30-15:30 on 1 Mar). Fuller roles (Dibirov, Özertan, Ceylan, Axundzadə, Kuloğlu, Solakoğlu) taken from the posters per docs/audit/content-2023-2024.md B6.",
+    "Partner and organisers: site/index.html:890 (Türkiyə Tarım ve Orman Bakanlığı partnership; AGRO TV Azərbaycan and KOBSKA organisers). Poster footers show KOBSKA (full name on poster), AGRO Azərbaycan Kənd Təsərrüfatı Televiziyası and the forum's own agrobusiness logo. The Turkish ministry partnership is not visible on any asset. No logos for these organisations exist in the repo.",
+    "Exhibitors Hekaro, Stoller, Hi-tech Water Systems, Rostselmash: site/index.html:933.",
+    "Opening speakers and photos: site/index.html:1050-1100, site/assets/img/speakers/2023/*.jpg; news text index:907-911.",
+    "Gallery: site/assets/img/2023/img1-img10.jpg, all checked visually as 2023 (Marriott podium, TR/AZ flags, 2023 stage design). img5 is byte-identical to img4 and is left out. Alt texts describe what each photo actually shows (audit B8), not the old captions.",
+    "Themes 'digitalisation of agriculture and investment opportunities': site/index.html:890."
+  ]
+}

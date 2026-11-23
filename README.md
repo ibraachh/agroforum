@@ -1,96 +1,87 @@
-# International Agro Business Forum — веб-сайт
+# International Agro Business Forum — agrobusiness.az
 
-Лендинг в стиле официального портала, но в фирменной агро-зелёной палитре из логотипа.
+Статический многостраничный сайт на трёх языках (AZ в корне, EN в `/en/`, TR в `/tr/`).
+CMS и базы данных нет: контент лежит в JSON, HTML собирает генератор на чистом Python 3 (только stdlib).
+Сгенерированный HTML коммитится в репозиторий, поэтому деплой не меняется.
 
-## Запуск
+Полная спецификация: `docs/ARCHITECTURE.md` (URL-карта, состав страниц, схема данных, политика фактов,
+CSS/JS-контракт, SEO, проверки). Источники каждого факта: `docs/audit/*.md`.
+
+## Как устроен контент
+
+```
+content/
+  site.json            — общее: организация, контакты, соцсети, activeForum, тексты главной и «О форуме»,
+                         «Почему участвовать», форматы, FAQ, футер, ВСЕ UI-строки, SEO по умолчанию
+  forums/2023.json     — по одному файлу на каждый форум: даты, место, обзор, цифры (с источником),
+  forums/2024.json       программа, панели, спикеры, партнёры ПО ГОДУ, галерея, видео, документы,
+  forums/2026.json       новости, регистрация, SEO
+  forums/2027.json
+build/
+  build.py             — генератор (по одной функции на шаблон: home, about, forum-upcoming,
+                         forum-archive, forums-index, gallery, 404)
+  check.py             — валидатор готового сайта
+  common.py            — общие хелперы (парсер HTML, размеры картинок, проверка ссылок)
+site/                  — результат сборки + ассеты
+  index.html, en/, tr/, about/, forums/, gallery/, 404.html, sitemap.xml, robots.txt   ← генерируется
+  assets/css/site.css, assets/js/site.js                                               ← пишутся руками
+  assets/img, assets/video, assets/docs, assets/data/youtube.json
+```
+
+Правила:
+- Каждое человекочитаемое поле — `{"az": "...", "en": "...", "tr": "..."}`. Имена людей и компаний — обычные строки.
+- Картинки: `{"src": "/assets/...", "width": W, "height": H, "alt": {az,en,tr}}`, размеры реальные
+  (`sips -g pixelWidth -g pixelHeight файл.jpg`). Сборка падает, если файл отсутствует или размер не совпадает.
+- Факты — только подтверждённые (см. §5 ARCHITECTURE.md). Неподтверждённое = «скоро», ничего не выдумываем,
+  суммарные цифры по всем форумам не показываем, партнёров одного года в другой не копируем.
+- Старые `assets/css/style.css`, `assets/js/main.js`, `assets/js/i18n.js` новыми страницами не используются.
+
+## Сборка
+
 ```bash
-cd site
-python3 -m http.server 4188
-# открыть http://localhost:4188
+python3 build/build.py   # пишет все страницы, sitemap.xml, robots.txt; выход ≠ 0 при пропущенном переводе,
+                         # отсутствующем файле или битой внутренней ссылке
+python3 build/check.py   # проверяет готовый HTML: ссылки/якоря, один H1 и порядок заголовков, длину title (≤60)
+                         # и description (≤155), canonical + hreflang, JSON-LD, img width/height/alt/loading,
+                         # азербайджанские слова на EN/TR страницах, sitemap/robots; выход ≠ 0 при ошибке
 ```
-Сайт полностью статический — можно залить на любой хостинг (папка `site/`).
 
-## Структура
+Локальный просмотр:
+```bash
+cd site && python3 -m http.server 4188   # http://localhost:4188
 ```
-site/
-  index.html            — вся страница
-  assets/css/style.css  — стили
-  assets/js/main.js     — слайдер, меню, галерея-лайтбокс, табы, анимации, поиск
-  assets/js/i18n.js     — переводы AZ / EN / TR
-  assets/img/2023/      — фото 2023 (оптимизированные, img1..img10)
-  assets/img/2024/      — фото 2024 (img1..img8)
-  assets/img/logo/      — логотип
-  assets/img/sponsors/  — логотипы партнёров и спонсоров
-  assets/docs/          — Forum haqqında PDF (AZ/EN) — открывается кнопкой в #sponsorship
+
+## Как добавить форум 2028
+
+1. Создать `content/forums/2028.json` по образцу `2027.json`: `"status": "upcoming"`, даты (`startISO`),
+   место, организаторы, `registration` (`"open"` + ссылки BirBilet по языкам, когда продажа открыта),
+   `comingSoon`, `seo`, `heroImage`/`cardImage`, `sources`.
+2. В `content/forums/2027.json` поставить `"status": "completed"`, `"registration": {"status": "closed", ...}`,
+   дописать итоговые данные (цифры с источником, программу, спикеров, партнёров 2027, галерею, видео).
+3. В `content/site.json` поставить `"activeForum": 2028` и обновить тексты, где явно упоминается IV форум /
+   18 мая 2027 (hero главной, финальный CTA, FAQ, «О форуме», SEO главной, баннер на /forums/).
+4. `python3 build/build.py && python3 build/check.py` — новая страница `/forums/2028/`, архивная `/forums/2027/`,
+   меню, sitemap и hreflang появятся автоматически.
+5. Закоммитить `content/` и сгенерированный `site/`.
+
+## YouTube-лента
+
+`scripts/youtube-feed.sh` обновляет `site/assets/data/youtube.json`; `site.js` подмешивает ролики в ленту видео.
+Cron на сервере:
 ```
-Оригинальные тяжёлые фото лежат в `photos/` (в корне) — не используются сайтом.
+*/30 * * * * root /var/www/agroforum/scripts/youtube-feed.sh >/dev/null 2>&1
+```
 
-## Разделы
-- Hero-слайдер (2026 / 2024 / 2023)
-- Forum haqqında (о форуме)
-- Forumlar (карточки 2023, 2024, 2026)
-- Детальные блоки 2023 и 2024 (цифры + новости в стиле president.az)
-- Panellər (все панели и спикеры 2023/2024)
-- Spikerlər (почётные гости, табы по годам)
-- Qalereya (masonry + лайтбокс)
-- Tərəfdaşlar, CTA, футер
+## Деплой (без изменений)
 
-## Языки — AZ / EN / TR
-Переключатель в топбаре (на мобилке — внизу бургер-меню). Выбор запоминается в localStorage.
+1. Локально: правка `content/` → `python3 build/build.py && python3 build/check.py`.
+2. Закоммитить и запушить вместе с сгенерированным `site/`.
+3. На сервере: `bash /var/www/agroforum/deploy.sh` (git reset на origin/main + reload nginx).
 
-Разметка не содержит ключей: `assets/js/i18n.js` — это словарь, где **ключ = точная
-азербайджанская строка из HTML**, значение — `{en, tr}`. При переключении JS обходит текстовые
-узлы и подменяет совпадения (плюс атрибуты `aria-label`, `placeholder`, `title`).
+## Рекомендуемые доработки nginx / Cloudflare
 
-Поэтому: **изменил азербайджанский текст в index.html — поправь такой же ключ в i18n.js**,
-иначе строка просто останется на азербайджанском (не сломается, но не переведётся).
-Имена людей, названия компаний и инициалы намеренно не в словаре.
-
-Найти непереведённое можно в консоли: переключиться на EN и поискать в тексте страницы
-символы `ə`/`ı`, которых в английском быть не должно.
-
-## Поиск
-Кнопка «Axtarış» в меню (на мобилке — иконка). Индекс строится из DOM при каждом открытии,
-поэтому автоматически ищет на текущем языке. Индексируются заголовки секций и блоки
-`.docrow, .panel-slide, .speaker, .leaf-person, .partner, .edition`.
-Диакритика сворачивается (`ə→e`, `ı→i`, `ş→s`…), так что «muzakire» находит «müzakirə».
-Результат внутри карусели домотает трек до нужного слайда и подсветит его.
-
-## Продажа билетов — birbilet.az
-Билеты продаются через **birbilet.az** (логотип-партнёр в шапке блока продаж и в футере).
-Нейминг: выбрано **«Bilet al»** (купить билет), а не «Qeydiyyat» — т.к. продажа платная.
-
-Ссылка сейчас-заглушка `https://birbilet.az` (`target="_blank"`). Заменить на прямую ссылку
-события, когда появится, в 3 местах `index.html`:
-- Кнопка в шапке (`.masthead__cta` → «Bilet al»)
-- Секция `#cta` — главная кнопка «Bilet al» + чип «Rəsmi bilet tərəfdaşı» с логотипом
-- Футер — блок `.footer__ticket`
-Логотип: `assets/img/logo/birbilet-logo.png`
-
-## Логотипы партнёров (секция «Təşkilatçılar və tərəfdaşlar»)
-Реальные логотипы лежат в `assets/img/partners/` + `assets/img/logo/birbilet-logo.png`:
-- ministry.png — Kənd Təsərrüfatı Nazirliyi
-- kobia.png — KOBİA
-- innovation.png — İnnovasiya və Rəqəmsal İnkişaf Agentliyi
-- tdt.svg — Türk Dövlətləri Təşkilatı
-- birbilet — birbilet.az (rəsmi bilet tərəfdaşı)
-
-Чтобы добавить ещё партнёра — скопируй карточку `.partner` в `index.html`, положи логотип
-в `assets/img/partners/`. Роль подписывается тегом `.partner__role` (для билетного — `is-ticket`).
-Прежние организаторы KOBSKA и Agro TV Azərbaycan сейчас не в этой сетке (нет логотипов) —
-пришли их лого, добавлю.
-
-## Куда добавить данные за 2026
-Порядок везде: **2026 → 2024 → 2023** (слайдер, карточки `#editions`, детальные секции).
-2026 стоит с текстом-заглушкой (lorem) и старыми фото. Заменить при получении инфы:
-- Слайд 2026 — первый `.slide` в `index.html`
-- Карточка 2026 — блок `edition__year is-next` в `#editions`
-- **Детальная секция `#f2026`** — уже создана (lorem + фото прошлых лет в `.photostrip`).
-  Заменить lorem-параграфы, цифры в ribbon и фото на реальные, когда будут.
-- CTA-секция `#cta` (продажа билетов через birbilet.az)
-
-## Логотип и кнопки (правки)
-- Логотип шапки: `assets/img/logo/logo-trim.png` — авто-обрезан по контенту (скрипт Pillow),
-  высота задаётся в CSS `.brand__logo` (сейчас 60px). Чтобы крупнее — увеличь height.
-- Кнопка в шапке — «Qeydiyyat» (без иконки).
-- Блок продажи в `#cta` — «ticket-box»: чип «Rəsmi bilet tərəfdaşı» + лого birbilet.az + кнопка «Bilet al».
+- Своя страница 404: `error_page 404 /404.html;` в server-блоке (страница уже генерируется, `noindex`).
+- 301 `www.agrobusiness.az` → `https://agrobusiness.az` (один канонический хост; canonical/hreflang уже на apex).
+- 301 `/index.html` → `/` (и `/en/index.html` → `/en/`, `/tr/index.html` → `/tr/`), например:
+  `location ~ ^(.*/)index\.html$ { return 301 $1; }`
+- Старые ссылки вида `/#y2024`, `/#sponsorship` обрабатывает встроенный скрипт на главной (редирект на новые URL).

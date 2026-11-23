@@ -1,0 +1,376 @@
+{
+  "year": 2024,
+  "edition": 2,
+  "status": "completed",
+  "title": {
+    "az": "International Agro Business Forum 2024",
+    "en": "International Agro Business Forum 2024",
+    "tr": "International Agro Business Forum 2024"
+  },
+  "editionLabel": {
+    "az": "II Beynəlxalq Aqrar Biznes Forumu",
+    "en": "2nd International Agro Business Forum",
+    "tr": "2. Uluslararası Agro İş Forumu"
+  },
+  "dates": {
+    "start": "2024-02-20",
+    "end": "2024-02-21",
+    "startTime": null,
+    "display": {
+      "az": "20–21 fevral 2024",
+      "en": "20–21 February 2024",
+      "tr": "20–21 Şubat 2024"
+    }
+  },
+  "venue": {
+    "name": "Baku Marriott Boulevard",
+    "city": {"az": "Bakı", "en": "Baku", "tr": "Bakü"},
+    "address": null
+  },
+  "summary": {
+    "az": "İkinci forum Bakıda iki gün davam etdi: 10 ölkədən 2000 iştirakçı, 30-a yaxın şirkətin sərgisi və üç panel müzakirəsi.",
+    "en": "The forum's second edition ran for two days in Baku, bringing together 2,000 participants from 10 countries, an exhibition of about 30 companies and three panel discussions.",
+    "tr": "İkinci forum Bakü'de iki gün sürdü: 10 ülkeden 2.000 katılımcı, 30'a yakın şirketin yer aldığı bir sergi ve üç panel oturumu."
+  },
+  "overview": [
+    {
+      "az": "II Beynəlxalq Aqrar Biznes Forumu 20–21 fevral 2024-cü ildə Bakıda, Baku Marriott Boulevard otelində keçirildi. Forumun rəsmi tərəfdaşları Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi, Kiçik və Orta Biznesin İnkişafı Agentliyi (KOBİA) və Türk Dövlətləri Təşkilatı (TDT) idi. Təşkilatçılar KOB Subyektləri və Klublarının Assosiasiyası (KOBSKA), AGRO Azərbaycan Kənd Təsərrüfatı Televiziyası və IFCM (International Fair Congress Meeting), baş sponsor isə İGSAŞ oldu.",
+      "en": "The 2nd International Agro Business Forum took place on 20–21 February 2024 at the Baku Marriott Boulevard hotel in Baku. Its official partners were the Ministry of Agriculture of the Republic of Azerbaijan, the Small and Medium Business Development Agency (SMBDA) and the Organization of Turkic States (OTS). The forum was organised by the Association of Small and Medium Business Entities and Clubs (ASEC), AGRO Azerbaijan Agricultural Television and IFCM (International Fair Congress Meeting), with İGSAŞ as general sponsor.",
+      "tr": "2. Uluslararası Agro İş Forumu, 20–21 Şubat 2024 tarihlerinde Bakü'deki Baku Marriott Boulevard otelinde gerçekleştirildi. Forumun resmi ortakları Azerbaycan Cumhuriyeti Tarım Bakanlığı, Küçük ve Orta İşletmeleri Geliştirme Ajansı (KOBİA) ve Türk Devletleri Teşkilatı (TDT) oldu. Organizasyonu Küçük ve Orta Ölçekli İşletmeler ve Kulüpler Derneği (KOBSKA), AGRO Azerbaycan Tarım Televizyonu ve IFCM (International Fair Congress Meeting) üstlendi; ana sponsor İGSAŞ'tı."
+    },
+    {
+      "az": "Açılış mərasimində dövlət qurumlarının, beynəlxalq təşkilatların və diplomatik korpusun on nümayəndəsi çıxış etdi. İki gün ərzində 10 ölkədən 2000 iştirakçı forumda yer aldı. Proqrama üç panel müzakirəsi daxil idi: Azərbaycanın kənd təsərrüfatında özəl və dövlət sektorunun fəaliyyəti, kənd təsərrüfatında innovativ təcrübələr və davamlılıq, Azərbaycanda kənd təsərrüfatına dəyər qatacaq layihələr.",
+      "en": "Ten representatives of government bodies, international organisations and the diplomatic corps spoke at the opening ceremony. Over the two days the forum brought together 2,000 participants from 10 countries. The programme included three panel discussions: the role of the private and public sectors in Azerbaijan's agriculture, innovative practices and sustainability in agriculture, and projects that can add value to agriculture in Azerbaijan.",
+      "tr": "Açılış töreninde devlet kurumları, uluslararası kuruluşlar ve diplomatik misyonlardan on temsilci konuşma yaptı. İki gün boyunca forum 10 ülkeden 2.000 katılımcıyı bir araya getirdi. Programda üç panel yer aldı: Azerbaycan tarımında özel ve kamu sektörünün rolü, tarımda yenilikçi uygulamalar ve sürdürülebilirlik, Azerbaycan'da tarıma değer katacak projeler."
+    },
+    {
+      "az": "Forum çərçivəsində 30-a yaxın şirkətin aqrar texnologiya, texnika və xidmətlərini təqdim etdiyi sərgi təşkil olundu. Türkiyə və digər ölkələrdən gələn şirkətlər təqdimatlar keçirdi, iştirakçılar isə potensial tərəfdaşlarla birbaşa görüşmək imkanı qazandı.",
+      "en": "An exhibition featuring agricultural technology, machinery and services from about 30 companies ran alongside the sessions. Companies from Türkiye and other countries gave presentations, and participants were able to meet potential partners in person.",
+      "tr": "Oturumlarla eş zamanlı olarak 30'a yakın şirketin tarım teknolojileri, makine ve hizmetlerini sergilediği bir fuar alanı kuruldu. Türkiye'den ve diğer ülkelerden gelen şirketler sunumlar yaptı; katılımcılar da potansiyel iş ortaklarıyla doğrudan görüşme fırsatı buldu."
+    }
+  ],
+  "heroImage": {
+    "src": "/assets/img/2024/img5.jpg",
+    "width": 1600,
+    "height": 894,
+    "alt": {
+      "az": "2024 forumunun rəsmi qonaqları zalda",
+      "en": "Official guests in the hall at the 2024 forum",
+      "tr": "2024 forumunun resmi konukları salonda"
+    }
+  },
+  "cardImage": {
+    "src": "/assets/img/2024/img2.jpg",
+    "width": 1600,
+    "height": 899,
+    "alt": {
+      "az": "Qonaqlar 2024 forumunun sərgi stendində",
+      "en": "Guests at an exhibition stand at the 2024 forum",
+      "tr": "2024 forumunda bir sergi standını gezen konuklar"
+    }
+  },
+  "stats": [
+    {
+      "value": "2000",
+      "label": {"az": "iştirakçı", "en": "participants", "tr": "katılımcı"},
+      "source": "abf-2027-az.pdf p5; iabf-2026-az.pdf p5 (organiser decks)"
+    },
+    {
+      "value": "10",
+      "label": {"az": "ölkə", "en": "countries", "tr": "ülke"},
+      "source": "abf-2027-az.pdf p5; iabf-2026-az.pdf p5"
+    },
+    {
+      "value": "~30",
+      "label": {"az": "sərgidə iştirak edən şirkət", "en": "exhibiting companies", "tr": "sergiye katılan şirket"},
+      "source": "site/index.html:724 (\"30-a yaxın şirkət\"); abf-2027-az.pdf p5 (30)"
+    },
+    {
+      "value": "10",
+      "label": {"az": "fəxri açılış spikeri", "en": "guest speakers at the opening", "tr": "açılışta konuşan onur konuğu"},
+      "source": "site/index.html:859-868; site/assets/img/panels/2024/acilis.jpg"
+    },
+    {
+      "value": "2",
+      "label": {"az": "forum günü", "en": "forum days", "tr": "forum günü"},
+      "source": "abf-2027-az.pdf p3, p5"
+    }
+  ],
+  "agenda": [],
+  "panels": [
+    {
+      "kind": "opening",
+      "no": {"az": "Rəsmi açılış", "en": "Official opening", "tr": "Resmi açılış"},
+      "title": {"az": "Açılış nitqi", "en": "Opening addresses", "tr": "Açılış konuşmaları"},
+      "date": {"az": "20 fevral 2024", "en": "20 February 2024", "tr": "20 Şubat 2024"},
+      "moderator": null,
+      "speakers": [],
+      "poster": {
+        "src": "/assets/img/panels/2024/acilis.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "2024 forumunun açılış nitqi posteri: on fəxri spikerin fotoları və vəzifələri",
+          "en": "2024 opening addresses poster with photos and titles of the ten guest speakers",
+          "tr": "2024 açılış konuşmaları afişi: on onur konuğunun fotoğrafları ve unvanları"
+        }
+      }
+    },
+    {
+      "kind": "panel",
+      "no": {"az": "Panel 1", "en": "Panel 1", "tr": "1. Panel"},
+      "title": {
+        "az": "Azərbaycanın kənd təsərrüfatında özəl və dövlət sektorunun fəaliyyəti",
+        "en": "The private and public sectors in Azerbaijan's agriculture",
+        "tr": "Azerbaycan tarımında özel ve kamu sektörünün faaliyetleri"
+      },
+      "date": null,
+      "moderator": {
+        "name": "Nigar Ələsgərova",
+        "role": {"az": "KOBSKA sədri", "en": "Chair, ASEC", "tr": "KOBSKA Başkanı"}
+      },
+      "speakers": [
+        {"name": "Anar Cəfərov", "role": {"az": "Aqrar İnnovasiya Mərkəzinin direktoru", "en": "Director, Agrarian Innovation Centre", "tr": "Tarımsal İnovasyon Merkezi Direktörü"}},
+        {"name": "Dr. Selçuk Demir", "role": {"az": "Ziraat Bank Azərbaycan İdarə Heyətinin sədri", "en": "Chairman of the Board, Ziraat Bank Azerbaijan", "tr": "Ziraat Bank Azerbaycan Yönetim Kurulu Başkanı"}},
+        {"name": "Mehman İsmayılov", "role": {"az": "Aqrar Kredit və İnkişaf Agentliyinin (AKİA) sədr müavini", "en": "Deputy Chair, Agrarian Credit and Development Agency (ACDA)", "tr": "Tarımsal Kredi ve Kalkınma Ajansı (AKİA) Başkan Yardımcısı"}},
+        {"name": "Vedat Altınok", "role": {"az": "İGSAŞ-ın satış və marketinq direktoru", "en": "Sales and Marketing Director, İGSAŞ", "tr": "İGSAŞ Satış ve Pazarlama Direktörü"}},
+        {"name": "Hidayət Şimşek", "role": {"az": "“Hasvet” A.Ş.-nin sədri", "en": "Chairman, Hasvet A.Ş.", "tr": "Hasvet A.Ş. Başkanı"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2024/panel1.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Panel 1 posteri: Azərbaycanın kənd təsərrüfatında özəl və dövlət sektorunun fəaliyyəti",
+          "en": "Panel 1 poster: the private and public sectors in Azerbaijan's agriculture",
+          "tr": "1. Panel afişi: Azerbaycan tarımında özel ve kamu sektörünün faaliyetleri"
+        }
+      }
+    },
+    {
+      "kind": "panel",
+      "no": {"az": "Panel 2", "en": "Panel 2", "tr": "2. Panel"},
+      "title": {
+        "az": "Kənd təsərrüfatında innovativ təcrübələr və davamlılıq",
+        "en": "Innovative practices and sustainability in agriculture",
+        "tr": "Tarımda yenilikçi uygulamalar ve sürdürülebilirlik"
+      },
+      "date": null,
+      "moderator": {
+        "name": "Sevda Hacıyeva",
+        "role": {"az": "Aqrar İnnovasiya Mərkəzinin şöbə müdiri", "en": "Head of Department, Agrarian Innovation Centre", "tr": "Tarımsal İnovasyon Merkezi Şube Müdürü"}
+      },
+      "speakers": [
+        {"name": "Sencer Solakoğlu", "role": {"az": "Ernak Makina-nın rəhbəri", "en": "Head of Ernak Makina", "tr": "Ernak Makina Yöneticisi"}},
+        {"name": "Bayram Maviş", "role": {"az": "Kürdəmir Süd Emalı Zavodunun direktoru", "en": "Director, Kurdamir Dairy Plant", "tr": "Kürdemir Süt İşleme Fabrikası Direktörü"}},
+        {"name": "Halit Ünlü", "role": {"az": "“Ünlü Ziraat Aletleri” İdarə Heyətinin sədri", "en": "Chairman of the Board, Ünlü Ziraat Aletleri", "tr": "Ünlü Ziraat Aletleri Yönetim Kurulu Başkanı"}},
+        {"name": "Ümit Dağlı", "role": {"az": "“Daze Tarım” şirkətinin baş direktoru", "en": "General Manager, Daze Tarım", "tr": "Daze Tarım Genel Müdürü"}},
+        {"name": "Oğuzhan Arık", "role": {"az": "“AGV Technic” şirkətinin baş direktoru", "en": "General Manager, AGV Technic", "tr": "AGV Technic Genel Müdürü"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2024/panel2.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Panel 2 posteri: kənd təsərrüfatında innovativ təcrübələr və davamlılıq",
+          "en": "Panel 2 poster: innovative practices and sustainability in agriculture",
+          "tr": "2. Panel afişi: tarımda yenilikçi uygulamalar ve sürdürülebilirlik"
+        }
+      }
+    },
+    {
+      "kind": "panel",
+      "no": {"az": "Panel 3", "en": "Panel 3", "tr": "3. Panel"},
+      "title": {
+        "az": "Azərbaycanda kənd təsərrüfatına dəyər qatacaq layihələr",
+        "en": "Projects that add value to agriculture in Azerbaijan",
+        "tr": "Azerbaycan'da tarıma değer katacak projeler"
+      },
+      "date": null,
+      "moderator": {
+        "name": "Nilufər Mustafaqızı",
+        "role": {"az": "“Prior Leasing” şirkətinin PR meneceri", "en": "PR Manager, Prior Leasing", "tr": "Prior Leasing PR Müdürü"}
+      },
+      "speakers": [
+        {"name": "Hamza Yıldız", "role": {"az": "“Mars Agro Plant” şirkətinin rəhbəri", "en": "Head of Mars Agro Plant", "tr": "Mars Agro Plant Yöneticisi"}},
+        {"name": "Bahadır Rəşidli", "role": {"az": "“United Farms” şirkətinin rəhbəri", "en": "Head of United Farms", "tr": "United Farms Yöneticisi"}},
+        {"name": "Surxan Novruzov", "role": {"az": "Kənd Təsərrüfatı Nazirliyinin Meyvəçilik və tərəvəzçilik şöbəsinin müdiri", "en": "Head of the Fruit and Vegetable Growing Department, Ministry of Agriculture", "tr": "Tarım Bakanlığı Meyvecilik ve Sebzecilik Şubesi Müdürü"}},
+        {"name": "Taner Kaplan", "role": {"az": "“Aqronil” şirkətinin İdarə Heyətinin sədri", "en": "Chairman of the Board, Aqronil", "tr": "Aqronil Yönetim Kurulu Başkanı"}},
+        {"name": "Mert Eryürük", "role": {"az": "“Topraq Tarım Teknolojileri” şirkətinin satış direktoru", "en": "Sales Director, Topraq Tarım Teknolojileri", "tr": "Topraq Tarım Teknolojileri Satış Direktörü"}}
+      ],
+      "poster": {
+        "src": "/assets/img/panels/2024/panel3.jpg",
+        "width": 1000,
+        "height": 1000,
+        "alt": {
+          "az": "Panel 3 posteri: Azərbaycanda kənd təsərrüfatına dəyər qatacaq layihələr",
+          "en": "Panel 3 poster: projects that add value to agriculture in Azerbaijan",
+          "tr": "3. Panel afişi: Azerbaycan'da tarıma değer katacak projeler"
+        }
+      }
+    }
+  ],
+  "speakers": [
+    {"name": "Elçin Zeynalov", "initials": "EZ", "group": "opening", "photo": null,
+     "role": {"az": "Azərbaycan Respublikasının kənd təsərrüfatı nazirinin müavini", "en": "Deputy Minister of Agriculture of the Republic of Azerbaijan", "tr": "Azerbaycan Cumhuriyeti Tarım Bakan Yardımcısı"}},
+    {"name": "Hikmət Məmmədov", "initials": "HM", "group": "opening", "photo": null,
+     "role": {"az": "KOBİA İdarə Heyəti sədrinin müavini", "en": "Deputy Chairman of the Board, SMBDA", "tr": "KOBİA Yönetim Kurulu Başkan Yardımcısı"}},
+    {"name": "Dr. Ömer Kocaman", "initials": "ÖK", "group": "opening", "photo": null,
+     "role": {"az": "Türk Dövlətləri Təşkilatının (TDT) Baş katibinin müavini", "en": "Deputy Secretary General, Organization of Turkic States (OTS)", "tr": "Türk Devletleri Teşkilatı (TDT) Genel Sekreter Yardımcısı"}},
+    {"name": "Bəhrom Əşrəfxanov", "initials": "BƏ", "group": "opening", "photo": null,
+     "role": {"az": "Özbəkistanın Azərbaycandakı səfiri", "en": "Ambassador of Uzbekistan to Azerbaijan", "tr": "Özbekistan'ın Azerbaycan Büyükelçisi"}},
+    {"name": "Tahir Rzayev", "initials": "TR", "group": "opening", "photo": null,
+     "role": {"az": "Aqrar Siyasət Komitəsinin sədri", "en": "Chairman, Agrarian Policy Committee", "tr": "Tarım Politikası Komitesi Başkanı"}},
+    {"name": "Nasar Hayat", "initials": "NH", "group": "opening", "photo": null,
+     "role": {"az": "FAO-nun Azərbaycandakı Tərəfdaşlıq və Əlaqələndirmə Ofisinin rəhbəri", "en": "Head of the FAO Partnership and Liaison Office in Azerbaijan", "tr": "FAO Azerbaycan Ortaklık ve İrtibat Ofisi Başkanı"}},
+    {"name": "İlkay Ünal", "initials": "İÜ", "group": "opening", "photo": null,
+     "role": {"az": "İGSAŞ-ın baş direktoru", "en": "General Manager, İGSAŞ", "tr": "İGSAŞ Genel Müdürü"}},
+    {"name": "Yıldıray Gençer", "initials": "YG", "group": "opening", "photo": null,
+     "role": {"az": "ECOSA və TSÜAB rəhbəri", "en": "Head of ECOSA and TSÜAB", "tr": "ECOSA ve TSÜAB Başkanı"}},
+    {"name": "Nigar Ələsgərova", "initials": "NƏ", "group": "opening", "photo": null,
+     "role": {"az": "KOB Subyektləri və Klublarının Assosiasiyasının sədri", "en": "Chair, Association of Small and Medium Business Entities and Clubs (ASEC)", "tr": "Küçük ve Orta Ölçekli İşletmeler ve Kulüpler Derneği (KOBSKA) Başkanı"}},
+    {"name": "Doğan Başaran", "initials": "DB", "group": "opening", "photo": null,
+     "role": {"az": "Agro TV Türkiyə və Azərbaycan rəhbəri", "en": "Head of Agro TV Türkiye and Azerbaijan", "tr": "Agro TV Türkiye ve Azerbaycan Yöneticisi"}}
+  ],
+  "partners": [
+    {
+      "role": {"az": "Rəsmi tərəfdaşlar", "en": "Official partners", "tr": "Resmi ortaklar"},
+      "items": [
+        {
+          "name": {"az": "Kənd Təsərrüfatı Nazirliyi", "en": "Ministry of Agriculture", "tr": "Tarım Bakanlığı"},
+          "logo": {"src": "/assets/img/sponsors/ministry.png", "width": 500, "height": 318,
+                   "alt": {"az": "Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin loqosu", "en": "Ministry of Agriculture of the Republic of Azerbaijan logo", "tr": "Azerbaycan Cumhuriyeti Tarım Bakanlığı logosu"}},
+          "url": null,
+          "note": {"az": "Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyi", "en": "Ministry of Agriculture of the Republic of Azerbaijan", "tr": "Azerbaycan Cumhuriyeti Tarım Bakanlığı"}
+        },
+        {
+          "name": "KOBİA",
+          "logo": {"src": "/assets/img/partners/kobia.png", "width": 520, "height": 520,
+                   "alt": {"az": "KOBİA loqosu", "en": "SMBDA (KOBİA) logo", "tr": "KOBİA logosu"}},
+          "url": null,
+          "note": {"az": "Kiçik və Orta Biznesin İnkişafı Agentliyi", "en": "Small and Medium Business Development Agency (SMBDA)", "tr": "Küçük ve Orta İşletmeleri Geliştirme Ajansı"}
+        },
+        {
+          "name": {"az": "Türk Dövlətləri Təşkilatı", "en": "Organization of Turkic States", "tr": "Türk Devletleri Teşkilatı"},
+          "logo": {"src": "/assets/img/partners/tdt.svg", "width": 400, "height": 400,
+                   "alt": {"az": "Türk Dövlətləri Təşkilatının loqosu", "en": "Organization of Turkic States logo", "tr": "Türk Devletleri Teşkilatı logosu"}},
+          "url": null,
+          "note": {"az": "TDT", "en": "OTS", "tr": "TDT"}
+        }
+      ]
+    },
+    {
+      "role": {"az": "Təşkilatçılar", "en": "Organisers", "tr": "Organizatörler"},
+      "items": [
+        {
+          "name": "KOBSKA",
+          "logo": null,
+          "url": null,
+          "note": {"az": "Kiçik və Orta Biznes Subyektləri və Klublarının Assosiasiyası", "en": "Association of Small and Medium Business Entities and Clubs (ASEC)", "tr": "Küçük ve Orta Ölçekli İşletmeler ve Kulüpler Derneği"}
+        },
+        {
+          "name": "AGRO Azərbaycan",
+          "logo": null,
+          "url": null,
+          "note": {"az": "Kənd Təsərrüfatı Televiziyası (Agro TV Azərbaycan)", "en": "Agricultural television channel (Agro TV Azerbaijan)", "tr": "Tarım televizyonu (Agro TV Azerbaycan)"}
+        },
+        {
+          "name": "IFCM",
+          "logo": null,
+          "url": null,
+          "note": {"az": "International Fair Congress Meeting", "en": "International Fair Congress Meeting", "tr": "International Fair Congress Meeting"}
+        }
+      ]
+    },
+    {
+      "role": {"az": "Baş sponsor", "en": "General sponsor", "tr": "Ana sponsor"},
+      "items": [
+        {
+          "name": "İGSAŞ",
+          "logo": null,
+          "url": null,
+          "note": null
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {"src": "/assets/img/2024/img5.jpg", "width": 1600, "height": 894,
+     "alt": {"az": "Rəsmi qonaqlar forum zalında", "en": "Official guests in the forum hall", "tr": "Forum salonunda resmi konuklar"}},
+    {"src": "/assets/img/2024/img3.jpg", "width": 1600, "height": 899,
+     "alt": {"az": "Spiker Baku Marriott Boulevard-da tribunada çıxış edir", "en": "A speaker at the podium at the Baku Marriott Boulevard", "tr": "Baku Marriott Boulevard'da kürsüde konuşan bir konuşmacı"}},
+    {"src": "/assets/img/2024/img6.jpg", "width": 1600, "height": 899,
+     "alt": {"az": "Forumda tribunadan çıxış", "en": "An address from the podium at the forum", "tr": "Forumda kürsüden yapılan bir konuşma"}},
+    {"src": "/assets/img/2024/img1.jpg", "width": 1600, "height": 899,
+     "alt": {"az": "Nümayəndə heyəti sərgi zonasını gəzir, media çəkiliş aparır", "en": "A delegation tours the exhibition area as the press films", "tr": "Bir heyet sergi alanını gezerken basın çekim yapıyor"}},
+    {"src": "/assets/img/2024/img2.jpg", "width": 1600, "height": 899,
+     "alt": {"az": "Qonaqlar sərgi stendində günəş panellərinə baxır", "en": "Guests look at solar panels on an exhibition stand", "tr": "Konuklar bir sergi standında güneş panellerini inceliyor"}},
+    {"src": "/assets/img/2024/img7.jpg", "width": 1600, "height": 1059,
+     "alt": {"az": "Səhnədə panel müzakirəsi", "en": "A panel discussion on stage", "tr": "Sahnede bir panel oturumu"}},
+    {"src": "/assets/img/2024/img8.jpg", "width": 1600, "height": 1059,
+     "alt": {"az": "Forumun ikinci günündə panel müzakirəsi", "en": "A panel discussion on the second day of the forum", "tr": "Forumun ikinci gününde bir panel oturumu"}},
+    {"src": "/assets/img/2024/img4.jpg", "width": 1600, "height": 900,
+     "alt": {"az": "Panel zamanı zal və səhnə", "en": "The hall and stage during a panel session", "tr": "Panel sırasında salon ve sahne"}}
+  ],
+  "videos": [],
+  "documents": [],
+  "news": [
+    {
+      "date": "2024-02-20",
+      "tag": {"az": "Açılış", "en": "Opening", "tr": "Açılış"},
+      "title": {"az": "Açılış nitqi: on fəxri qonaq çıxış etdi", "en": "Opening addresses from ten guest speakers", "tr": "Açılışta on onur konuğu konuştu"},
+      "text": {
+        "az": "Forumu Kənd Təsərrüfatı Nazirliyi, KOBİA, Türk Dövlətləri Təşkilatı, FAO, Milli Məclisin Aqrar Siyasət Komitəsi, Özbəkistan səfirliyi və işgüzar dairələrin nümayəndələri açdı.",
+        "en": "The forum was opened by representatives of the Ministry of Agriculture, SMBDA, the Organization of Turkic States, FAO, the parliamentary Agrarian Policy Committee, the Embassy of Uzbekistan and the business community.",
+        "tr": "Forumun açılışında Tarım Bakanlığı, KOBİA, Türk Devletleri Teşkilatı, FAO, Meclis Tarım Politikası Komitesi, Özbekistan Büyükelçiliği ve iş dünyasının temsilcileri konuştu."
+      },
+      "href": "/forums/2024/"
+    },
+    {
+      "date": "2024-02-20",
+      "tag": {"az": "Panel", "en": "Panel", "tr": "Panel"},
+      "title": {"az": "Üç panel müzakirəsi", "en": "Three panel discussions", "tr": "Üç panel oturumu"},
+      "text": {
+        "az": "Panellərdə özəl və dövlət sektorunun rolu, aqrar innovasiyalar və davamlılıq, eləcə də sahəyə dəyər qatacaq layihələr müzakirə olundu.",
+        "en": "The panels covered the roles of the private and public sectors, agricultural innovation and sustainability, and projects that can add value to the sector.",
+        "tr": "Panellerde özel ve kamu sektörünün rolü, tarımsal inovasyon ve sürdürülebilirlik ile sektöre değer katacak projeler ele alındı."
+      },
+      "href": "/forums/2024/"
+    },
+    {
+      "date": "2024-02-21",
+      "tag": {"az": "Sərgi", "en": "Exhibition", "tr": "Sergi"},
+      "title": {"az": "Beynəlxalq şirkətlərin təqdimatları və sərgi", "en": "Company presentations and exhibition", "tr": "Şirket sunumları ve sergi"},
+      "text": {
+        "az": "Türkiyə və digər ölkələrdən olan şirkətlər aqrar texnologiya və xidmətlərini təqdim etdi; sərgi iştirakçılar üçün yeni əməkdaşlıq imkanları açdı.",
+        "en": "Companies from Türkiye and other countries presented their agricultural technology and services, and the exhibition opened up new opportunities for cooperation.",
+        "tr": "Türkiye'den ve diğer ülkelerden şirketler tarım teknolojilerini ve hizmetlerini tanıttı; sergi katılımcılara yeni iş birliği fırsatları sundu."
+      },
+      "href": "/forums/2024/"
+    }
+  ],
+  "registration": {"status": "closed", "provider": null, "url": null},
+  "comingSoon": [],
+  "expected": null,
+  "seo": {
+    "title": {
+      "az": "II Beynəlxalq Aqrar Biznes Forumu 2024 — Bakı",
+      "en": "International Agro Business Forum 2024 — Baku",
+      "tr": "Uluslararası Agro İş Forumu 2024 — Bakü"
+    },
+    "description": {
+      "az": "II Beynəlxalq Aqrar Biznes Forumu, 20–21 fevral 2024, Baku Marriott Boulevard: 10 ölkədən 2000 iştirakçı, üç panel, spikerlər, tərəfdaşlar və fotolar.",
+      "en": "2nd International Agro Business Forum, 20–21 February 2024, Baku Marriott Boulevard: 2,000 participants from 10 countries, panels, speakers and photos.",
+      "tr": "2. Uluslararası Agro İş Forumu, 20–21 Şubat 2024, Baku Marriott Boulevard: 10 ülkeden 2.000 katılımcı, paneller, konuşmacılar ve fotoğraflar."
+    }
+  },
+  "sources": [
+    "Dates and venue: site/index.html:178, :714; abf-2027-az.pdf / abf-2027-en.pdf / iabf-2026-az.pdf / iabf-2026-en.pdf p3; posters site/assets/img/panels/2024/*.jpg",
+    "Stats 2024 (10 countries, 30 companies, 2000 participants, 2 days): abf-2027-az.pdf p5, iabf-2026-az.pdf p5. Companies shown as 'about 30' per site/index.html:724 and facts policy. PDF's '6 panels' not used: only 3 panels are documented (facts policy).",
+    "Partners by role (official partners, organisers, general sponsor): footer strip of site/assets/img/panels/2024/acilis.jpg and panel1-3.jpg; site text site/index.html:724 (Ministry, KOBİA, KOBSKA, Agro TV Azərbaycan). Logos: sponsors/ministry.png (existing), partners/kobia.png and partners/tdt.svg restored from git 2938c56.",
+    "Opening speakers: site/index.html:859-868; roles completed from poster site/assets/img/panels/2024/acilis.jpg.",
+    "Panels 1-3: site/index.html:788-840; titles/roles cross-checked against posters panel1-3.jpg (Panel 1 full title from poster; Şimşek spelling from poster).",
+    "News rows: site/index.html:736-770.",
+    "Gallery alt texts describe actual photo content per docs/audit/content-2023-2024.md A8."
+  ]
+}
