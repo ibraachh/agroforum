@@ -10,3 +10,6 @@ photos/
 
 # генерируется на сервере scripts/youtube-feed.sh (cron)
 site/assets/data/youtube.json
+
+# Vercel CLI link (local only)
+site/.vercel
