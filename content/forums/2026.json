@@ -75,13 +75,13 @@
     }
   },
   "cardImage": {
-    "src": "/assets/img/2026/banner.jpg",
-    "width": 1700,
-    "height": 961,
+    "src": "/assets/img/2026/group-2026.jpg",
+    "width": 2400,
+    "height": 1600,
     "alt": {
-      "az": "III Beynəlxalq Aqrar Biznes Forumunun loqosu, kənd təsərrüfatı sahəsinin havadan görünüşü fonunda",
-      "en": "3rd International Agro Business Forum logo over an aerial view of farmland",
-      "tr": "Tarım arazisinin havadan görünümü üzerinde 3. Uluslararası Agro İş Forumu logosu"
+      "az": "2026-cı il forumunun iştirakçıları və qonaqları Radisson Hotel Baku-nun zalında, toplu görüntü",
+      "en": "Participants and guests of the 2026 forum together in the hall of the Radisson Hotel Baku",
+      "tr": "2026 forumunun katılımcıları ve konukları Radisson Hotel Baku salonunda, toplu görüntü"
     }
   },
   "overviewImage": {
