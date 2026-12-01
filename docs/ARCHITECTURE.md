@@ -107,7 +107,7 @@ coming-soon, 404), default SEO, OG image.
 ## 6. Front-end contract (class names / hooks shared by generator, CSS and JS)
 
 Files: `site/assets/css/site.css` (new design system, replaces style.css on generated pages), `site/assets/js/site.js` (vanilla, `defer`, each module guarded by `if (!el) return`).
-No client-side translation on generated pages (i18n.js is not loaded).
+No client-side translation on generated pages. The legacy style.css / main.js / i18n.js were moved out of the deploy root to `legacy/assets/` and must not be served.
 
 Layout: `a.skip-link` · `header.site-header` > `.container.site-header__inner` > `a.brand` (img) + `nav.nav#site-nav[aria-label]` > `ul.nav__list` > `li.nav__item` > `a.nav__link[aria-current]`;
 dropdown `li.nav__item.nav__item--sub` > `button.nav__toggle[aria-expanded][aria-controls]` + `ul.nav__sub#…` ; `.lang` > `a.lang__link[hreflang][lang][aria-current]`; `a.btn.btn--primary.site-header__cta`;

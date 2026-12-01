@@ -102,7 +102,13 @@
       "toActiveForum": {"az": "{year} forumuna keçin", "en": "Go to Forum {year}", "tr": "Forum {year} sayfasına gidin"},
       "openImage": {"az": "Şəkli böyüt", "en": "Enlarge photo", "tr": "Fotoğrafı büyüt"},
       "prevImage": {"az": "Əvvəlki şəkil", "en": "Previous photo", "tr": "Önceki fotoğraf"},
-      "nextImage": {"az": "Növbəti şəkil", "en": "Next photo", "tr": "Sonraki fotoğraf"}
+      "nextImage": {"az": "Növbəti şəkil", "en": "Next photo", "tr": "Sonraki fotoğraf"},
+      "readMore": {"az": "Ətraflı", "en": "Read more", "tr": "Devamını oku"},
+      "prevSlide": {"az": "Əvvəlki", "en": "Previous", "tr": "Önceki"},
+      "nextSlide": {"az": "Növbəti", "en": "Next", "tr": "Sonraki"},
+      "showMore": {"az": "Daha çox göstər ({n})", "en": "Show more ({n})", "tr": "Daha fazla göster ({n})"},
+      "showLess": {"az": "Daha az göstər", "en": "Show less", "tr": "Daha az göster"},
+      "pressCoverage": {"az": "{year} forumu mətbuatda", "en": "Forum {year} in the press", "tr": "Basında {year} forumu"}
     },
     "labels": {
       "date": {"az": "Tarix", "en": "Date", "tr": "Tarih"},
@@ -142,6 +148,7 @@
       "editionsHeld": {"az": "{n} forum keçirilib", "en": "{n} editions held", "tr": "{n} forum düzenlendi"},
       "countries": {"az": "ölkə", "en": "countries", "tr": "ülke"},
       "companies": {"az": "şirkət", "en": "companies", "tr": "şirket"},
+      "organisations": {"az": "qurum", "en": "organisations", "tr": "kuruluş"},
       "companiesAbout": {"az": "30-a yaxın şirkət", "en": "about 30 companies", "tr": "30'a yakın şirket"},
       "participants": {"az": "iştirakçı", "en": "participants", "tr": "katılımcı"},
       "days": {"az": "gün", "en": "days", "tr": "gün"},
@@ -150,7 +157,7 @@
       "sessions": {"az": "sessiya", "en": "sessions", "tr": "oturum"},
       "honorarySpeakers": {"az": "fəxri açılış spikeri", "en": "honorary opening speakers", "tr": "onur konuşmacısı (açılış)"},
       "statsTableCaption": {"az": "Keçirilmiş forumlar rəqəmlərlə", "en": "Past editions in figures", "tr": "Geçmiş forumlar rakamlarla"},
-      "statsSourceNote": {"az": "Rəqəmlər hər forum üzrə ayrıca göstərilib. Mənbə: təşkilatçıların IV forum təqdimatı.", "en": "Figures are given per edition. Source: the organisers' presentation for the 4th forum.", "tr": "Rakamlar her forum için ayrı verilmiştir. Kaynak: organizatörlerin 4. Forum sunumu."},
+      "statsSourceNote": {"az": "Rəqəmlər hər forum üzrə ayrıca göstərilib. Mənbələr: təşkilatçıların IV forum təqdimatı (2023, 2024) və III forumun yekun hesabatı (2026).", "en": "Figures are given per edition. Sources: the organisers' presentation for the 4th forum (2023, 2024) and the closing report of the 3rd forum (2026).", "tr": "Rakamlar her forum için ayrı verilmiştir. Kaynaklar: organizatörlerin 4. Forum sunumu (2023, 2024) ve 3. Forumun kapanış raporu (2026)."},
       "year": {"az": "İl", "en": "Year", "tr": "Yıl"},
       "forum": {"az": "Forum", "en": "Forum", "tr": "Forum"},
       "keyFacts": {"az": "Əsas məlumatlar", "en": "Key facts", "tr": "Temel bilgiler"},
@@ -174,14 +181,19 @@
       "ticketsTitle": {"az": "IV foruma biletlər", "en": "Tickets for the 4th forum", "tr": "4. Forum biletleri"},
       "documentsLead": {"az": "Təşkilatçıların IV forum təqdimatı PDF formatında.", "en": "The organisers' presentation for the 4th forum, as PDF.", "tr": "Organizatörlerin 4. Forum sunumu, PDF formatında."},
       "archiveDocumentsLead": {"az": "Forumun proqramı və təşkilatçıların təqdimatları.", "en": "The forum programme and the organisers' presentations.", "tr": "Forum programı ve organizatörlerin sunumları."},
-      "watchVideo": {"az": "Videonu oynat: {title}", "en": "Play video: {title}", "tr": "Videoyu oynat: {title}"}
+      "watchVideo": {"az": "Videonu oynat: {title}", "en": "Play video: {title}", "tr": "Videoyu oynat: {title}"},
+      "press": {"az": "Mətbuatda forum", "en": "Press coverage", "tr": "Basında forum"},
+      "pressArticle": {"az": "Məqalə", "en": "Article", "tr": "Makale"},
+      "pressVideo": {"az": "Video", "en": "Video", "tr": "Video"},
+      "participatingCountries": {"az": "İştirakçı ölkələr", "en": "Participating countries", "tr": "Katılımcı ülkeler"},
+      "participatingOrganisations": {"az": "İştirakçı təşkilatlar", "en": "Participating organisations", "tr": "Katılımcı kuruluşlar"}
     },
     "statsTable": {
       "forum": {"az": "Forum", "en": "Forum", "tr": "Forum"},
       "date": {"az": "Tarix", "en": "Date", "tr": "Tarih"},
       "venue": {"az": "Məkan", "en": "Venue", "tr": "Mekân"},
       "countries": {"az": "Ölkə", "en": "Countries", "tr": "Ülke"},
-      "companies": {"az": "Şirkət", "en": "Companies", "tr": "Şirket"},
+      "companies": {"az": "Şirkət / qurum", "en": "Companies / organisations", "tr": "Şirket / kuruluş"},
       "participants": {"az": "İştirakçı", "en": "Participants", "tr": "Katılımcı"},
       "days": {"az": "Gün", "en": "Days", "tr": "Gün"}
     },
@@ -264,9 +276,9 @@
       "eyebrow": {"az": "Forum haqqında", "en": "About the forum", "tr": "Forum hakkında"},
       "title": {"az": "Aqrar biznes üçün beynəlxalq görüş məkanı", "en": "An international meeting place for agribusiness", "tr": "Tarım iş dünyası için uluslararası buluşma noktası"},
       "text": {
-        "az": "Beynəlxalq Aqrar Biznes Forumu 2023-cü ildən Bakıda keçirilir. Forum aqrar şirkətləri, investorları, texnologiya təchizatçılarını və dövlət qurumlarının nümayəndələrini bir araya gətirir. Əvvəlki üç forumda açılış mərasimi, panel müzakirələri, B2B görüşlər və sərgi təşkil olunub.",
-        "en": "The International Agro Business Forum has been held in Baku since 2023. It brings together agricultural companies, investors, technology suppliers and representatives of public institutions. The three previous editions featured an opening ceremony, panel discussions, B2B meetings and an exhibition.",
-        "tr": "Uluslararası Agro İş Forumu 2023'ten bu yana Bakü'de düzenleniyor. Forum; tarım şirketlerini, yatırımcıları, teknoloji tedarikçilerini ve kamu kurumlarının temsilcilerini bir araya getiriyor. Önceki üç forumda açılış töreni, panel tartışmaları, B2B görüşmeleri ve fuar alanı yer aldı."
+        "az": "Beynəlxalq Aqrar Biznes Forumu 2023-cü ildən Bakıda keçirilir. Forum aqrar şirkətləri, investorları, texnologiya təchizatçılarını və dövlət qurumlarının nümayəndələrini bir araya gətirir. Əvvəlki forumlarda açılış mərasimi, panel müzakirələri və B2B görüşlər keçirilib; 2023 və 2024-cü illərdə sərgi də təşkil olunub.",
+        "en": "The International Agro Business Forum has been held in Baku since 2023. It brings together agricultural companies, investors, technology suppliers and representatives of public institutions. Previous editions featured an opening ceremony, panel discussions and B2B meetings; the 2023 and 2024 editions also included an exhibition.",
+        "tr": "Uluslararası Agro İş Forumu 2023'ten bu yana Bakü'de düzenleniyor. Forum; tarım şirketlerini, yatırımcıları, teknoloji tedarikçilerini ve kamu kurumlarının temsilcilerini bir araya getiriyor. Önceki forumlarda açılış töreni, panel tartışmaları ve B2B görüşmeleri yer aldı; 2023 ve 2024 forumlarında fuar alanı da vardı."
       },
       "link": {"az": "Forum haqqında ətraflı", "en": "More about the forum", "tr": "Forum hakkında daha fazlası"}
     },
@@ -369,7 +381,7 @@
     "gallery": {
       "eyebrow": {"az": "Qalereya", "en": "Gallery", "tr": "Galeri"},
       "title": {"az": "Əvvəlki forumlardan anlar", "en": "Moments from past editions", "tr": "Önceki forumlardan kareler"},
-      "lead": {"az": "2023, 2024 və 2026-cı il forumlarının açılış mərasimləri, panelləri və sərgi zonasından fotolar.", "en": "Photos from the opening ceremonies, panels and exhibition areas of the 2023, 2024 and 2026 editions.", "tr": "2023, 2024 ve 2026 forumlarının açılış törenleri, panelleri ve fuar alanından fotoğraflar."},
+      "lead": {"az": "2023, 2024 və 2026-cı il forumlarının açılış mərasimlərindən və panellərindən, həmçinin 2023–2024-cü illərin sərgi zonasından fotolar.", "en": "Photos from the opening ceremonies and panels of the 2023, 2024 and 2026 editions, and from the 2023–2024 exhibition areas.", "tr": "2023, 2024 ve 2026 forumlarının açılış törenleri ve panellerinden, ayrıca 2023–2024 fuar alanlarından fotoğraflar."},
       "reelsTitle": {"az": "Videolar", "en": "Videos", "tr": "Videolar"}
     },
     "galleryHighlights": [
@@ -428,9 +440,9 @@
       "icon": "stand",
       "title": {"az": "Sərgi", "en": "Exhibition", "tr": "Fuar alanı"},
       "text": {
-        "az": "Əvvəlki forumlarda şirkətlər sərgi zonasında aqrar texnika, suvarma sistemləri, dronlar və digər məhsullarını nümayiş etdirib.",
-        "en": "At previous editions, companies showed farm machinery, irrigation systems, drones and other products in the exhibition area.",
-        "tr": "Önceki forumlarda şirketler fuar alanında tarım makineleri, sulama sistemleri, dronlar ve diğer ürünlerini sergiledi."
+        "az": "2023 və 2024-cü il forumlarında şirkətlər sərgi zonasında aqrar texnika, suvarma sistemləri, dronlar və digər məhsullarını nümayiş etdirib.",
+        "en": "At the 2023 and 2024 editions, companies showed farm machinery, irrigation systems, drones and other products in the exhibition area.",
+        "tr": "2023 ve 2024 forumlarında şirketler fuar alanında tarım makineleri, sulama sistemleri, dronlar ve diğer ürünlerini sergiledi."
       }
     },
     {
@@ -659,9 +671,9 @@
       "seo": {
         "title": {"az": "Qalereya — Beynəlxalq Aqrar Biznes Forumu", "en": "Gallery — International Agro Business Forum", "tr": "Galeri — Uluslararası Agro İş Forumu"},
         "description": {
-          "az": "2023, 2024 və 2026-cı il forumlarından fotolar və videolar: açılış mərasimləri, panel müzakirələri, sərgi və B2B görüşlər.",
-          "en": "Photos and videos from the 2023, 2024 and 2026 forums: opening ceremonies, panel discussions, the exhibition and B2B meetings.",
-          "tr": "2023, 2024 ve 2026 forumlarından fotoğraf ve videolar: açılış törenleri, panel tartışmaları, fuar ve B2B görüşmeleri."
+          "az": "2023, 2024 və 2026-cı il forumlarından fotolar və videolar: açılış mərasimləri, panel müzakirələri və B2B görüşlər.",
+          "en": "Photos and videos from the 2023, 2024 and 2026 forums: opening ceremonies, panel discussions and B2B meetings.",
+          "tr": "2023, 2024 ve 2026 forumlarından fotoğraf ve videolar: açılış törenleri, panel tartışmaları ve B2B görüşmeleri."
         }
       }
     },

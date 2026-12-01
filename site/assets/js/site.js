@@ -359,6 +359,63 @@
 			show(g, c);
 		}
 	})();
+	/* CAROUSEL [data-carousel]: arrows, keys, "1–3 / 4" counter; scrolling itself is native (scroll-snap) */
+	(function () {
+		$$("[data-carousel]").forEach(function (c) {
+			var tr = c.querySelector(".carousel__track");
+			if (!tr || tr.children.length < 2) return;
+			var cards = tr.children, n = cards.length, tick = false;
+			var pv = c.querySelector("[data-carousel-prev]"), nx = c.querySelector("[data-carousel-next]");
+			var ct = c.querySelector("[data-carousel-count]");
+			function step() { return cards[1].offsetLeft - cards[0].offsetLeft || tr.clientWidth; }
+			function update() {
+				tick = false;
+				var s = step(), x = tr.scrollLeft, max = tr.scrollWidth - tr.clientWidth - 8;
+				var first = Math.min(n, Math.round(x / s) + 1), seen = Math.max(1, Math.floor((tr.clientWidth + 8) / s));
+				if (x >= max) first = Math.max(1, n - seen + 1);
+				var last = Math.min(n, first + seen - 1);
+				c.classList.toggle("is-static", max <= 0);
+				// aria-disabled (not .disabled): a natively disabled button would drop keyboard focus to <body>
+				if (pv) pv.setAttribute("aria-disabled", x <= 8 ? "true" : "false");
+				if (nx) nx.setAttribute("aria-disabled", x >= max ? "true" : "false");
+				if (ct) ct.innerHTML = "<b>" + (first === last ? first : first + "–" + last) + "</b> / " + n;
+			}
+			function go(k) { // k cards forward/back
+				tr.scrollBy({ left: k * step(), behavior: reduce ? "auto" : "smooth" });
+			}
+			function off(btn) { return btn.getAttribute("aria-disabled") === "true"; }
+			if (pv) on(pv, "click", function () { if (!off(pv)) go(-1); });
+			if (nx) on(nx, "click", function () { if (!off(nx)) go(1); });
+			on(tr, "keydown", function (e) {
+				if (e.target !== tr) return;
+				var k = { ArrowLeft: -1, ArrowRight: 1, Home: -n, End: n }[e.key];
+				if (k) { e.preventDefault(); go(k); }
+			});
+			on(tr, "scroll", function () { if (!tick) { tick = true; requestAnimationFrame(update); } }, { passive: true });
+			on(W, "resize", update);
+			update();
+		});
+	})();
+	/* STICKY TICKET CTA [data-sticky-cta]: after the hero, hidden while the hero / CTA band / footer is on screen */
+	(function () {
+		var b = d.querySelector("[data-sticky-cta]");
+		if (!b) return;
+		var near = [], tick = false;
+		function set() {
+			tick = false;
+			var show = W.pageYOffset > 400 && !near.some(function (v) { return v; });
+			if (show !== b.classList.contains("is-visible")) b.classList.toggle("is-visible", show);
+		}
+		if ("IntersectionObserver" in W) {
+			var io = new IntersectionObserver(function (en) {
+				en.forEach(function (x) { near[x.target._sk] = x.isIntersecting; });
+				set();
+			}, { rootMargin: "-72px 0px 0px 0px" });
+			$$(".hero, .cta-band, .site-footer, #tickets").forEach(function (n, i) { n._sk = i; near[i] = false; io.observe(n); });
+		}
+		on(W, "scroll", function () { if (!tick) { tick = true; requestAnimationFrame(set); } }, { passive: true });
+		set();
+	})();
 	/* REVEAL [data-reveal] */
 	(function () {
 		var it = $$("[data-reveal]");

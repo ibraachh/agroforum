@@ -39,13 +39,15 @@ def collect_names():
     def walk(o, key=None):
         if isinstance(o, dict):
             for k, v in o.items():
-                if k in ("name", "provider", "handle", "initials") and isinstance(v, str):
+                if k in ("name", "provider", "handle", "initials", "outlet") and isinstance(v, str):
                     names.add(v)
                 if k == "name" and isinstance(v, dict):
                     names.update(x for x in v.values() if isinstance(x, str))
                 walk(v, k)
         elif isinstance(o, list):
             for v in o:
+                if key == "items" and isinstance(v, str):  # participantsByCategory: organisation names as plain strings
+                    names.add(v)
                 walk(v, key)
     walk(site)
     for f in forums.values():
@@ -291,6 +293,10 @@ def main():
         check_page(p)
     ERR.extend(check_links(list(PAGES), doc))
     check_sitemap()
+    # legacy single-page assets must not be served from the deploy root (outdated 2026 copy); they live in legacy/
+    for bad in ("assets/css/style.css", "assets/js/main.js", "assets/js/i18n.js"):
+        if (SITE / bad).exists():
+            ERR.append(f"site/{bad}: legacy asset inside the deploy root (move it to legacy/)")
     # every page exists in all three languages
     for p in PAGES:
         if p == "/404.html":

@@ -195,6 +195,10 @@ ICON_PATHS = {
     "phone": '<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
     "ticket": '<path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/>',
     "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    "arrow-left": '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    "external": '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+    "play": '<path d="M8 5v14l11-7z"/>',
+    "doc": '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>',
 }
 SOCIAL_PATHS = {
     "instagram": '<path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.1a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5z"/>',
@@ -244,12 +248,31 @@ def num(v, lang):
     return m.group(1) + sep.join(groups)
 
 
-def stat_value(forum, *needles):
-    for s in forum.get("stats", []):
+# Comparison columns: stat "key" (preferred) -> EN-label substrings used only for editions whose stats carry no keys.
+# Keys avoid label collisions such as "organis" matching "Participants, organisers and volunteers".
+STAT_KEYS = {
+    "countries": ("countries", ("countr",)),
+    "companies": ("organisations", ("compan", "organis")),
+    "participants": ("people", ("participant",)),
+    "days": ("days", ("day",)),
+}
+
+
+def stat_obj(forum, column):
+    key, needles = STAT_KEYS[column]
+    stats = forum.get("stats", [])
+    if any(s.get("key") for s in stats):
+        return next((s for s in stats if s.get("key") == key), None)
+    for s in stats:
         lab = t(s["label"], "en").lower()
         if any(n in lab for n in needles):
-            return s["value"]
+            return s
     return None
+
+
+def stat_value(forum, column):
+    s = stat_obj(forum, column)
+    return s["value"] if s else None
 
 
 def venue_line(forum, lang):
@@ -333,12 +356,31 @@ def breadcrumb_ld(lang, trail, path):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": els}
 
 
+def hero_media(lang, image, mobile=None, style=None):
+    """Hero <img>, wrapped in <picture> with a portrait/mobile <source> (max-width: 640px) when given."""
+    main = img(image, lang, eager=True, sizes="100vw", style=style, where="hero")
+    if not mobile or not mobile.get("src"):
+        return main
+    msrc = mobile["src"]
+    asset_exists(msrc, "hero.mobile")
+    mw, mh = mobile.get("width"), mobile.get("height")
+    if not (mw and mh):
+        mw, mh = image_size(SITE / msrc.lstrip("/")) or (None, None)
+    mset = srcset_for(msrc, mw)
+    mpos = mobile.get("objectPosition")
+    if mpos and style:
+        WARNINGS.append(f"hero.mobile objectPosition {mpos} ignored ({msrc}); the <img> style applies to both sources")
+    return ('<picture>'
+            f'<source{att(media="(max-width: 640px)", srcset=mset or msrc, sizes="100vw" if mset else None, width=mw, height=mh)}>'
+            f'{main}</picture>')
+
+
 def hero(lang, image, h1, *, badge=None, badge_cls="", eyebrow=None, meta=(), lead=None, actions="", crumbs=None,
-         compact=False, object_position=None, edition=None):
+         compact=False, object_position=None, edition=None, mobile_image=None):
     cls = "hero" + (" hero--compact" if compact else "")
     style = f"object-position:{object_position}" if object_position else None
     out = [f'<section{att(class_=cls, data_edition=edition)} aria-labelledby="page-title">',
-           f'<div class="hero__media">{img(image, lang, eager=True, sizes="100vw", style=style, where="hero")}</div>',
+           f'<div class="hero__media">{hero_media(lang, image, mobile_image, style)}</div>',
            '<div class="container hero__content">']
     if crumbs:
         out.append(crumbs)
@@ -375,12 +417,23 @@ def ticket_button(lang, cls="btn btn--primary", label_key="ui.buttons.buyTicket"
     return f'<a class="{cls}" href="#contact">{esc(u("ui.buttons.contactOrganisers", lang))}</a>'
 
 
-def news_list(lang, items, level=3):
+def news_list(lang, items, level=3, current=None):
+    """News cards. The heading link is stretched over the card; the "read more" pill is its visible, always-on
+    affordance (aria-hidden: same target as the heading link, so it is not a second link for AT).
+    `current` = path of the page being rendered: an item linking to that same page gets no link and no pill."""
     out = ['<div class="news-list">']
     for n in items:
         href = L(lang, n["href"]) if n.get("href") else None
+        if href and current and href.split("#")[0] == L(lang, current):
+            href = None
+        external = bool(href) and href.startswith("http")
         title = esc(t(n["title"], lang, "news.title"))
-        h = f'<a href="{esc(href)}">{title}</a>' if href else title
+        if href and external:
+            h = ext_link(href, title, lang)
+        else:
+            h = f'<a href="{esc(href)}">{title}</a>' if href else title
+        more = (f'<span class="news-item__more" aria-hidden="true">{esc(u("ui.buttons.readMore", lang))}'
+                f'{icon("external" if external else "arrow")}</span>') if href else ""
         out.append(
             '<article class="news-item">'
             '<p class="news-item__meta">'
@@ -388,9 +441,25 @@ def news_list(lang, items, level=3):
             + f'<span class="tag">{esc(t(n["tag"], lang, "news.tag"))}</span></p>'
             f'<h{level}>{h}</h{level}>'
             f'<p>{esc(t(n["text"], lang, "news.text"))}</p>'
-            '</article>')
+            + more + '</article>')
     out.append("</div>")
     return "".join(out)
+
+
+def carousel(lang, cards, labelledby, cls="panel-list"):
+    """Horizontal scroll-snap carousel (contract: .carousel[data-carousel] > .carousel__bar + .carousel__track).
+    Works without JS (native horizontal scroll / swipe); site.js wires the arrows, keys and the position counter."""
+    n = len(cards)
+    if n < 2:
+        return f'<div class="{cls}">{"".join(cards)}</div>'
+    bar = ('<div class="carousel__bar">'
+           f'<p class="carousel__count" data-carousel-count aria-hidden="true"><b>1</b> / {n}</p>'
+           '<div class="carousel__nav">'
+           f'<button type="button" class="carousel__btn" data-carousel-prev aria-label="{esc(u("ui.buttons.prevSlide", lang))}" aria-disabled="true">{icon("arrow-left")}</button>'
+           f'<button type="button" class="carousel__btn" data-carousel-next aria-label="{esc(u("ui.buttons.nextSlide", lang))}">{icon("arrow")}</button>'
+           '</div></div>')
+    return (f'<div class="carousel" data-carousel>{bar}'
+            f'<div class="carousel__track {cls}" tabindex="0" role="group" aria-labelledby="{esc(labelledby)}">{"".join(cards)}</div></div>')
 
 
 def feature_grid(lang, items, level=3):
@@ -417,7 +486,7 @@ def stat_table(lang):
     rows = []
     for y in completed():
         f = FORUMS[y]
-        cells = [stat_value(f, "countr"), stat_value(f, "compan"), stat_value(f, "participant"), stat_value(f, "day")]
+        cells = [stat_value(f, c) for c in ("countries", "companies", "participants", "days")]
         rows.append(
             f'<tr><th scope="row"><a href="{esc(L(lang, fpath(y)))}">{y}</a><br><span class="muted">{esc(t(f["editionLabel"], lang))}</span></th>'
             f'<td>{esc(t(f["dates"]["display"], lang))}</td><td>{esc(f["venue"]["name"])}</td>'
@@ -435,10 +504,16 @@ def edition_cards(lang, years, level=3):
     for y in years:
         f = FORUMS[y]
         inline = []
-        for needle, key in (("countr", "countries"), ("compan", "companies"), ("participant", "participants")):
-            v = stat_value(f, needle)
-            if v:
-                inline.append(f'<li><b>{esc(num(v, lang))}</b> {esc(u("ui.labels." + key, lang))}</li>')
+        for key in ("countries", "companies", "participants"):
+            st = stat_obj(f, key)
+            if st:
+                if st.get("short"):            # optional per-stat short label, e.g. "280 people"
+                    lab = t(st["short"], lang, f"{y}.stats.short")
+                elif "organis" in t(st["label"], "en").lower():
+                    lab = u("ui.labels.organisations", lang)
+                else:
+                    lab = u("ui.labels." + key, lang)
+                inline.append(f'<li><b>{esc(num(st["value"], lang))}</b> {esc(lab)}</li>')
         out.append(
             f'<article class="edition-card" data-edition="{y}">'
             f'<div class="edition-card__media">{img(f["cardImage"], lang, where=f"{y}.cardImage", thumb=800, sizes=GRID_SIZES)}'
@@ -556,6 +631,124 @@ def contact_actions(lang, cls="btn btn--on-dark"):
     c = S["contacts"]
     return (f'<a class="{cls}" href="mailto:{esc(c["email"])}">{icon("mail")}{esc(u("ui.buttons.sendEmail", lang))}</a>'
             f'<a class="{cls}" href="{esc(c["phoneHref"])}">{icon("phone")}{esc(c["phoneDisplay"])}</a>')
+
+
+
+def _pick(d, *keys):
+    for k in keys:
+        if isinstance(d, dict) and d.get(k) not in (None, "", []):
+            return d[k]
+    return None
+
+
+def _name(v, lang, where):
+    """A proper name (plain string), an L value, or {"name"/"nameL": ...}."""
+    if isinstance(v, dict) and not is_l(v):
+        v = _pick(v, "nameL", "name", "title", "label")
+    return t(v, lang, where) if v is not None else ""
+
+
+def country_chips(lang, countries, where="countries"):
+    if not countries:
+        return ""
+    if isinstance(countries, dict):
+        countries = _pick(countries, "items", "list") or []
+    names = [_name(c, lang, where) for c in countries]
+    names = [n for n in names if n]
+    if not names:
+        return ""
+    lis = "".join(f'<li class="chip">{esc(n)}</li>' for n in names)
+    return (f'<div class="chips-block"><h3 class="chips-block__title">{esc(u("ui.labels.participatingCountries", lang))}'
+            f' <span class="chips-block__n">{len(names)}</span></h3><ul class="chip-list">{lis}</ul></div>')
+
+
+def org_groups(lang, groups, where="participantsByCategory"):
+    """Collapsible <details> per category: summary = category + count, body = organisation list."""
+    out = ['<div class="org-groups">']
+    for gi, g in enumerate(groups):
+        cat = _pick(g, "category", "title", "label", "group", "name")
+        items = _pick(g, "items", "organisations", "organizations", "orgs", "names", "list") or []
+        names = [_name(i, lang, f"{where}[{gi}].items") for i in items]
+        names = [n for n in names if n]
+        count = g.get("count") or len(names)
+        body = (f'<ul class="org-list">{"".join(f"<li>{esc(n)}</li>" for n in names)}</ul>' if names else "")
+        if g.get("note"):
+            body += f'<p class="muted">{esc(t(g["note"], lang, f"{where}[{gi}].note"))}</p>'
+        out.append(f'<details class="org-group"><summary><span class="org-group__title">{esc(t(cat, lang, f"{where}[{gi}].category"))}</span>'
+                   f'<span class="org-group__count">{esc(num(count, lang))}</span></summary>{body}</details>')
+    out.append("</div>")
+    return "".join(out)
+
+
+PRESS_VISIBLE = 6
+
+
+def press_card(lang, it, where):
+    outlet = _pick(it, "outlet", "source", "publisher", "media")
+    outlet = t(outlet, lang, where + ".outlet") if outlet is not None else ""
+    url = _pick(it, "url", "href", "link")
+    raw = _pick(it, "title", "headline")
+    if is_l(raw):                      # translated headline: shown in the page language
+        title, tlang = t(raw, lang, where + ".title"), lang
+    else:                              # original headline: keep its language
+        title, tlang = str(raw or ""), (it.get("lang") or it.get("titleLang") or "az")
+    if not outlet and url:
+        outlet = re.sub(r"^www\.", "", url.split("/")[2]) if "://" in url else ""
+    kind = str(_pick(it, "type", "kind", "format") or "article").lower()
+    is_video = kind in ("video", "youtube", "tv", "broadcast", "stream")
+    badge = u("ui.labels.pressVideo" if is_video else "ui.labels.pressArticle", lang)
+    date = it.get("date")
+    date_html = ""
+    if date:
+        try:
+            date_html = f'<time datetime="{esc(date)}">{esc(fmt_date(date, lang))}</time>'
+        except ValueError:
+            date_html = esc(t(date, lang, where + ".date"))
+    lang_attr = f' lang="{esc(tlang)}"' if tlang != lang else ""
+    if url:
+        head = (f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)}'
+                f'<span class="visually-hidden" lang="{lang}"> {esc(u("ui.externalLink", lang))}</span></a>')
+    else:
+        head = esc(title)
+    return (f'<li class="press-item{" press-item--video" if is_video else ""}">'
+            f'<p class="press-item__meta"><span class="press-item__outlet">{esc(outlet)}</span>'
+            f'<span class="tag press-item__type">{icon("play" if is_video else "doc")}{esc(badge)}</span></p>'
+            f'<h3 class="press-item__title"{lang_attr}>{head}</h3>'
+            f'<p class="press-item__foot">{date_html}'
+            + (f'<span class="press-item__ext" aria-hidden="true">{icon("external")}</span>' if url else "")
+            + '</p></li>')
+
+
+def press_section(lang, f, year):
+    items = sorted(f.get("press") or [], key=lambda it: str(it.get("date") or "9999"))
+    cards = [press_card(lang, it, f"{year}.press[{i}]") for i, it in enumerate(items)]
+    stats = f.get("pressStats")
+    stats_html = ""
+    if isinstance(stats, list) and stats:
+        stats_html = '<div class="press-stats">' + stat_grid(lang, stats, f"{year}.pressStats") + "</div>"
+    elif stats:
+        stats_html = f'<p class="press-stats press-stats--text">{esc(t(stats, lang, f"{year}.pressStats"))}</p>'
+    body = f'<ul class="press-list">{"".join(cards[:PRESS_VISIBLE])}</ul>'
+    rest = cards[PRESS_VISIBLE:]
+    if rest:
+        body += ('<details class="press-more"><summary class="btn btn--secondary">'
+                 f'<span class="press-more__open">{esc(u("ui.buttons.showMore", lang, n=len(rest)))}</span>'
+                 f'<span class="press-more__close">{esc(u("ui.buttons.showLess", lang))}</span></summary>'
+                 f'<ul class="press-list">{"".join(rest)}</ul></details>')
+    src = f.get("pressSource")
+    src_html = ""
+    if src:
+        if isinstance(src, dict) and not is_l(src):
+            txt = _pick(src, "text", "label", "name")
+            href = _pick(src, "url", "href")
+            txt = t(txt, lang, f"{year}.pressSource") if txt is not None else ""
+            src_html = esc(txt) + (" " + ext_link(href, esc(_pick(src, "linkText") and t(src["linkText"], lang) or href), lang) if href else "")
+        else:
+            src_html = esc(t(src, lang, f"{year}.pressSource"))
+        src_html = f'<p class="source-note">{src_html}</p>'
+    return section(section_head(lang, u("ui.labels.press", lang), hid="press-title") + stats_html + body + src_html,
+                   cls="section--tint" if not f.get("documents") else "", sid="press", labelledby="press-title",
+                   extra_attrs=f' data-edition="{year}"')
 
 
 # ---------------------------------------------------------------- layout
@@ -764,7 +957,21 @@ def layout(lang, path, title, desc, body, *, ld=(), og_image=None, head_extra=""
         + head_extra
         + "".join(jsonld_tag(x) for x in ([org_ld(lang)] + list(ld)))
         + "\n</head>\n<body>\n")
-    return head + header(lang, path) + f'\n<main id="main" tabindex="-1">\n{body}\n</main>\n' + footer(lang) + "\n</body>\n</html>\n"
+    return (head + header(lang, path) + f'\n<main id="main" tabindex="-1">\n{body}\n</main>\n' + footer(lang)
+            + (sticky_cta(lang) if alternates else "") + "\n</body>\n</html>\n")
+
+
+def sticky_cta(lang):
+    """Floating "Bilet al" pill (old-site behaviour): shown by site.js after the hero, hidden near the footer."""
+    f = FORUMS[ACTIVE]
+    url = reg_url(f, lang)
+    if not url:
+        return ""
+    when = t(f["dates"]["display"], lang, f"{ACTIVE}.dates.display")
+    return (f'\n<a class="sticky-cta" data-sticky-cta href="{esc(url)}" target="_blank" rel="noopener">'
+            f'<span class="sticky-cta__label">{esc(u("ui.buttons.buyTicket", lang))}</span>'
+            f'<span class="sticky-cta__meta">{esc(when)}</span>{icon("arrow")}'
+            f'<span class="visually-hidden"> — {esc(t(f["editionLabel"], lang))} {esc(u("ui.externalLink", lang))}</span></a>')
 
 
 # ---------------------------------------------------------------- templates
@@ -780,7 +987,8 @@ def render_home(lang):
     parts = [hero(lang, hero_img, t(f["title"], lang),
                   badge=u("ui.labels.ticketsOnSale", lang) if open_ else u("ui.status.upcoming", lang), badge_cls="badge--upcoming",
                   eyebrow=t(H["hero"]["eyebrow"], lang), meta=forum_meta(f, lang), lead=t(H["hero"]["lead"], lang),
-                  actions=actions, object_position=hero_img.get("objectPosition"))]
+                  actions=actions, object_position=hero_img.get("objectPosition"),
+                  mobile_image=H.get("heroImageMobile") or f.get("heroImageMobile"))]
     # countdown strip
     iso = f["dates"].get("startISO")
     if iso:
@@ -793,8 +1001,13 @@ def render_home(lang):
                      f'<ul class="countdown__grid" aria-hidden="true">{cells}</ul></div></div>')
     # 2 news
     news = sorted([n for y in FORUMS for n in FORUMS[y].get("news", [])], key=lambda n: n.get("date") or "9999", reverse=True)[:3]
+    press_year = next((y for y in completed() if FORUMS[y].get("press")), None)
+    news_actions = ""
+    if press_year:
+        news_actions = (f'<div class="actions"><a class="btn btn--secondary" href="{esc(L(lang, fpath(press_year) + "#press"))}">'
+                        f'{esc(u("ui.buttons.pressCoverage", lang, year=press_year))}{icon("arrow")}</a></div>')
     parts.append(section(section_head(lang, t(H["news"]["title"], lang), t(H["news"]["eyebrow"], lang), hid="news-title")
-                         + news_list(lang, news), sid="news", labelledby="news-title"))
+                         + news_list(lang, news) + news_actions, sid="news", labelledby="news-title"))
     # 3 about
     A = H["aboutShort"]
     parts.append(section(
@@ -895,8 +1108,8 @@ def render_about(lang):
                          + f'<ol class="timeline">{"".join(tl)}</ol>', sid="history", labelledby="history-title"))
     # international
     it = A["international"]
-    cstats = [{"value": stat_value(FORUMS[y], "countr"), "label": {l: f'{y} · {u("ui.labels.countries", l)}' for l in LANGS}}
-              for y in sorted(completed()) if stat_value(FORUMS[y], "countr")]
+    cstats = [{"value": stat_value(FORUMS[y], "countries"), "label": {l: f'{y} · {u("ui.labels.countries", l)}' for l in LANGS}}
+              for y in sorted(completed()) if stat_value(FORUMS[y], "countries")]
     parts.append(section(section_head(lang, t(it["title"], lang), lead=t(it["text"], lang), hid="intl-title")
                          + stat_grid(lang, cstats, "about.international")
                          + f'<p class="source-note">{esc(u("ui.labels.statsSourceNote", lang))}</p>',
@@ -929,7 +1142,8 @@ def render_forum_upcoming(lang, year):
     hero_img = S["home"]["heroImage"]
     parts = [hero(lang, hero_img, t(f["editionLabel"], lang), badge=u("ui.labels.ticketsOnSale", lang) if open_ else u("ui.status.upcoming", lang),
                   badge_cls="badge--upcoming", meta=forum_meta(f, lang), lead=t(f["summary"], lang), actions=actions,
-                  crumbs=breadcrumbs(lang, trail), compact=True, object_position=hero_img.get("objectPosition"), edition=str(year))]
+                  crumbs=breadcrumbs(lang, trail), compact=True, object_position=hero_img.get("objectPosition"), edition=str(year),
+                  mobile_image=f.get("heroImageMobile") or S["home"].get("heroImageMobile"))]
     # key facts + overview
     orgs = ", ".join(partner_name(i, lang) for i in organisers(f))
     ticketing = [i for g in f["partners"] if "ticket" in t(g["role"], "en").lower() for i in g["items"]]
@@ -1055,13 +1269,16 @@ def render_forum_archive(lang, year):
             ("pin", u("ui.labels.venue", lang), venue_line(f, lang))]
     parts = [hero(lang, f["heroImage"], t(f["editionLabel"], lang), badge=u("ui.status.completed", lang), badge_cls="badge--done",
                   eyebrow=t(f["title"], lang), meta=meta, lead=t(f["summary"], lang), compact=True,
-                  crumbs=breadcrumbs(lang, trail), edition=str(year))]
+                  crumbs=breadcrumbs(lang, trail), edition=str(year), mobile_image=f.get("heroImageMobile"))]
     # overview (+ poster if any)
     prose = '<div class="prose">' + "".join(f"<p>{esc(t(p, lang, f'{year}.overview'))}</p>" for p in f.get("overview", [])) + "</div>"
-    poster = f.get("poster")
-    if poster:
-        prose = (f'<div class="split">{prose}<div><a class="gallery-item" style="aspect-ratio:auto" href="{esc(poster["src"])}" data-lightbox="poster-{year}">'
-                 f'{img(poster, lang, where=f"{year}.poster")}</a></div></div>')
+    ov = f.get("overviewImage") or f.get("poster")
+    if ov:
+        landscape = (ov.get("width") or 0) > (ov.get("height") or 0)
+        media = (f'<a class="gallery-item overview__media" href="{esc(ov["src"])}" data-lightbox="overview-{year}">'
+                 + img(ov, lang, where=f"{year}.overviewImage", thumb=1200 if landscape else None,
+                       sizes="(min-width: 900px) 560px, 92vw" if landscape else None) + '</a>')
+        prose = (f'<div class="split overview{" overview--landscape" if landscape else ""}">{prose}<div>{media}</div></div>')
     parts.append(section(section_head(lang, u("ui.labels.overview", lang), hid="overview-title") + prose,
                          sid="overview", labelledby="overview-title", extra_attrs=f' data-edition="{year}"'))
     # stats
@@ -1069,6 +1286,7 @@ def render_forum_archive(lang, year):
         src = t(f["statsNote"], lang) if f.get("statsNote") else u("ui.labels.statsSourceNote", lang)
         parts.append(section(section_head(lang, u("ui.labels.archiveStats", lang, year=year), hid="stats-title")
                              + stat_grid(lang, f["stats"], f"{year}.stats")
+                             + country_chips(lang, f.get("countries"), f"{year}.countries")
                              + f'<p class="source-note">{esc(src)}</p>', cls="section--tint", sid="stats", labelledby="stats-title"))
     # agenda
     if f.get("agenda"):
@@ -1122,7 +1340,7 @@ def render_forum_archive(lang, year):
                     lis.append(f"<li>{li}</li>")
                 h.append(f'<ul class="speaker-list">{"".join(lis)}</ul>')
             arts.append(f'<article class="{cls}">{"".join(h)}</article>')
-        parts.append(section(section_head(lang, ptitle, hid="panels-title") + f'<div class="panel-list">{"".join(arts)}</div>',
+        parts.append(section(section_head(lang, ptitle, hid="panels-title") + carousel(lang, arts, "panels-title"),
                              cls="section--tint" if not f.get("agenda") else "section--tint", sid="panels", labelledby="panels-title",
                              extra_attrs=f' data-edition="{year}"'))
     # speakers
@@ -1149,6 +1367,11 @@ def render_forum_archive(lang, year):
         parts.append(section(section_head(lang, u("ui.labels.archivePartners", lang, year=year), hid="partners-title")
                              + partner_groups(lang, f["partners"], where=f"{year}.partners"),
                              cls="section--tint", sid="partners", labelledby="partners-title"))
+    if f.get("participantsByCategory"):
+        parts.append(section(section_head(lang, u("ui.labels.participatingOrganisations", lang), hid="orgs-title",
+                                          lead=t(f["participantsNote"], lang) if f.get("participantsNote") else None)
+                             + org_groups(lang, f["participantsByCategory"], f"{year}.participantsByCategory"),
+                             sid="organisations", labelledby="orgs-title"))
     # gallery
     if f.get("gallery"):
         parts.append(section(section_head(lang, u("ui.labels.galleryYear", lang, year=year), hid="gallery-title")
@@ -1159,11 +1382,16 @@ def render_forum_archive(lang, year):
         parts.append(reels(lang, f["videos"], u("ui.labels.videos", lang), hid="videos-title"))
     # news / documents
     if f.get("news"):
+        press_link = (f'<div class="actions"><a class="btn btn--secondary" href="#press">{esc(u("ui.buttons.pressCoverage", lang, year=year))}'
+                      f'{icon("arrow")}</a></div>') if f.get("press") else ""
         parts.append(section(section_head(lang, u("ui.labels.newsYear", lang, year=year), hid="news-title")
-                             + news_list(lang, sorted(f["news"], key=lambda n: n.get("date") or "9999")), sid="news", labelledby="news-title"))
+                             + news_list(lang, sorted(f["news"], key=lambda n: n.get("date") or "9999"), current=fpath(year)) + press_link,
+                             sid="news", labelledby="news-title"))
     if f.get("documents"):
         parts.append(section(section_head(lang, u("ui.labels.documents", lang), lead=u("ui.labels.archiveDocumentsLead", lang), hid="docs-title")
                              + doc_list(lang, f["documents"]), cls="section--tint", sid="documents", labelledby="docs-title"))
+    if f.get("press"):
+        parts.append(press_section(lang, f, year))
     # other editions
     years = sorted(FORUMS)
     i = years.index(year)
@@ -1222,7 +1450,7 @@ def render_gallery(lang):
         lead = f'{t(fo["dates"]["display"], lang)} · {venue_line(fo, lang)}'
         parts.append(section(
             section_head(lang, u("ui.labels.galleryYear", lang, year=y), t(fo["editionLabel"], lang), lead, hid=f"photos-{y}-title",
-                         extra=f'<p><a href="{esc(L(lang, fpath(y)))}">{esc(u("ui.buttons.viewForum", lang))}</a></p>')
+                         extra=f'<p><a class="btn btn--ghost section-head__link" href="{esc(L(lang, fpath(y)))}">{esc(u("ui.buttons.viewForum", lang))}{icon("arrow")}</a></p>')
             + gallery_grid(lang, fo["gallery"], f"gallery-{y}", where=f"{y}.gallery"),
             cls="section--tint" if i % 2 else "", sid=f"photos-{y}", labelledby=f"photos-{y}-title",
             extra_attrs=f' data-edition="{y}"'))
