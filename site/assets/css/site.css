@@ -537,7 +537,7 @@ table { border-collapse:collapse; width:100% }
 .timeline h3 { margin:4px 0 8px }
 
 /* ---------- 20. Footer ---------- */
-.site-footer { padding-top:80px; font-size:var(--fs-sm) }
+.site-footer { padding-top:56px; font-size:var(--fs-sm) }
 .site-footer__grid { display:grid; gap:40px 32px; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); padding-bottom:48px }
 @media (min-width: 1024px) { .site-footer__grid { grid-template-columns:1.6fr 1fr 1fr 1.2fr } }
 .site-footer__title { margin-bottom:16px; color:#fff }
@@ -545,7 +545,7 @@ table { border-collapse:collapse; width:100% }
 .site-footer a:not(.btn) { color:var(--on-dark-muted); text-decoration:none }
 .site-footer li > a:not(.btn) { display:inline-flex; align-items:center; min-height:44px }
 .site-footer a:not(.btn):hover { color:#fff; text-decoration:underline }
-.site-footer .brand img { height:52px; margin-bottom:16px }
+.site-footer .brand img { height:76px; width:auto; margin-bottom:20px }
 .site-footer p { max-width:380px }
 .site-footer .socials { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px }
 .site-footer .socials a { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; border:1px solid rgba(255,255,255,.2); border-radius:50%; color:#fff }
@@ -745,3 +745,8 @@ html:is(.has-dialog, .nav-open) .sticky-cta { opacity:0; visibility:hidden }
   .grid--3 > .card .eyebrow::before { display:none }
   .grid--3 > .card strong { font-size:var(--fs-sm); line-height:1.4; overflow-wrap:anywhere }
 }
+
+/* final CTA sits right above the footer on the same dark green: tighter join + a hairline divider */
+main > .cta-band:last-child { padding-bottom:56px }
+main:has(> .cta-band:last-child) + .site-footer { border-top:1px solid rgba(255,255,255,.12); padding-top:48px }
+@media (max-width:640px) { .site-footer .brand img { height:64px } }

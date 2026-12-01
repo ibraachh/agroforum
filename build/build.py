@@ -70,6 +70,11 @@ def t(v, lang, where="?"):
     return ""
 
 
+import hashlib as _hashlib
+ASSET_V = {k: _hashlib.md5((ROOT / "site" / "assets" / sub).read_bytes()).hexdigest()[:8]
+           for k, sub in (("css", "css/site.css"), ("js", "js/site.js"))}
+
+
 def u(key, lang, **fmt):
     """Look up a UI string in site.json by dotted path, translate and fill {placeholders}."""
     node = S
@@ -842,7 +847,6 @@ def footer(lang):
         f'<div><h2 class="site-footer__title">{esc(u("footer.contactHeading", lang))}</h2><ul>{"".join(contact)}</ul></div>'
         '</div><div class="site-footer__bottom">'
         f'<p>{esc(u("footer.copyright", lang, year=max(TODAY.year, 2026)))}</p>'
-        f'<p>{esc(u("ui.cookieFree", lang))}</p>'
         f'<p>{esc(u("footer.madeByBefore", lang))} '
         f'<a href="{esc(made["url"])}" target="_blank" rel="noopener">{img(made, lang, alt=made["alt"], where="footer.madeBy")}</a>'
         + (f' {esc(after)}' if after else "") + '</p>'
@@ -952,8 +956,8 @@ def layout(lang, path, title, desc, body, *, ld=(), og_image=None, head_extra=""
         '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">\n'
-        '<link rel="stylesheet" href="/assets/css/site.css">\n'
-        '<script src="/assets/js/site.js" defer></script>\n'
+        f'<link rel="stylesheet" href="/assets/css/site.css?v={ASSET_V["css"]}">\n'
+        f'<script src="/assets/js/site.js?v={ASSET_V["js"]}" defer></script>\n'
         + head_extra
         + "".join(jsonld_tag(x) for x in ([org_ld(lang)] + list(ld)))
         + "\n</head>\n<body>\n")
